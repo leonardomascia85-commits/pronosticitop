@@ -3287,8 +3287,8 @@
           "probabilita_modello": 0.99,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): SC Cambuur 2.62 gol attesi (8° con 18 punti, 28 gol fatti e 29 subiti in 13 gare), Sparta Rotterdam 1.82 (14° con 12 punti, 22 fatti e 34 subiti in 13 gare). Somma attesa 4.45 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-2"
         },
         {
           "partita": "Feyenoord - Ajax",

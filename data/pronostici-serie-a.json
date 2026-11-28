@@ -196,9 +196,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Inter 2.38 gol attesi (3° con 29 punti, 32 gol fatti e 17 subiti in 12 gare), Genoa 1.28 (10° con 16 punti, 13 fatti e 16 subiti in 12 gare). Somma attesa 3.66 gol. Correzione per squadra molto offensiva applicata.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "4-0",
+        "aggiornato": "2026-11-28T22:20:00Z"
       },
       "pick_corner": {
         "esito": "under",
