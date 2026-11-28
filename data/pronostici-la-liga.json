@@ -145,9 +145,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Málaga 1.07 gol attesi (20° con 5 punti, 9 gol fatti e 24 subiti in 13 gare), Athletic Club 1.51 (8° con 16 punti, 14 fatti e 9 subiti in 11 gare). Somma attesa 2.58 gol.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "3-4",
+        "aggiornato": "2026-11-28T18:15:00Z"
       },
       "pick_corner": {
         "esito": "over",

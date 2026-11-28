@@ -94,9 +94,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Leeds United 1.80 gol attesi (7° con 17 punti, 14 gol fatti e 9 subiti in 11 gare), Coventry City 1.10 (14° con 12 punti, 13 fatti e 21 subiti in 11 gare). Somma attesa 2.90 gol.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "3-0",
+        "aggiornato": "2026-11-28T18:15:00Z"
       },
       "pick_corner": {
         "esito": "under",
@@ -145,9 +145,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Manchester United 1.41 gol attesi (19° con 8 punti, 14 gol fatti e 23 subiti in 11 gare), Brentford 1.83 (6° con 17 punti, 20 fatti e 11 subiti in 11 gare). Somma attesa 3.23 gol. Correzione per squadra molto offensiva applicata.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "0-4",
+        "aggiornato": "2026-11-28T18:15:00Z"
       },
       "pick_corner": {
         "esito": "over",

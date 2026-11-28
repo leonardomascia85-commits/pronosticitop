@@ -87,9 +87,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Excelsior 2.00 gol attesi (13° con 14 punti, 19 gol fatti e 31 subiti in 13 gare), Telstar 1.79 (16° con 10 punti, 19 fatti e 28 subiti in 13 gare). Somma attesa 3.79 gol.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "1-0",
+        "aggiornato": "2026-11-28T18:15:00Z"
       }
     },
     {
