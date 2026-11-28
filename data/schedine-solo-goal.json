@@ -484,8 +484,8 @@
           "probabilita_modello": 0.76,
           "confidenza_dati": "MEDIA-ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): PSV 3.25 gol attesi (1° con 29 punti, 44 gol fatti e 16 subiti in 13 gare), Go Ahead Eagles 1.54 (9° con 17 punti, 24 fatti e 28 subiti in 13 gare). Somma attesa 4.79 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "4-0"
         },
         {
           "partita": "ADO Den Haag - FC Utrecht",
@@ -809,8 +809,8 @@
           "probabilita_modello": 0.67,
           "confidenza_dati": "MEDIA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): VfB Stuttgart 1.92 gol attesi (8° con 13 punti, 15 gol fatti e 15 subiti in 10 gare), Eintracht Frankfurt 1.50 (7° con 15 punti, 16 fatti e 20 subiti in 10 gare). Somma attesa 3.42 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-2"
         },
         {
           "partita": "Frosinone - Parma",
@@ -881,8 +881,8 @@
           "probabilita_modello": 0.65,
           "confidenza_dati": "MEDIA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Ipswich Town 1.68 gol attesi (16° con 11 punti, 15 gol fatti e 22 subiti in 11 gare), Aston Villa 1.56 (12° con 14 punti, 14 fatti e 17 subiti in 11 gare). Somma attesa 3.24 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-2"
         },
         {
           "partita": "1. FC Köln - SV Elversberg",
@@ -911,8 +911,8 @@
           "probabilita_modello": 0.63,
           "confidenza_dati": "MEDIA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Torino 1.28 gol attesi (13° con 14 punti, 15 gol fatti e 18 subiti in 12 gare), Lazio 1.93 (1° con 32 punti, 28 fatti e 9 subiti in 12 gare). Somma attesa 3.21 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-2"
         },
         {
           "partita": "Cagliari - Milan",
@@ -998,8 +998,8 @@
           "probabilita_modello": 0.63,
           "confidenza_dati": "MEDIA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Angers SCO 1.41 gol attesi (17° con 8 punti, 9 gol fatti e 23 subiti in 11 gare), RC Lens 1.73 (11° con 14 punti, 18 fatti e 16 subiti in 11 gare). Somma attesa 3.14 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-5"
         },
         {
           "partita": "Crystal Palace - Hull City",

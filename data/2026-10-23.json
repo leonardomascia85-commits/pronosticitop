@@ -5489,8 +5489,8 @@
           "probabilita_modello": 0.85,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): PSV 3.25 gol attesi (1° con 29 punti, 44 gol fatti e 16 subiti in 13 gare), Go Ahead Eagles 1.54 (9° con 17 punti, 24 fatti e 28 subiti in 13 gare). Somma attesa 4.79 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "4-0"
         },
         {
           "partita": "Paris Saint-Germain - FC Lorient",
@@ -5593,8 +5593,8 @@
           "probabilita_modello": 0.85,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): PSV 3.25 gol attesi (1° con 29 punti, 44 gol fatti e 16 subiti in 13 gare), Go Ahead Eagles 1.54 (9° con 17 punti, 24 fatti e 28 subiti in 13 gare). Somma attesa 4.79 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "4-0"
         },
         {
           "partita": "Inter - Genoa",
@@ -5697,8 +5697,8 @@
           "probabilita_modello": 0.85,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): PSV 3.25 gol attesi (1° con 29 punti, 44 gol fatti e 16 subiti in 13 gare), Go Ahead Eagles 1.54 (9° con 17 punti, 24 fatti e 28 subiti in 13 gare). Somma attesa 4.79 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "4-0"
         },
         {
           "partita": "Feyenoord - Ajax",

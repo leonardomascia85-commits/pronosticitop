@@ -196,9 +196,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Elche 1.24 gol attesi (18° con 11 punti, 15 gol fatti e 21 subiti in 13 gare), Atlético Madrid 1.78 (3° con 31 punti, 26 fatti e 10 subiti in 13 gare). Somma attesa 3.02 gol. Correzione per squadra molto offensiva applicata.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "2-3",
+        "aggiornato": "2026-11-28T20:15:00Z"
       },
       "pick_corner": {
         "esito": "under",

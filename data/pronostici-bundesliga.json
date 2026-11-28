@@ -298,9 +298,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): VfB Stuttgart 1.92 gol attesi (8° con 13 punti, 15 gol fatti e 15 subiti in 10 gare), Eintracht Frankfurt 1.50 (7° con 15 punti, 16 fatti e 20 subiti in 10 gare). Somma attesa 3.42 gol.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "2-2",
+        "aggiornato": "2026-11-28T20:15:00Z"
       },
       "pick_corner": {
         "esito": "over",
