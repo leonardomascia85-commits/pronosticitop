@@ -1,6 +1,11 @@
 {
   "settimane": [
     {
+      "id": "infra-2026-11-30",
+      "titolo": "Turno infrasettimanale del 1-3 dicembre 2026",
+      "file": "infra-2026-11-30.json"
+    },
+    {
       "id": "infra-2026-11-23",
       "titolo": "Turno infrasettimanale del 24-25 novembre 2026",
       "file": "infra-2026-11-23.json"
