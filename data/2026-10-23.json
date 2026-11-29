@@ -2,7 +2,7 @@
   "id": "2026-10-23",
   "titolo": "Turno del 23-26 ottobre 2026",
   "generato_il": "2026-10-20",
-  "aggiornato_il": "2026-11-28",
+  "aggiornato_il": "2026-11-29",
   "stato": "pubblicata",
   "campionati_coperti": [
     "Bundesliga",
@@ -5519,8 +5519,8 @@
           "probabilita_modello": 0.83,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Brighton & Hove Albion 2.30 gol attesi (2° con 22 punti, 26 gol fatti e 9 subiti in 11 gare), Newcastle United 1.17 (13° con 13 punti, 15 fatti e 18 subiti in 11 gare). Somma attesa 3.46 gol. Correzione per squadra molto offensiva applicata. Orario da confermare.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "0-1"
         },
         {
           "partita": "Feyenoord - Ajax",
@@ -5623,8 +5623,8 @@
           "probabilita_modello": 0.83,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Brighton & Hove Albion 2.30 gol attesi (2° con 22 punti, 26 gol fatti e 9 subiti in 11 gare), Newcastle United 1.17 (13° con 13 punti, 15 fatti e 18 subiti in 11 gare). Somma attesa 3.46 gol. Correzione per squadra molto offensiva applicata. Orario da confermare.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "0-1"
         },
         {
           "partita": "Feyenoord - Ajax",
@@ -5742,7 +5742,7 @@
       "quota_max": 3,
       "quota_combinata": 1.48,
       "probabilita_combinata": 0.677,
-      "stato": "pubblicata",
+      "stato": "archiviata",
       "eventi": [
         {
           "partita": "Brighton & Hove Albion - Newcastle United",
@@ -5756,8 +5756,8 @@
           "probabilita_modello": 0.83,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Brighton & Hove Albion 2.30 gol attesi (2° con 22 punti, 26 gol fatti e 9 subiti in 11 gare), Newcastle United 1.17 (13° con 13 punti, 15 fatti e 18 subiti in 11 gare). Somma attesa 3.46 gol. Correzione per squadra molto offensiva applicata. Orario da confermare.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "0-1"
         },
         {
           "partita": "Feyenoord - Ajax",
@@ -5771,8 +5771,8 @@
           "probabilita_modello": 0.95,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Feyenoord 2.49 gol attesi (5° con 25 punti, 38 gol fatti e 20 subiti in 13 gare), Ajax 2.17 (2° con 28 punti, 35 fatti e 15 subiti in 13 gare). Somma attesa 4.66 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-1"
         },
         {
           "partita": "Deportivo de La Coruña - FC Barcelona",
@@ -5786,8 +5786,8 @@
           "probabilita_modello": 0.92,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Deportivo de La Coruña 1.45 gol attesi (12° con 15 punti, 16 gol fatti e 17 subiti in 13 gare), FC Barcelona 2.71 (1° con 36 punti, 51 fatti e 15 subiti in 13 gare). Somma attesa 4.16 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-5"
         },
         {
           "partita": "Roma - Monza",
@@ -5804,7 +5804,9 @@
           "esito": null,
           "risultato_reale": null
         }
-      ]
+      ],
+      "esito_finale": "persa",
+      "archiviata_il": "2026-11-29T18:06:32.518524+00:00"
     },
     {
       "id": "L5-24",
@@ -5873,8 +5875,8 @@
           "probabilita_modello": 0.92,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Deportivo de La Coruña 1.45 gol attesi (12° con 15 punti, 16 gol fatti e 17 subiti in 13 gare), FC Barcelona 2.71 (1° con 36 punti, 51 fatti e 15 subiti in 13 gare). Somma attesa 4.16 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-5"
         },
         {
           "partita": "Fenerbahçe - Erzurumspor",
@@ -5888,8 +5890,8 @@
           "probabilita_modello": 0.86,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Fenerbahçe 2.40 gol attesi (6° con 20 punti, 31 gol fatti e 12 subiti in 12 gare), Erzurumspor 1.03 (13° con 14 punti, 10 fatti e 18 subiti in 12 gare). Somma attesa 3.43 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "3-0"
         }
       ],
       "esito_finale": "persa",
@@ -5947,8 +5949,8 @@
           "probabilita_modello": 0.83,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Brighton & Hove Albion 2.30 gol attesi (2° con 22 punti, 26 gol fatti e 9 subiti in 11 gare), Newcastle United 1.17 (13° con 13 punti, 15 fatti e 18 subiti in 11 gare). Somma attesa 3.46 gol. Correzione per squadra molto offensiva applicata. Orario da confermare.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "0-1"
         },
         {
           "partita": "Feyenoord - Ajax",
@@ -5977,8 +5979,8 @@
           "probabilita_modello": 0.92,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Deportivo de La Coruña 1.45 gol attesi (12° con 15 punti, 16 gol fatti e 17 subiti in 13 gare), FC Barcelona 2.71 (1° con 36 punti, 51 fatti e 15 subiti in 13 gare). Somma attesa 4.16 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-5"
         },
         {
           "partita": "Fenerbahçe - Erzurumspor",
@@ -5992,8 +5994,8 @@
           "probabilita_modello": 0.86,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Fenerbahçe 2.40 gol attesi (6° con 20 punti, 31 gol fatti e 12 subiti in 12 gare), Erzurumspor 1.03 (13° con 14 punti, 10 fatti e 18 subiti in 12 gare). Somma attesa 3.43 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "3-0"
         }
       ],
       "esito_finale": "persa",
@@ -6036,8 +6038,8 @@
           "probabilita_modello": 0.83,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Brighton & Hove Albion 2.30 gol attesi (2° con 22 punti, 26 gol fatti e 9 subiti in 11 gare), Newcastle United 1.17 (13° con 13 punti, 15 fatti e 18 subiti in 11 gare). Somma attesa 3.46 gol. Correzione per squadra molto offensiva applicata. Orario da confermare.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "0-1"
         },
         {
           "partita": "Feyenoord - Ajax",
@@ -6066,8 +6068,8 @@
           "probabilita_modello": 0.92,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Deportivo de La Coruña 1.45 gol attesi (12° con 15 punti, 16 gol fatti e 17 subiti in 13 gare), FC Barcelona 2.71 (1° con 36 punti, 51 fatti e 15 subiti in 13 gare). Somma attesa 4.16 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-5"
         },
         {
           "partita": "Roma - Monza",
@@ -6096,8 +6098,8 @@
           "probabilita_modello": 0.86,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Fenerbahçe 2.40 gol attesi (6° con 20 punti, 31 gol fatti e 12 subiti in 12 gare), Erzurumspor 1.03 (13° con 14 punti, 10 fatti e 18 subiti in 12 gare). Somma attesa 3.43 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "3-0"
         },
         {
           "partita": "Espanyol - Getafe",
@@ -6126,7 +6128,7 @@
       "quota_max": 4,
       "quota_combinata": 1.66,
       "probabilita_combinata": 0.602,
-      "stato": "pubblicata",
+      "stato": "archiviata",
       "eventi": [
         {
           "partita": "Brighton & Hove Albion - Newcastle United",
@@ -6140,8 +6142,8 @@
           "probabilita_modello": 0.83,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Brighton & Hove Albion 2.30 gol attesi (2° con 22 punti, 26 gol fatti e 9 subiti in 11 gare), Newcastle United 1.17 (13° con 13 punti, 15 fatti e 18 subiti in 11 gare). Somma attesa 3.46 gol. Correzione per squadra molto offensiva applicata. Orario da confermare.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "0-1"
         },
         {
           "partita": "Sunderland - Tottenham Hotspur",
@@ -6155,8 +6157,8 @@
           "probabilita_modello": 0.89,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Sunderland 1.17 gol attesi (18° con 9 punti, 8 gol fatti e 17 subiti in 11 gare), Tottenham Hotspur 1.33 (10° con 15 punti, 12 fatti e 11 subiti in 11 gare). Somma attesa 2.51 gol. Orario da confermare.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "0-2"
         },
         {
           "partita": "Feyenoord - Ajax",
@@ -6170,8 +6172,8 @@
           "probabilita_modello": 0.95,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Feyenoord 2.49 gol attesi (5° con 25 punti, 38 gol fatti e 20 subiti in 13 gare), Ajax 2.17 (2° con 28 punti, 35 fatti e 15 subiti in 13 gare). Somma attesa 4.66 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-1"
         },
         {
           "partita": "Deportivo de La Coruña - FC Barcelona",
@@ -6185,8 +6187,8 @@
           "probabilita_modello": 0.92,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Deportivo de La Coruña 1.45 gol attesi (12° con 15 punti, 16 gol fatti e 17 subiti in 13 gare), FC Barcelona 2.71 (1° con 36 punti, 51 fatti e 15 subiti in 13 gare). Somma attesa 4.16 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-5"
         },
         {
           "partita": "Fenerbahçe - Erzurumspor",
@@ -6200,10 +6202,12 @@
           "probabilita_modello": 0.86,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Fenerbahçe 2.40 gol attesi (6° con 20 punti, 31 gol fatti e 12 subiti in 12 gare), Erzurumspor 1.03 (13° con 14 punti, 10 fatti e 18 subiti in 12 gare). Somma attesa 3.43 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "3-0"
         }
-      ]
+      ],
+      "esito_finale": "persa",
+      "archiviata_il": "2026-11-29T18:06:32.518524+00:00"
     },
     {
       "id": "L6-24",
@@ -6213,7 +6217,7 @@
       "quota_max": 5,
       "quota_combinata": 1.89,
       "probabilita_combinata": 0.53,
-      "stato": "pubblicata",
+      "stato": "archiviata",
       "eventi": [
         {
           "partita": "Brighton & Hove Albion - Newcastle United",
@@ -6227,8 +6231,8 @@
           "probabilita_modello": 0.83,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Brighton & Hove Albion 2.30 gol attesi (2° con 22 punti, 26 gol fatti e 9 subiti in 11 gare), Newcastle United 1.17 (13° con 13 punti, 15 fatti e 18 subiti in 11 gare). Somma attesa 3.46 gol. Correzione per squadra molto offensiva applicata. Orario da confermare.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "0-1"
         },
         {
           "partita": "Sunderland - Tottenham Hotspur",
@@ -6242,8 +6246,8 @@
           "probabilita_modello": 0.89,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Sunderland 1.17 gol attesi (18° con 9 punti, 8 gol fatti e 17 subiti in 11 gare), Tottenham Hotspur 1.33 (10° con 15 punti, 12 fatti e 11 subiti in 11 gare). Somma attesa 2.51 gol. Orario da confermare.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "0-2"
         },
         {
           "partita": "Feyenoord - Ajax",
@@ -6257,8 +6261,8 @@
           "probabilita_modello": 0.95,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Feyenoord 2.49 gol attesi (5° con 25 punti, 38 gol fatti e 20 subiti in 13 gare), Ajax 2.17 (2° con 28 punti, 35 fatti e 15 subiti in 13 gare). Somma attesa 4.66 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-1"
         },
         {
           "partita": "Deportivo de La Coruña - FC Barcelona",
@@ -6272,8 +6276,8 @@
           "probabilita_modello": 0.92,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Deportivo de La Coruña 1.45 gol attesi (12° con 15 punti, 16 gol fatti e 17 subiti in 13 gare), FC Barcelona 2.71 (1° con 36 punti, 51 fatti e 15 subiti in 13 gare). Somma attesa 4.16 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-5"
         },
         {
           "partita": "Roma - Monza",
@@ -6302,10 +6306,12 @@
           "probabilita_modello": 0.86,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Fenerbahçe 2.40 gol attesi (6° con 20 punti, 31 gol fatti e 12 subiti in 12 gare), Erzurumspor 1.03 (13° con 14 punti, 10 fatti e 18 subiti in 12 gare). Somma attesa 3.43 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "3-0"
         }
-      ]
+      ],
+      "esito_finale": "persa",
+      "archiviata_il": "2026-11-29T18:06:32.518524+00:00"
     },
     {
       "id": "L7-27",
@@ -6315,7 +6321,7 @@
       "quota_max": 6,
       "quota_combinata": 2.19,
       "probabilita_combinata": 0.456,
-      "stato": "pubblicata",
+      "stato": "archiviata",
       "eventi": [
         {
           "partita": "Brighton & Hove Albion - Newcastle United",
@@ -6329,8 +6335,8 @@
           "probabilita_modello": 0.83,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Brighton & Hove Albion 2.30 gol attesi (2° con 22 punti, 26 gol fatti e 9 subiti in 11 gare), Newcastle United 1.17 (13° con 13 punti, 15 fatti e 18 subiti in 11 gare). Somma attesa 3.46 gol. Correzione per squadra molto offensiva applicata. Orario da confermare.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "0-1"
         },
         {
           "partita": "Sunderland - Tottenham Hotspur",
@@ -6344,8 +6350,8 @@
           "probabilita_modello": 0.89,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Sunderland 1.17 gol attesi (18° con 9 punti, 8 gol fatti e 17 subiti in 11 gare), Tottenham Hotspur 1.33 (10° con 15 punti, 12 fatti e 11 subiti in 11 gare). Somma attesa 2.51 gol. Orario da confermare.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "0-2"
         },
         {
           "partita": "Feyenoord - Ajax",
@@ -6359,8 +6365,8 @@
           "probabilita_modello": 0.95,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Feyenoord 2.49 gol attesi (5° con 25 punti, 38 gol fatti e 20 subiti in 13 gare), Ajax 2.17 (2° con 28 punti, 35 fatti e 15 subiti in 13 gare). Somma attesa 4.66 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-1"
         },
         {
           "partita": "Deportivo de La Coruña - FC Barcelona",
@@ -6374,8 +6380,8 @@
           "probabilita_modello": 0.92,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Deportivo de La Coruña 1.45 gol attesi (12° con 15 punti, 16 gol fatti e 17 subiti in 13 gare), FC Barcelona 2.71 (1° con 36 punti, 51 fatti e 15 subiti in 13 gare). Somma attesa 4.16 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-5"
         },
         {
           "partita": "Roma - Monza",
@@ -6404,8 +6410,8 @@
           "probabilita_modello": 0.86,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Fenerbahçe 2.40 gol attesi (6° con 20 punti, 31 gol fatti e 12 subiti in 12 gare), Erzurumspor 1.03 (13° con 14 punti, 10 fatti e 18 subiti in 12 gare). Somma attesa 3.43 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "3-0"
         },
         {
           "partita": "Espanyol - Getafe",
@@ -6416,6 +6422,386 @@
           "esito_pick": "1X",
           "probabilita_stimata": 0.86,
           "quota_stimata": 1.16,
+          "probabilita_modello": 0.78,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Espanyol 1.58 gol attesi (11° con 15 punti, 14 gol fatti e 14 subiti in 13 gare), Getafe 0.97 (17° con 12 punti, 8 fatti e 21 subiti in 13 gare). Somma attesa 2.56 gol.",
+          "esito": null,
+          "risultato_reale": null
+        }
+      ],
+      "esito_finale": "persa",
+      "archiviata_il": "2026-11-29T18:06:32.518524+00:00"
+    },
+    {
+      "id": "L4-28",
+      "livello_rischio": 4,
+      "fascia": 1,
+      "rischio": "Rischio basso",
+      "quota_max": 3,
+      "quota_combinata": 2.11,
+      "probabilita_combinata": 0.474,
+      "stato": "pubblicata",
+      "eventi": [
+        {
+          "partita": "NEC Nijmegen - FC Twente",
+          "campionato": "Eredivisie",
+          "data": "2026-11-29T20:00:00+01:00",
+          "mercato": "DC",
+          "pronostico": "NEC Nijmegen o FC Twente",
+          "esito_pick": "12",
+          "probabilita_stimata": 0.82,
+          "quota_stimata": 1.23,
+          "probabilita_modello": 0.78,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): NEC Nijmegen 1.55 gol attesi (12° con 14 punti, 21 gol fatti e 25 subiti in 13 gare), FC Twente 2.18 (3° con 27 punti, 32 fatti e 13 subiti in 13 gare). Somma attesa 3.73 gol. Correzione per squadra molto offensiva applicata.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Olympique Lyonnais - AS Monaco",
+          "campionato": "Ligue 1",
+          "data": "2026-11-29T20:45:00+01:00",
+          "mercato": "DC",
+          "pronostico": "Olympique Lyonnais o pareggio",
+          "esito_pick": "1X",
+          "probabilita_stimata": 0.83,
+          "quota_stimata": 1.2,
+          "probabilita_modello": 0.73,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Olympique Lyonnais 1.52 gol attesi (4° con 20 punti, 16 gol fatti e 9 subiti in 11 gare), AS Monaco 1.13 (8° con 17 punti, 14 fatti e 12 subiti in 11 gare). Somma attesa 2.66 gol.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Espanyol - Getafe",
+          "campionato": "La Liga",
+          "data": "2026-11-30T21:00:00+01:00",
+          "mercato": "DC",
+          "pronostico": "Espanyol o pareggio",
+          "esito_pick": "1X",
+          "probabilita_stimata": 0.85,
+          "quota_stimata": 1.17,
+          "probabilita_modello": 0.78,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Espanyol 1.58 gol attesi (11° con 15 punti, 14 gol fatti e 14 subiti in 13 gare), Getafe 0.97 (17° con 12 punti, 8 fatti e 21 subiti in 13 gare). Somma attesa 2.56 gol.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Beşiktaş - Galatasaray",
+          "campionato": "Süper Lig",
+          "data": "2026-11-30T21:00:00+03:00",
+          "mercato": "DC",
+          "pronostico": "Beşiktaş o Galatasaray",
+          "esito_pick": "12",
+          "probabilita_stimata": 0.82,
+          "quota_stimata": 1.23,
+          "probabilita_modello": 0.78,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Beşiktaş 2.11 gol attesi (3° con 25 punti, 27 gol fatti e 14 subiti in 12 gare), Galatasaray 1.85 (1° con 31 punti, 29 fatti e 16 subiti in 12 gare). Somma attesa 3.96 gol. Correzione per squadra molto offensiva applicata.",
+          "esito": null,
+          "risultato_reale": null
+        }
+      ]
+    },
+    {
+      "id": "L5-26",
+      "livello_rischio": 5,
+      "fascia": 1,
+      "rischio": "Rischio basso",
+      "quota_max": 4,
+      "quota_combinata": 2.73,
+      "probabilita_combinata": 0.366,
+      "stato": "pubblicata",
+      "eventi": [
+        {
+          "partita": "Borussia Dortmund - Bayer 04 Leverkusen",
+          "campionato": "Bundesliga",
+          "data": "2026-11-29T19:30:00+01:00",
+          "mercato": "DC",
+          "pronostico": "Borussia Dortmund o Bayer 04 Leverkusen",
+          "esito_pick": "12",
+          "probabilita_stimata": 0.81,
+          "quota_stimata": 1.24,
+          "probabilita_modello": 0.76,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Borussia Dortmund 1.89 gol attesi (1° con 24 punti, 17 gol fatti e 7 subiti in 10 gare), Bayer 04 Leverkusen 1.65 (5° con 19 punti, 24 fatti e 17 subiti in 10 gare). Somma attesa 3.54 gol. Correzione per squadra molto offensiva applicata.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Real Sociedad - Sevilla",
+          "campionato": "La Liga",
+          "data": "2026-11-29T21:00:00+01:00",
+          "mercato": "DC",
+          "pronostico": "Real Sociedad o Sevilla",
+          "esito_pick": "12",
+          "probabilita_stimata": 0.81,
+          "quota_stimata": 1.24,
+          "probabilita_modello": 0.76,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Real Sociedad 1.88 gol attesi (5° con 22 punti, 23 gol fatti e 23 subiti in 13 gare), Sevilla 1.53 (6° con 19 punti, 18 fatti e 20 subiti in 13 gare). Somma attesa 3.41 gol. Correzione per squadra molto offensiva applicata.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Lecce - Atalanta",
+          "campionato": "Serie A",
+          "data": "2026-11-30T18:30:00+01:00",
+          "mercato": "DC",
+          "pronostico": "Lecce o Atalanta",
+          "esito_pick": "12",
+          "probabilita_stimata": 0.81,
+          "quota_stimata": 1.24,
+          "probabilita_modello": 0.76,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Lecce 1.72 gol attesi (15° con 10 punti, 12 gol fatti e 25 subiti in 12 gare), Atalanta 1.79 (12° con 15 punti, 21 fatti e 24 subiti in 12 gare). Somma attesa 3.52 gol. Correzione per squadra molto offensiva applicata.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Cagliari - Milan",
+          "campionato": "Serie A",
+          "data": "2026-11-30T20:45:00+01:00",
+          "mercato": "DC",
+          "pronostico": "Cagliari o Milan",
+          "esito_pick": "12",
+          "probabilita_stimata": 0.81,
+          "quota_stimata": 1.24,
+          "probabilita_modello": 0.76,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Cagliari 1.28 gol attesi (11° con 16 punti, 10 gol fatti e 17 subiti in 12 gare), Milan 1.90 (4° con 27 punti, 28 fatti e 14 subiti in 12 gare). Somma attesa 3.18 gol. Correzione per squadra molto offensiva applicata.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Espanyol - Getafe",
+          "campionato": "La Liga",
+          "data": "2026-11-30T21:00:00+01:00",
+          "mercato": "DC",
+          "pronostico": "Espanyol o pareggio",
+          "esito_pick": "1X",
+          "probabilita_stimata": 0.85,
+          "quota_stimata": 1.17,
+          "probabilita_modello": 0.78,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Espanyol 1.58 gol attesi (11° con 15 punti, 14 gol fatti e 14 subiti in 13 gare), Getafe 0.97 (17° con 12 punti, 8 fatti e 21 subiti in 13 gare). Somma attesa 2.56 gol.",
+          "esito": null,
+          "risultato_reale": null
+        }
+      ]
+    },
+    {
+      "id": "L6-25",
+      "livello_rischio": 6,
+      "fascia": 1,
+      "rischio": "Rischio basso",
+      "quota_max": 5,
+      "quota_combinata": 3.42,
+      "probabilita_combinata": 0.292,
+      "stato": "pubblicata",
+      "eventi": [
+        {
+          "partita": "Corinthians - Grêmio",
+          "campionato": "Brasileirão",
+          "data": "2026-11-29T18:30:00-03:00",
+          "mercato": "DC",
+          "pronostico": "Corinthians o Grêmio",
+          "esito_pick": "12",
+          "probabilita_stimata": 0.79,
+          "quota_stimata": 1.27,
+          "probabilita_modello": 0.72,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Corinthians 1.45 gol attesi (15° con 41 punti, 41 gol fatti e 43 subiti in 36 gare), Grêmio 1.17 (16° con 41 punti, 40 fatti e 47 subiti in 36 gare). Somma attesa 2.62 gol.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Internacional - Red Bull Bragantino",
+          "campionato": "Brasileirão",
+          "data": "2026-11-29T18:30:00-03:00",
+          "mercato": "DC",
+          "pronostico": "Internacional o Red Bull Bragantino",
+          "esito_pick": "12",
+          "probabilita_stimata": 0.79,
+          "quota_stimata": 1.27,
+          "probabilita_modello": 0.72,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Internacional 1.36 gol attesi (18° con 38 punti, 41 gol fatti e 49 subiti in 36 gare), Red Bull Bragantino 1.32 (8° con 50 punti, 46 fatti e 41 subiti in 36 gare). Somma attesa 2.68 gol.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "NEC Nijmegen - FC Twente",
+          "campionato": "Eredivisie",
+          "data": "2026-11-29T20:00:00+01:00",
+          "mercato": "DC",
+          "pronostico": "NEC Nijmegen o FC Twente",
+          "esito_pick": "12",
+          "probabilita_stimata": 0.82,
+          "quota_stimata": 1.23,
+          "probabilita_modello": 0.78,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): NEC Nijmegen 1.55 gol attesi (12° con 14 punti, 21 gol fatti e 25 subiti in 13 gare), FC Twente 2.18 (3° con 27 punti, 32 fatti e 13 subiti in 13 gare). Somma attesa 3.73 gol. Correzione per squadra molto offensiva applicata.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Olympique Lyonnais - AS Monaco",
+          "campionato": "Ligue 1",
+          "data": "2026-11-29T20:45:00+01:00",
+          "mercato": "DC",
+          "pronostico": "Olympique Lyonnais o pareggio",
+          "esito_pick": "1X",
+          "probabilita_stimata": 0.83,
+          "quota_stimata": 1.2,
+          "probabilita_modello": 0.73,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Olympique Lyonnais 1.52 gol attesi (4° con 20 punti, 16 gol fatti e 9 subiti in 11 gare), AS Monaco 1.13 (8° con 17 punti, 14 fatti e 12 subiti in 11 gare). Somma attesa 2.66 gol.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Göztepe - Trabzonspor",
+          "campionato": "Süper Lig",
+          "data": "2026-11-30T19:00:00+03:00",
+          "mercato": "DC",
+          "pronostico": "Göztepe o Trabzonspor",
+          "esito_pick": "12",
+          "probabilita_stimata": 0.81,
+          "quota_stimata": 1.24,
+          "probabilita_modello": 0.76,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Göztepe 1.59 gol attesi (9° con 18 punti, 23 gol fatti e 19 subiti in 12 gare), Trabzonspor 1.91 (2° con 28 punti, 27 fatti e 8 subiti in 12 gare). Somma attesa 3.50 gol. Correzione per squadra molto offensiva applicata.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Espanyol - Getafe",
+          "campionato": "La Liga",
+          "data": "2026-11-30T21:00:00+01:00",
+          "mercato": "DC",
+          "pronostico": "Espanyol o pareggio",
+          "esito_pick": "1X",
+          "probabilita_stimata": 0.85,
+          "quota_stimata": 1.17,
+          "probabilita_modello": 0.78,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Espanyol 1.58 gol attesi (11° con 15 punti, 14 gol fatti e 14 subiti in 13 gare), Getafe 0.97 (17° con 12 punti, 8 fatti e 21 subiti in 13 gare). Somma attesa 2.56 gol.",
+          "esito": null,
+          "risultato_reale": null
+        }
+      ]
+    },
+    {
+      "id": "L7-28",
+      "livello_rischio": 7,
+      "fascia": 1,
+      "rischio": "Rischio basso",
+      "quota_max": 6,
+      "quota_combinata": 4.44,
+      "probabilita_combinata": 0.225,
+      "stato": "pubblicata",
+      "eventi": [
+        {
+          "partita": "Vitória - Santos",
+          "campionato": "Brasileirão",
+          "data": "2026-11-29T16:00:00-03:00",
+          "mercato": "DC",
+          "pronostico": "Vitória o Santos",
+          "esito_pick": "12",
+          "probabilita_stimata": 0.79,
+          "quota_stimata": 1.26,
+          "probabilita_modello": 0.73,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Vitória 1.52 gol attesi (13° con 44 punti, 42 gol fatti e 54 subiti in 36 gare), Santos 1.44 (9° con 50 punti, 51 fatti e 51 subiti in 36 gare). Somma attesa 2.96 gol.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Mirassol - Athletico-PR",
+          "campionato": "Brasileirão",
+          "data": "2026-11-29T18:30:00-03:00",
+          "mercato": "DC",
+          "pronostico": "Mirassol o Athletico-PR",
+          "esito_pick": "12",
+          "probabilita_stimata": 0.79,
+          "quota_stimata": 1.26,
+          "probabilita_modello": 0.73,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Mirassol 1.42 gol attesi (17° con 41 punti, 39 gol fatti e 49 subiti in 36 gare), Athletico-PR 1.44 (5° con 57 punti, 56 fatti e 47 subiti in 36 gare). Somma attesa 2.86 gol.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Atlético-MG - Vasco da Gama",
+          "campionato": "Brasileirão",
+          "data": "2026-11-29T19:30:00-03:00",
+          "mercato": "DC",
+          "pronostico": "Atlético-MG o Vasco da Gama",
+          "esito_pick": "12",
+          "probabilita_stimata": 0.79,
+          "quota_stimata": 1.26,
+          "probabilita_modello": 0.73,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Atlético-MG 1.58 gol attesi (7° con 52 punti, 45 gol fatti e 41 subiti in 36 gare), Vasco da Gama 1.23 (10° con 47 punti, 47 fatti e 52 subiti in 36 gare). Somma attesa 2.81 gol.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "NEC Nijmegen - FC Twente",
+          "campionato": "Eredivisie",
+          "data": "2026-11-29T20:00:00+01:00",
+          "mercato": "DC",
+          "pronostico": "NEC Nijmegen o FC Twente",
+          "esito_pick": "12",
+          "probabilita_stimata": 0.82,
+          "quota_stimata": 1.23,
+          "probabilita_modello": 0.78,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): NEC Nijmegen 1.55 gol attesi (12° con 14 punti, 21 gol fatti e 25 subiti in 13 gare), FC Twente 2.18 (3° con 27 punti, 32 fatti e 13 subiti in 13 gare). Somma attesa 3.73 gol. Correzione per squadra molto offensiva applicata.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Olympique Lyonnais - AS Monaco",
+          "campionato": "Ligue 1",
+          "data": "2026-11-29T20:45:00+01:00",
+          "mercato": "DC",
+          "pronostico": "Olympique Lyonnais o pareggio",
+          "esito_pick": "1X",
+          "probabilita_stimata": 0.83,
+          "quota_stimata": 1.2,
+          "probabilita_modello": 0.73,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Olympique Lyonnais 1.52 gol attesi (4° con 20 punti, 16 gol fatti e 9 subiti in 11 gare), AS Monaco 1.13 (8° con 17 punti, 14 fatti e 12 subiti in 11 gare). Somma attesa 2.66 gol.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Como - Juventus",
+          "campionato": "Serie A",
+          "data": "2026-11-29T20:45:00+01:00",
+          "mercato": "DC",
+          "pronostico": "Como o Juventus",
+          "esito_pick": "12",
+          "probabilita_stimata": 0.79,
+          "quota_stimata": 1.26,
+          "probabilita_modello": 0.73,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Como 1.57 gol attesi (5° con 26 punti, 20 gol fatti e 10 subiti in 12 gare), Juventus 1.25 (6° con 21 punti, 19 fatti e 12 subiti in 12 gare). Somma attesa 2.82 gol.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Espanyol - Getafe",
+          "campionato": "La Liga",
+          "data": "2026-11-30T21:00:00+01:00",
+          "mercato": "DC",
+          "pronostico": "Espanyol o pareggio",
+          "esito_pick": "1X",
+          "probabilita_stimata": 0.85,
+          "quota_stimata": 1.17,
           "probabilita_modello": 0.78,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Espanyol 1.58 gol attesi (11° con 15 punti, 14 gol fatti e 14 subiti in 13 gare), Getafe 0.97 (17° con 12 punti, 8 fatti e 21 subiti in 13 gare). Somma attesa 2.56 gol.",

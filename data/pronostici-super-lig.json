@@ -308,9 +308,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Fenerbahçe 2.40 gol attesi (6° con 20 punti, 31 gol fatti e 12 subiti in 12 gare), Erzurumspor 1.03 (13° con 14 punti, 10 fatti e 18 subiti in 12 gare). Somma attesa 3.43 gol. Correzione per squadra molto offensiva applicata.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "3-0",
+        "aggiornato": "2026-11-29T18:20:00Z"
       }
     },
     {

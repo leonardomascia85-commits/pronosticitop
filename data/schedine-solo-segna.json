@@ -8351,7 +8351,7 @@
       "variante": "quota_max",
       "quota_combinata": 1.35,
       "probabilita_combinata": 0.739,
-      "stato": "pubblicata",
+      "stato": "archiviata",
       "eventi": [
         {
           "partita": "Roma - Monza",
@@ -8380,8 +8380,8 @@
           "probabilita_modello": 0.95,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): FC Groningen 3.00 gol attesi (10° con 15 punti, 30 gol fatti e 31 subiti in 13 gare), Willem II 1.58 (18° con 3 punti, 12 fatti e 42 subiti in 13 gare). Somma attesa 4.59 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-1"
         },
         {
           "partita": "Inter - Genoa",
@@ -8395,8 +8395,8 @@
           "probabilita_modello": 0.91,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Inter 2.38 gol attesi (3° con 29 punti, 32 gol fatti e 17 subiti in 12 gare), Genoa 1.28 (10° con 16 punti, 13 fatti e 16 subiti in 12 gare). Somma attesa 3.66 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "4-0"
         },
         {
           "partita": "Brighton & Hove Albion - Newcastle United",
@@ -8410,12 +8410,14 @@
           "probabilita_modello": 0.9,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Brighton & Hove Albion 2.30 gol attesi (2° con 22 punti, 26 gol fatti e 9 subiti in 11 gare), Newcastle United 1.17 (13° con 13 punti, 15 fatti e 18 subiti in 11 gare). Somma attesa 3.46 gol. Correzione per squadra molto offensiva applicata. Orario da confermare.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "0-1"
         }
       ],
       "quota_max": 4,
-      "quota_rispettata": true
+      "quota_rispettata": true,
+      "esito_finale": "persa",
+      "archiviata_il": "2026-11-29T18:06:32.518524+00:00"
     },
     {
       "id": "L5-22",
@@ -8423,7 +8425,7 @@
       "variante": "libera",
       "quota_combinata": 1.47,
       "probabilita_combinata": 0.68,
-      "stato": "pubblicata",
+      "stato": "archiviata",
       "eventi": [
         {
           "partita": "PSV - Go Ahead Eagles",
@@ -8437,8 +8439,8 @@
           "probabilita_modello": 0.96,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): PSV 3.25 gol attesi (1° con 29 punti, 44 gol fatti e 16 subiti in 13 gare), Go Ahead Eagles 1.54 (9° con 17 punti, 24 fatti e 28 subiti in 13 gare). Somma attesa 4.79 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "4-0"
         },
         {
           "partita": "SC Cambuur - Sparta Rotterdam",
@@ -8452,8 +8454,8 @@
           "probabilita_modello": 0.93,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): SC Cambuur 2.62 gol attesi (8° con 18 punti, 28 gol fatti e 29 subiti in 13 gare), Sparta Rotterdam 1.82 (14° con 12 punti, 22 fatti e 34 subiti in 13 gare). Somma attesa 4.45 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-2"
         },
         {
           "partita": "SV Werder Bremen - Borussia Mönchengladbach",
@@ -8467,8 +8469,8 @@
           "probabilita_modello": 0.92,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): SV Werder Bremen 2.51 gol attesi (6° con 18 punti, 21 gol fatti e 15 subiti in 10 gare), Borussia Mönchengladbach 1.36 (18° con 4 punti, 12 fatti e 26 subiti in 10 gare). Somma attesa 3.87 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "3-3"
         },
         {
           "partita": "Feyenoord - Ajax",
@@ -8482,8 +8484,8 @@
           "probabilita_modello": 0.92,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Feyenoord 2.49 gol attesi (5° con 25 punti, 38 gol fatti e 20 subiti in 13 gare), Ajax 2.17 (2° con 28 punti, 35 fatti e 15 subiti in 13 gare). Somma attesa 4.66 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-1"
         },
         {
           "partita": "Brighton & Hove Albion - Newcastle United",
@@ -8497,10 +8499,12 @@
           "probabilita_modello": 0.9,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Brighton & Hove Albion 2.30 gol attesi (2° con 22 punti, 26 gol fatti e 9 subiti in 11 gare), Newcastle United 1.17 (13° con 13 punti, 15 fatti e 18 subiti in 11 gare). Somma attesa 3.46 gol. Correzione per squadra molto offensiva applicata. Orario da confermare.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "0-1"
         }
-      ]
+      ],
+      "esito_finale": "persa",
+      "archiviata_il": "2026-11-29T18:06:32.518524+00:00"
     },
     {
       "id": "L7-25",
@@ -8508,7 +8512,7 @@
       "variante": "libera",
       "quota_combinata": 1.85,
       "probabilita_combinata": 0.539,
-      "stato": "pubblicata",
+      "stato": "archiviata",
       "eventi": [
         {
           "partita": "Roma - Monza",
@@ -8537,8 +8541,8 @@
           "probabilita_modello": 0.93,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): SC Cambuur 2.62 gol attesi (8° con 18 punti, 28 gol fatti e 29 subiti in 13 gare), Sparta Rotterdam 1.82 (14° con 12 punti, 22 fatti e 34 subiti in 13 gare). Somma attesa 4.45 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-2"
         },
         {
           "partita": "SV Werder Bremen - Borussia Mönchengladbach",
@@ -8552,8 +8556,8 @@
           "probabilita_modello": 0.92,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): SV Werder Bremen 2.51 gol attesi (6° con 18 punti, 21 gol fatti e 15 subiti in 10 gare), Borussia Mönchengladbach 1.36 (18° con 4 punti, 12 fatti e 26 subiti in 10 gare). Somma attesa 3.87 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "3-3"
         },
         {
           "partita": "Feyenoord - Ajax",
@@ -8567,8 +8571,8 @@
           "probabilita_modello": 0.92,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Feyenoord 2.49 gol attesi (5° con 25 punti, 38 gol fatti e 20 subiti in 13 gare), Ajax 2.17 (2° con 28 punti, 35 fatti e 15 subiti in 13 gare). Somma attesa 4.66 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-1"
         },
         {
           "partita": "Brighton & Hove Albion - Newcastle United",
@@ -8582,8 +8586,8 @@
           "probabilita_modello": 0.9,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Brighton & Hove Albion 2.30 gol attesi (2° con 22 punti, 26 gol fatti e 9 subiti in 11 gare), Newcastle United 1.17 (13° con 13 punti, 15 fatti e 18 subiti in 11 gare). Somma attesa 3.46 gol. Correzione per squadra molto offensiva applicata. Orario da confermare.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "0-1"
         },
         {
           "partita": "1. FSV Mainz 05 - 1. FC Union Berlin",
@@ -8597,8 +8601,8 @@
           "probabilita_modello": 0.9,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): 1. FSV Mainz 05 2.39 gol attesi (13° con 10 punti, 19 gol fatti e 22 subiti in 10 gare), 1. FC Union Berlin 1.46 (17° con 7 punti, 8 fatti e 26 subiti in 10 gare). Somma attesa 3.85 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-1"
         },
         {
           "partita": "Frosinone - Parma",
@@ -8612,10 +8616,12 @@
           "probabilita_modello": 0.89,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Frosinone 2.22 gol attesi (7° con 20 punti, 25 gol fatti e 20 subiti in 12 gare), Parma 1.28 (17° con 8 punti, 10 fatti e 22 subiti in 12 gare). Somma attesa 3.49 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "3-0"
         }
-      ]
+      ],
+      "esito_finale": "persa",
+      "archiviata_il": "2026-11-29T18:06:32.518524+00:00"
     }
   ]
 }

@@ -349,9 +349,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): SC Freiburg 2.01 gol attesi (3° con 22 punti, 21 gol fatti e 10 subiti in 10 gare), RB Leipzig 2.21 (4° con 21 punti, 32 fatti e 14 subiti in 10 gare). Somma attesa 4.23 gol. Correzione per squadra molto offensiva applicata.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "2-2",
+        "aggiornato": "2026-11-29T18:20:00Z"
       },
       "pick_corner": {
         "esito": "over",
