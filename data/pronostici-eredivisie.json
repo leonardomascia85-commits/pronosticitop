@@ -263,9 +263,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Feyenoord 2.49 gol attesi (5° con 25 punti, 38 gol fatti e 20 subiti in 13 gare), Ajax 2.17 (2° con 28 punti, 35 fatti e 15 subiti in 13 gare). Somma attesa 4.66 gol. Correzione per squadra molto offensiva applicata.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "1-1",
+        "aggiornato": "2026-11-29T16:20:00Z"
       }
     },
     {
@@ -307,9 +307,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Fortuna Sittard 1.69 gol attesi (7° con 23 punti, 21 gol fatti e 20 subiti in 13 gare), sc Heerenveen 1.80 (6° con 24 punti, 27 fatti e 17 subiti in 13 gare). Somma attesa 3.48 gol. Correzione per squadra molto offensiva applicata.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "1-2",
+        "aggiornato": "2026-11-29T16:20:00Z"
       }
     },
     {

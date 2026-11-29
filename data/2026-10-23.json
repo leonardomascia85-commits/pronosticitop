@@ -5415,8 +5415,8 @@
           "probabilita_modello": 0.95,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Feyenoord 2.49 gol attesi (5° con 25 punti, 38 gol fatti e 20 subiti in 13 gare), Ajax 2.17 (2° con 28 punti, 35 fatti e 15 subiti in 13 gare). Somma attesa 4.66 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-1"
         },
         {
           "partita": "Roma - Monza",
@@ -5534,8 +5534,8 @@
           "probabilita_modello": 0.95,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Feyenoord 2.49 gol attesi (5° con 25 punti, 38 gol fatti e 20 subiti in 13 gare), Ajax 2.17 (2° con 28 punti, 35 fatti e 15 subiti in 13 gare). Somma attesa 4.66 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-1"
         }
       ],
       "esito_finale": "persa",
@@ -5638,8 +5638,8 @@
           "probabilita_modello": 0.95,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Feyenoord 2.49 gol attesi (5° con 25 punti, 38 gol fatti e 20 subiti in 13 gare), Ajax 2.17 (2° con 28 punti, 35 fatti e 15 subiti in 13 gare). Somma attesa 4.66 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-1"
         },
         {
           "partita": "Roma - Monza",
@@ -5712,8 +5712,8 @@
           "probabilita_modello": 0.95,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Feyenoord 2.49 gol attesi (5° con 25 punti, 38 gol fatti e 20 subiti in 13 gare), Ajax 2.17 (2° con 28 punti, 35 fatti e 15 subiti in 13 gare). Somma attesa 4.66 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-1"
         },
         {
           "partita": "Roma - Monza",
@@ -5858,8 +5858,8 @@
           "probabilita_modello": 0.95,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Feyenoord 2.49 gol attesi (5° con 25 punti, 38 gol fatti e 20 subiti in 13 gare), Ajax 2.17 (2° con 28 punti, 35 fatti e 15 subiti in 13 gare). Somma attesa 4.66 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-1"
         },
         {
           "partita": "Deportivo de La Coruña - FC Barcelona",
@@ -5962,8 +5962,8 @@
           "probabilita_modello": 0.95,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Feyenoord 2.49 gol attesi (5° con 25 punti, 38 gol fatti e 20 subiti in 13 gare), Ajax 2.17 (2° con 28 punti, 35 fatti e 15 subiti in 13 gare). Somma attesa 4.66 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-1"
         },
         {
           "partita": "Deportivo de La Coruña - FC Barcelona",
@@ -6051,8 +6051,8 @@
           "probabilita_modello": 0.95,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Feyenoord 2.49 gol attesi (5° con 25 punti, 38 gol fatti e 20 subiti in 13 gare), Ajax 2.17 (2° con 28 punti, 35 fatti e 15 subiti in 13 gare). Somma attesa 4.66 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-1"
         },
         {
           "partita": "Deportivo de La Coruña - FC Barcelona",

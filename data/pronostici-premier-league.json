@@ -298,9 +298,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Sunderland 1.17 gol attesi (18° con 9 punti, 8 gol fatti e 17 subiti in 11 gare), Tottenham Hotspur 1.33 (10° con 15 punti, 12 fatti e 11 subiti in 11 gare). Somma attesa 2.51 gol. Orario da confermare.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "0-2",
+        "aggiornato": "2026-11-29T16:20:00Z"
       },
       "pick_corner": {
         "esito": "over",

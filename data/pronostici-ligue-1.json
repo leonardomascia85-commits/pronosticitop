@@ -349,9 +349,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): AJ Auxerre 1.64 gol attesi (15° con 11 punti, 14 gol fatti e 25 subiti in 11 gare), Olympique de Marseille 2.11 (5° con 18 punti, 24 fatti e 17 subiti in 11 gare). Somma attesa 3.75 gol. Correzione per squadra molto offensiva applicata.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "0-2",
+        "aggiornato": "2026-11-29T16:20:00Z"
       },
       "pick_corner": {
         "esito": "under",
