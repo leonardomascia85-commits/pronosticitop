@@ -175,9 +175,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Botafogo 1.52 gol attesi (14° con 43 punti, 47 gol fatti e 58 subiti in 36 gare), Bahia 1.48 (6° con 54 punti, 50 fatti e 46 subiti in 36 gare). Somma attesa 3.00 gol.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "1-2",
+        "aggiornato": "2026-11-29T02:10:00Z"
       }
     },
     {
