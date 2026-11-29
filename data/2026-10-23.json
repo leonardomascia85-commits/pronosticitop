@@ -5430,8 +5430,8 @@
           "probabilita_modello": 0.86,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Roma 2.93 gol attesi (2° con 30 punti, 36 gol fatti e 11 subiti in 12 gare), Monza 1.31 (14° con 10 punti, 20 fatti e 25 subiti in 12 gare). Somma attesa 4.24 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "4-0"
         }
       ],
       "esito_finale": "persa",
@@ -5653,8 +5653,8 @@
           "probabilita_modello": 0.86,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Roma 2.93 gol attesi (2° con 30 punti, 36 gol fatti e 11 subiti in 12 gare), Monza 1.31 (14° con 10 punti, 20 fatti e 25 subiti in 12 gare). Somma attesa 4.24 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "4-0"
         }
       ],
       "esito_finale": "persa",
@@ -5727,8 +5727,8 @@
           "probabilita_modello": 0.86,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Roma 2.93 gol attesi (2° con 30 punti, 36 gol fatti e 11 subiti in 12 gare), Monza 1.31 (14° con 10 punti, 20 fatti e 25 subiti in 12 gare). Somma attesa 4.24 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "4-0"
         }
       ],
       "esito_finale": "persa",
@@ -5801,8 +5801,8 @@
           "probabilita_modello": 0.86,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Roma 2.93 gol attesi (2° con 30 punti, 36 gol fatti e 11 subiti in 12 gare), Monza 1.31 (14° con 10 punti, 20 fatti e 25 subiti in 12 gare). Somma attesa 4.24 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "4-0"
         }
       ],
       "esito_finale": "persa",
@@ -6083,8 +6083,8 @@
           "probabilita_modello": 0.86,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Roma 2.93 gol attesi (2° con 30 punti, 36 gol fatti e 11 subiti in 12 gare), Monza 1.31 (14° con 10 punti, 20 fatti e 25 subiti in 12 gare). Somma attesa 4.24 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "4-0"
         },
         {
           "partita": "Fenerbahçe - Erzurumspor",
@@ -6291,8 +6291,8 @@
           "probabilita_modello": 0.86,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Roma 2.93 gol attesi (2° con 30 punti, 36 gol fatti e 11 subiti in 12 gare), Monza 1.31 (14° con 10 punti, 20 fatti e 25 subiti in 12 gare). Somma attesa 4.24 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "4-0"
         },
         {
           "partita": "Fenerbahçe - Erzurumspor",
@@ -6395,8 +6395,8 @@
           "probabilita_modello": 0.86,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Roma 2.93 gol attesi (2° con 30 punti, 36 gol fatti e 11 subiti in 12 gare), Monza 1.31 (14° con 10 punti, 20 fatti e 25 subiti in 12 gare). Somma attesa 4.24 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "4-0"
         },
         {
           "partita": "Fenerbahçe - Erzurumspor",

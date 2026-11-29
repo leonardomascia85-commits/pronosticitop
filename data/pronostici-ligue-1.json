@@ -400,9 +400,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Toulouse FC 1.91 gol attesi (12° con 14 punti, 16 gol fatti e 15 subiti in 11 gare), Stade Rennais FC 1.67 (9° con 17 punti, 22 fatti e 22 subiti in 11 gare). Somma attesa 3.58 gol. Correzione per squadra molto offensiva applicata.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "3-2",
+        "aggiornato": "2026-11-29T20:15:00Z"
       },
       "pick_corner": {
         "esito": "under",

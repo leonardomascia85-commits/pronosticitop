@@ -400,9 +400,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Celta de Vigo 1.38 gol attesi (14° con 13 punti, 11 gol fatti e 12 subiti in 13 gare), Villarreal 1.23 (10° con 15 punti, 19 fatti e 18 subiti in 13 gare). Somma attesa 2.61 gol.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "1-2",
+        "aggiornato": "2026-11-29T20:15:00Z"
       },
       "pick_corner": {
         "esito": "under",
