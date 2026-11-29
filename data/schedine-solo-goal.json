@@ -590,8 +590,8 @@
           "probabilita_modello": 0.71,
           "confidenza_dati": "MEDIA-ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): NEC Nijmegen 1.55 gol attesi (12° con 14 punti, 21 gol fatti e 25 subiti in 13 gare), FC Twente 2.18 (3° con 27 punti, 32 fatti e 13 subiti in 13 gare). Somma attesa 3.73 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "0-1"
         },
         {
           "partita": "Udinese - Fiorentina",
@@ -709,8 +709,8 @@
           "probabilita_modello": 0.69,
           "confidenza_dati": "MEDIA-ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Borussia Dortmund 1.89 gol attesi (1° con 24 punti, 17 gol fatti e 7 subiti in 10 gare), Bayer 04 Leverkusen 1.65 (5° con 19 punti, 24 fatti e 17 subiti in 10 gare). Somma attesa 3.54 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-2"
         },
         {
           "partita": "Le Havre AC - RC Strasbourg Alsace",
@@ -1059,8 +1059,8 @@
           "probabilita_modello": 0.58,
           "confidenza_dati": "BASSA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Como 1.57 gol attesi (5° con 26 punti, 20 gol fatti e 10 subiti in 12 gare), Juventus 1.25 (6° con 21 punti, 19 fatti e 12 subiti in 12 gare). Somma attesa 2.82 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "3-0"
         },
         {
           "partita": "Fulham - AFC Bournemouth",
@@ -1380,8 +1380,8 @@
           "probabilita_modello": 0.69,
           "confidenza_dati": "MEDIA-ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Borussia Dortmund 1.89 gol attesi (1° con 24 punti, 17 gol fatti e 7 subiti in 10 gare), Bayer 04 Leverkusen 1.65 (5° con 19 punti, 24 fatti e 17 subiti in 10 gare). Somma attesa 3.54 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-2"
         },
         {
           "partita": "Le Havre AC - RC Strasbourg Alsace",
@@ -1529,8 +1529,8 @@
           "probabilita_modello": 0.61,
           "confidenza_dati": "MEDIA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Vitória 1.52 gol attesi (13° con 44 punti, 42 gol fatti e 54 subiti in 36 gare), Santos 1.44 (9° con 50 punti, 51 fatti e 51 subiti in 36 gare). Somma attesa 2.96 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-3"
         }
       ],
       "quota_max": 7,
@@ -1658,8 +1658,8 @@
           "probabilita_modello": 0.58,
           "confidenza_dati": "BASSA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Como 1.57 gol attesi (5° con 26 punti, 20 gol fatti e 10 subiti in 12 gare), Juventus 1.25 (6° con 21 punti, 19 fatti e 12 subiti in 12 gare). Somma attesa 2.82 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "3-0"
         },
         {
           "partita": "Fulham - AFC Bournemouth",
@@ -1835,8 +1835,8 @@
           "probabilita_modello": 0.61,
           "confidenza_dati": "MEDIA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Vitória 1.52 gol attesi (13° con 44 punti, 42 gol fatti e 54 subiti in 36 gare), Santos 1.44 (9° con 50 punti, 51 fatti e 51 subiti in 36 gare). Somma attesa 2.96 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-3"
         },
         {
           "partita": "Internacional - Red Bull Bragantino",
@@ -1879,8 +1879,8 @@
           "probabilita_modello": 0.58,
           "confidenza_dati": "BASSA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Como 1.57 gol attesi (5° con 26 punti, 20 gol fatti e 10 subiti in 12 gare), Juventus 1.25 (6° con 21 punti, 19 fatti e 12 subiti in 12 gare). Somma attesa 2.82 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "3-0"
         },
         {
           "partita": "Fulham - AFC Bournemouth",
@@ -1996,8 +1996,8 @@
           "probabilita_modello": 0.71,
           "confidenza_dati": "MEDIA-ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): NEC Nijmegen 1.55 gol attesi (12° con 14 punti, 21 gol fatti e 25 subiti in 13 gare), FC Twente 2.18 (3° con 27 punti, 32 fatti e 13 subiti in 13 gare). Somma attesa 3.73 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "0-1"
         },
         {
           "partita": "Roma - Monza",
@@ -2130,8 +2130,8 @@
           "probabilita_modello": 0.61,
           "confidenza_dati": "MEDIA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Vitória 1.52 gol attesi (13° con 44 punti, 42 gol fatti e 54 subiti in 36 gare), Santos 1.44 (9° con 50 punti, 51 fatti e 51 subiti in 36 gare). Somma attesa 2.96 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-3"
         },
         {
           "partita": "Internacional - Red Bull Bragantino",
@@ -2160,8 +2160,8 @@
           "probabilita_modello": 0.54,
           "confidenza_dati": "BASSA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Olympique Lyonnais 1.52 gol attesi (4° con 20 punti, 16 gol fatti e 9 subiti in 11 gare), AS Monaco 1.13 (8° con 17 punti, 14 fatti e 12 subiti in 11 gare). Somma attesa 2.66 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-3"
         },
         {
           "partita": "Corinthians - Grêmio",
@@ -2219,8 +2219,8 @@
           "probabilita_modello": 0.71,
           "confidenza_dati": "MEDIA-ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): NEC Nijmegen 1.55 gol attesi (12° con 14 punti, 21 gol fatti e 25 subiti in 13 gare), FC Twente 2.18 (3° con 27 punti, 32 fatti e 13 subiti in 13 gare). Somma attesa 3.73 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "0-1"
         },
         {
           "partita": "Roma - Monza",
@@ -2277,7 +2277,7 @@
       "variante": "quota_max",
       "quota_combinata": 10.84,
       "probabilita_combinata": 0.092,
-      "stato": "pubblicata",
+      "stato": "archiviata",
       "eventi": [
         {
           "partita": "Beşiktaş - Galatasaray",
@@ -2321,8 +2321,8 @@
           "probabilita_modello": 0.58,
           "confidenza_dati": "BASSA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Como 1.57 gol attesi (5° con 26 punti, 20 gol fatti e 10 subiti in 12 gare), Juventus 1.25 (6° con 21 punti, 19 fatti e 12 subiti in 12 gare). Somma attesa 2.82 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "3-0"
         },
         {
           "partita": "Atlético-MG - Vasco da Gama",
@@ -2341,7 +2341,9 @@
         }
       ],
       "quota_max": 4,
-      "quota_rispettata": false
+      "quota_rispettata": false,
+      "esito_finale": "persa",
+      "archiviata_il": "2026-11-29T22:06:55.168558+00:00"
     },
     {
       "id": "L6-6",
@@ -2349,7 +2351,7 @@
       "variante": "libera",
       "quota_combinata": 33.95,
       "probabilita_combinata": 0.029,
-      "stato": "pubblicata",
+      "stato": "archiviata",
       "eventi": [
         {
           "partita": "Beşiktaş - Galatasaray",
@@ -2378,8 +2380,8 @@
           "probabilita_modello": 0.69,
           "confidenza_dati": "MEDIA-ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Borussia Dortmund 1.89 gol attesi (1° con 24 punti, 17 gol fatti e 7 subiti in 10 gare), Bayer 04 Leverkusen 1.65 (5° con 19 punti, 24 fatti e 17 subiti in 10 gare). Somma attesa 3.54 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-2"
         },
         {
           "partita": "Real Sociedad - Sevilla",
@@ -2408,8 +2410,8 @@
           "probabilita_modello": 0.6,
           "confidenza_dati": "MEDIA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Coritiba 1.21 gol attesi (12° con 45 punti, 41 gol fatti e 52 subiti in 36 gare), Flamengo 1.82 (1° con 80 punti, 74 fatti e 31 subiti in 36 gare). Somma attesa 3.03 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-2"
         },
         {
           "partita": "Vitória - Santos",
@@ -2423,8 +2425,8 @@
           "probabilita_modello": 0.61,
           "confidenza_dati": "MEDIA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Vitória 1.52 gol attesi (13° con 44 punti, 42 gol fatti e 54 subiti in 36 gare), Santos 1.44 (9° con 50 punti, 51 fatti e 51 subiti in 36 gare). Somma attesa 2.96 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-3"
         },
         {
           "partita": "Como - Juventus",
@@ -2438,10 +2440,12 @@
           "probabilita_modello": 0.58,
           "confidenza_dati": "BASSA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Como 1.57 gol attesi (5° con 26 punti, 20 gol fatti e 10 subiti in 12 gare), Juventus 1.25 (6° con 21 punti, 19 fatti e 12 subiti in 12 gare). Somma attesa 2.82 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "3-0"
         }
-      ]
+      ],
+      "esito_finale": "persa",
+      "archiviata_il": "2026-11-29T22:06:55.168558+00:00"
     },
     {
       "id": "L7-9",
@@ -2449,7 +2453,7 @@
       "variante": "libera",
       "quota_combinata": 54.27,
       "probabilita_combinata": 0.018,
-      "stato": "pubblicata",
+      "stato": "archiviata",
       "eventi": [
         {
           "partita": "NEC Nijmegen - FC Twente",
@@ -2463,8 +2467,8 @@
           "probabilita_modello": 0.71,
           "confidenza_dati": "MEDIA-ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): NEC Nijmegen 1.55 gol attesi (12° con 14 punti, 21 gol fatti e 25 subiti in 13 gare), FC Twente 2.18 (3° con 27 punti, 32 fatti e 13 subiti in 13 gare). Somma attesa 3.73 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "0-1"
         },
         {
           "partita": "Lecce - Atalanta",
@@ -2508,8 +2512,8 @@
           "probabilita_modello": 0.69,
           "confidenza_dati": "MEDIA-ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Borussia Dortmund 1.89 gol attesi (1° con 24 punti, 17 gol fatti e 7 subiti in 10 gare), Bayer 04 Leverkusen 1.65 (5° con 19 punti, 24 fatti e 17 subiti in 10 gare). Somma attesa 3.54 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-2"
         },
         {
           "partita": "Real Sociedad - Sevilla",
@@ -2556,7 +2560,9 @@
           "esito": null,
           "risultato_reale": null
         }
-      ]
+      ],
+      "esito_finale": "persa",
+      "archiviata_il": "2026-11-29T22:06:55.168558+00:00"
     },
     {
       "id": "L5-6",

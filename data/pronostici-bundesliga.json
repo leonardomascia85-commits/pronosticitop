@@ -451,9 +451,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Borussia Dortmund 1.89 gol attesi (1° con 24 punti, 17 gol fatti e 7 subiti in 10 gare), Bayer 04 Leverkusen 1.65 (5° con 19 punti, 24 fatti e 17 subiti in 10 gare). Somma attesa 3.54 gol. Correzione per squadra molto offensiva applicata.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "1-2",
+        "aggiornato": "2026-11-29T22:15:00Z"
       },
       "pick_corner": {
         "esito": "over",

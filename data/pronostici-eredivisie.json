@@ -395,9 +395,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): NEC Nijmegen 1.55 gol attesi (12° con 14 punti, 21 gol fatti e 25 subiti in 13 gare), FC Twente 2.18 (3° con 27 punti, 32 fatti e 13 subiti in 13 gare). Somma attesa 3.73 gol. Correzione per squadra molto offensiva applicata.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "0-1",
+        "aggiornato": "2026-11-29T22:15:00Z"
       }
     }
   ]

@@ -219,9 +219,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Coritiba 1.21 gol attesi (12° con 45 punti, 41 gol fatti e 52 subiti in 36 gare), Flamengo 1.82 (1° con 80 punti, 74 fatti e 31 subiti in 36 gare). Somma attesa 3.03 gol. Correzione per squadra molto offensiva applicata.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "2-2",
+        "aggiornato": "2026-11-29T22:15:00Z"
       }
     },
     {
@@ -263,9 +263,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Vitória 1.52 gol attesi (13° con 44 punti, 42 gol fatti e 54 subiti in 36 gare), Santos 1.44 (9° con 50 punti, 51 fatti e 51 subiti in 36 gare). Somma attesa 2.96 gol.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "2-3",
+        "aggiornato": "2026-11-29T22:15:00Z"
       }
     },
     {
