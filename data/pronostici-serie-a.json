@@ -247,9 +247,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Udinese 1.90 gol attesi (19° con 6 punti, 13 gol fatti e 26 subiti in 12 gare), Fiorentina 1.68 (16° con 9 punti, 17 fatti e 28 subiti in 12 gare). Somma attesa 3.59 gol.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "1-0",
+        "aggiornato": "2026-11-29T14:15:00Z"
       },
       "pick_corner": {
         "esito": "under",

@@ -2,7 +2,7 @@
   "id": "solo-uo25-2026-11-22",
   "titolo": "Solo Under/Over 2.5",
   "generato_il": "2026-11-22",
-  "aggiornato_il": "2026-11-28",
+  "aggiornato_il": "2026-11-29",
   "stato": "pubblicata",
   "nota_dati": "Schedine costruite usando esclusivamente il mercato Under/Over 2.5 per ogni partita.",
   "schedine": [
@@ -516,8 +516,8 @@
           "probabilita_modello": 0.77,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): ADO Den Haag 2.20 gol attesi (17° con 9 punti, 16 gol fatti e 28 subiti in 13 gare), FC Utrecht 1.84 (15° con 12 punti, 23 fatti e 37 subiti in 13 gare). Somma attesa 4.04 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "3-4"
         },
         {
           "partita": "TSG Hoffenheim - FC Augsburg",
@@ -695,7 +695,7 @@
       "variante": "libera",
       "quota_combinata": 9.47,
       "probabilita_combinata": 0.106,
-      "stato": "pubblicata",
+      "stato": "archiviata",
       "eventi": [
         {
           "partita": "Udinese - Fiorentina",
@@ -709,8 +709,8 @@
           "probabilita_modello": 0.69,
           "confidenza_dati": "MEDIA-ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Udinese 1.90 gol attesi (19° con 6 punti, 13 gol fatti e 26 subiti in 12 gare), Fiorentina 1.68 (16° con 9 punti, 17 fatti e 28 subiti in 12 gare). Somma attesa 3.59 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "1-0"
         },
         {
           "partita": "Borussia Dortmund - Bayer 04 Leverkusen",
@@ -757,7 +757,9 @@
           "esito": null,
           "risultato_reale": null
         }
-      ]
+      ],
+      "esito_finale": "persa",
+      "archiviata_il": "2026-11-29T14:07:02.854160+00:00"
     },
     {
       "id": "L5-2",
@@ -1967,6 +1969,76 @@
       ],
       "quota_max": 7,
       "quota_rispettata": false
+    },
+    {
+      "id": "L4-5",
+      "livello_rischio": 4,
+      "variante": "libera",
+      "quota_combinata": 9.37,
+      "probabilita_combinata": 0.107,
+      "stato": "pubblicata",
+      "eventi": [
+        {
+          "partita": "Borussia Dortmund - Bayer 04 Leverkusen",
+          "campionato": "Bundesliga",
+          "data": "2026-11-29T19:30:00+01:00",
+          "mercato": "OU25",
+          "pronostico": "Over 2.5",
+          "esito_pick": "over",
+          "probabilita_stimata": 0.61,
+          "quota_stimata": 1.65,
+          "probabilita_modello": 0.69,
+          "confidenza_dati": "MEDIA-ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Borussia Dortmund 1.89 gol attesi (1° con 24 punti, 17 gol fatti e 7 subiti in 10 gare), Bayer 04 Leverkusen 1.65 (5° con 19 punti, 24 fatti e 17 subiti in 10 gare). Somma attesa 3.54 gol. Correzione per squadra molto offensiva applicata.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Toulouse FC - Stade Rennais FC",
+          "campionato": "Ligue 1",
+          "data": "2026-11-29T17:15:00+01:00",
+          "mercato": "OU25",
+          "pronostico": "Over 2.5",
+          "esito_pick": "over",
+          "probabilita_stimata": 0.61,
+          "quota_stimata": 1.65,
+          "probabilita_modello": 0.69,
+          "confidenza_dati": "MEDIA-ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Toulouse FC 1.91 gol attesi (12° con 14 punti, 16 gol fatti e 15 subiti in 11 gare), Stade Rennais FC 1.67 (9° con 17 punti, 22 fatti e 22 subiti in 11 gare). Somma attesa 3.58 gol. Correzione per squadra molto offensiva applicata.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "PEC Zwolle - AZ Alkmaar",
+          "campionato": "Eredivisie",
+          "data": "2026-11-29T16:45:00+01:00",
+          "mercato": "OU25",
+          "pronostico": "Over 2.5",
+          "esito_pick": "over",
+          "probabilita_stimata": 0.61,
+          "quota_stimata": 1.65,
+          "probabilita_modello": 0.69,
+          "confidenza_dati": "MEDIA-ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): PEC Zwolle 1.52 gol attesi (11° con 15 punti, 16 gol fatti e 25 subiti in 13 gare), AZ Alkmaar 2.04 (4° con 26 punti, 29 fatti e 17 subiti in 13 gare). Somma attesa 3.55 gol. Correzione per squadra molto offensiva applicata.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Mirassol - Athletico-PR",
+          "campionato": "Brasileirão",
+          "data": "2026-11-29T18:30:00-03:00",
+          "mercato": "OU25",
+          "pronostico": "Over 2.5",
+          "esito_pick": "over",
+          "probabilita_stimata": 0.47,
+          "quota_stimata": 2.12,
+          "probabilita_modello": 0.54,
+          "confidenza_dati": "BASSA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Mirassol 1.42 gol attesi (17° con 41 punti, 39 gol fatti e 49 subiti in 36 gare), Athletico-PR 1.44 (5° con 57 punti, 56 fatti e 47 subiti in 36 gare). Somma attesa 2.86 gol.",
+          "esito": null,
+          "risultato_reale": null
+        }
+      ]
     }
   ]
 }
