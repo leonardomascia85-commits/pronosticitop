@@ -1,119 +1,119 @@
 {
   "campionato": "Brasileirão",
-  "giornata": "37ª rodada",
-  "periodo": "24-29 novembre 2026",
-  "aggiornato": "2026-11-26",
+  "giornata": "38ª rodada",
+  "periodo": "2 dicembre 2026",
+  "aggiornato": "2026-11-30",
   "partite": [
     {
-      "casa": "Chapecoense",
-      "trasferta": "Palmeiras",
-      "data": "2026-11-24T18:00:00-03:00",
-      "forma_casa": "20° posto, 21 pt in 36 gare (4V-9N-23P), 34-74",
-      "forma_trasferta": "2° posto, 74 pt in 36 gare (21V-11N-4P), 64-26",
-      "pick_1x2": {
-        "esito": "2",
-        "etichetta": "Vittoria Palmeiras",
-        "probabilita": 0.56,
-        "modello": "v2"
-      },
-      "pick_dc": {
-        "esito": "X2",
-        "etichetta": "Pareggio o Palmeiras",
-        "probabilita": 0.81,
-        "modello": "v2"
-      },
-      "pick_uo": {
-        "esito": "over",
-        "etichetta": "Over 2.5",
-        "probabilita": 0.56,
-        "modello": "v2"
-      },
-      "pick_uo35": {
-        "esito": "under",
-        "etichetta": "Under 3.5",
-        "probabilita": 0.66,
-        "modello": "v2"
-      },
-      "pick_gg": {
-        "esito": "gol",
-        "etichetta": "Gol",
-        "probabilita": 0.56,
-        "modello": "v2"
-      },
-      "nota": "Modello a gol attesi (con vantaggio casa): Chapecoense 1.04 gol attesi (20° con 21 punti, 34 gol fatti e 74 subiti in 36 gare), Palmeiras 1.90 (2° con 74 punti, 64 fatti e 26 subiti in 36 gare). Somma attesa 2.93 gol. Correzione per squadra molto offensiva applicata.",
-      "confidenza_dati": "ALTA",
-      "risultato": {
-        "stato": "finale",
-        "punteggio": "3-0",
-        "aggiornato": "2026-11-26T02:06:56Z"
-      }
-    },
-    {
-      "casa": "São Paulo",
-      "trasferta": "Remo",
-      "data": "2026-11-26T20:00:00-03:00",
-      "forma_casa": "11° posto, 45 pt in 36 gare (12V-9N-15P), 40-41",
-      "forma_trasferta": "19° posto, 32 pt in 36 gare (7V-11N-18P), 41-61",
+      "casa": "Flamengo",
+      "trasferta": "Chapecoense",
+      "data": "2026-12-02T21:30:00-03:00",
+      "forma_casa": "1° posto, 81 pt in 37 gare (24V-9N-4P), 76-33",
+      "forma_trasferta": "20° posto, 24 pt in 37 gare (5V-9N-23P), 37-74",
       "pick_1x2": {
         "esito": "1",
-        "etichetta": "Vittoria São Paulo",
-        "probabilita": 0.47,
+        "etichetta": "Vittoria Flamengo",
+        "probabilita": 0.68,
         "modello": "v2"
       },
       "pick_dc": {
         "esito": "1X",
-        "etichetta": "São Paulo o pareggio",
-        "probabilita": 0.74,
+        "etichetta": "Flamengo o pareggio",
+        "probabilita": 0.87,
         "modello": "v2"
       },
       "pick_uo": {
         "esito": "over",
         "etichetta": "Over 2.5",
-        "probabilita": 0.53,
+        "probabilita": 0.66,
         "modello": "v2"
       },
       "pick_uo35": {
         "esito": "under",
         "etichetta": "Under 3.5",
-        "probabilita": 0.69,
+        "probabilita": 0.56,
         "modello": "v2"
       },
       "pick_gg": {
         "esito": "gol",
         "etichetta": "Gol",
-        "probabilita": 0.56,
+        "probabilita": 0.58,
         "modello": "v2"
       },
-      "nota": "Modello a gol attesi (con vantaggio casa): São Paulo 1.64 gol attesi (11° con 45 punti, 40 gol fatti e 41 subiti in 36 gare), Remo 1.16 (19° con 32 punti, 41 fatti e 61 subiti in 36 gare). Somma attesa 2.79 gol.",
+      "nota": "Modello a gol attesi (con vantaggio casa): Flamengo 2.41 gol attesi (1° con 81 punti, 76 gol fatti e 33 subiti in 37 gare), Chapecoense 0.98 (20° con 24 punti, 37 fatti e 74 subiti in 37 gare). Somma attesa 3.39 gol. Correzione per squadra molto offensiva applicata.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "finale",
-        "punteggio": "3-1",
-        "aggiornato": "2026-11-27T02:10:00Z"
+        "stato": "non_iniziata",
+        "punteggio": null,
+        "aggiornato": null
       }
     },
     {
-      "casa": "Fluminense",
-      "trasferta": "Cruzeiro",
-      "data": "2026-11-27T20:00:00-03:00",
-      "forma_casa": "4° posto, 63 pt in 36 gare (18V-9N-9P), 57-42",
-      "forma_trasferta": "3° posto, 66 pt in 36 gare (20V-6N-10P), 59-50",
+      "casa": "Vasco da Gama",
+      "trasferta": "Vitória",
+      "data": "2026-12-02T21:30:00-03:00",
+      "forma_casa": "10° posto, 50 pt in 37 gare (14V-8N-15P), 49-52",
+      "forma_trasferta": "15° posto, 44 pt in 37 gare (12V-8N-17P), 44-57",
       "pick_1x2": {
         "esito": "1",
-        "etichetta": "Vittoria Fluminense",
-        "probabilita": 0.44,
+        "etichetta": "Vittoria Vasco da Gama",
+        "probabilita": 0.45,
         "modello": "v2"
       },
       "pick_dc": {
         "esito": "12",
-        "etichetta": "Fluminense o Cruzeiro",
+        "etichetta": "Vasco da Gama o Vitória",
         "probabilita": 0.74,
         "modello": "v2"
       },
       "pick_uo": {
         "esito": "over",
         "etichetta": "Over 2.5",
+        "probabilita": 0.57,
+        "modello": "v2"
+      },
+      "pick_uo35": {
+        "esito": "under",
+        "etichetta": "Under 3.5",
+        "probabilita": 0.65,
+        "modello": "v2"
+      },
+      "pick_gg": {
+        "esito": "gol",
+        "etichetta": "Gol",
         "probabilita": 0.6,
+        "modello": "v2"
+      },
+      "nota": "Modello a gol attesi (con vantaggio casa): Vasco da Gama 1.67 gol attesi (10° con 50 punti, 49 gol fatti e 52 subiti in 37 gare), Vitória 1.30 (15° con 44 punti, 44 fatti e 57 subiti in 37 gare). Somma attesa 2.97 gol.",
+      "confidenza_dati": "ALTA",
+      "risultato": {
+        "stato": "non_iniziata",
+        "punteggio": null,
+        "aggiornato": null
+      }
+    },
+    {
+      "casa": "Santos",
+      "trasferta": "Botafogo",
+      "data": "2026-12-02T21:30:00-03:00",
+      "forma_casa": "7° posto, 53 pt in 37 gare (14V-11N-12P), 54-53",
+      "forma_trasferta": "16° posto, 43 pt in 37 gare (11V-10N-16P), 48-60",
+      "pick_1x2": {
+        "esito": "1",
+        "etichetta": "Vittoria Santos",
+        "probabilita": 0.46,
+        "modello": "v2"
+      },
+      "pick_dc": {
+        "esito": "12",
+        "etichetta": "Santos o Botafogo",
+        "probabilita": 0.75,
+        "modello": "v2"
+      },
+      "pick_uo": {
+        "esito": "over",
+        "etichetta": "Over 2.5",
+        "probabilita": 0.61,
         "modello": "v2"
       },
       "pick_uo35": {
@@ -128,118 +128,118 @@
         "probabilita": 0.63,
         "modello": "v2"
       },
-      "nota": "Modello a gol attesi (con vantaggio casa): Fluminense 1.72 gol attesi (4° con 63 punti, 57 gol fatti e 42 subiti in 36 gare), Cruzeiro 1.40 (3° con 66 punti, 59 fatti e 50 subiti in 36 gare). Somma attesa 3.12 gol. Correzione per squadra molto offensiva applicata.",
+      "nota": "Modello a gol attesi (con vantaggio casa): Santos 1.78 gol attesi (7° con 53 punti, 54 gol fatti e 53 subiti in 37 gare), Botafogo 1.36 (16° con 43 punti, 48 fatti e 60 subiti in 37 gare). Somma attesa 3.14 gol.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "finale",
-        "punteggio": "0-1",
-        "aggiornato": "2026-11-28T02:10:00Z"
+        "stato": "non_iniziata",
+        "punteggio": null,
+        "aggiornato": null
       }
     },
     {
-      "casa": "Botafogo",
-      "trasferta": "Bahia",
-      "data": "2026-11-28T21:00:00-03:00",
-      "forma_casa": "14° posto, 43 pt in 36 gare (11V-10N-15P), 47-58",
-      "forma_trasferta": "6° posto, 54 pt in 36 gare (14V-12N-10P), 50-46",
+      "casa": "Palmeiras",
+      "trasferta": "Coritiba",
+      "data": "2026-12-02T21:30:00-03:00",
+      "forma_casa": "2° posto, 74 pt in 37 gare (21V-11N-5P), 64-29",
+      "forma_trasferta": "12° posto, 46 pt in 37 gare (12V-10N-15P), 43-54",
       "pick_1x2": {
         "esito": "1",
-        "etichetta": "Vittoria Botafogo",
-        "probabilita": 0.38,
+        "etichetta": "Vittoria Palmeiras",
+        "probabilita": 0.56,
         "modello": "v2"
       },
       "pick_dc": {
-        "esito": "12",
-        "etichetta": "Botafogo o Bahia",
-        "probabilita": 0.73,
+        "esito": "1X",
+        "etichetta": "Palmeiras o pareggio",
+        "probabilita": 0.81,
         "modello": "v2"
       },
       "pick_uo": {
         "esito": "over",
         "etichetta": "Over 2.5",
-        "probabilita": 0.58,
+        "probabilita": 0.55,
         "modello": "v2"
       },
       "pick_uo35": {
         "esito": "under",
         "etichetta": "Under 3.5",
-        "probabilita": 0.65,
+        "probabilita": 0.68,
         "modello": "v2"
       },
       "pick_gg": {
         "esito": "gol",
         "etichetta": "Gol",
-        "probabilita": 0.61,
+        "probabilita": 0.55,
         "modello": "v2"
       },
-      "nota": "Modello a gol attesi (con vantaggio casa): Botafogo 1.52 gol attesi (14° con 43 punti, 47 gol fatti e 58 subiti in 36 gare), Bahia 1.48 (6° con 54 punti, 50 fatti e 46 subiti in 36 gare). Somma attesa 3.00 gol.",
+      "nota": "Modello a gol attesi (con vantaggio casa): Palmeiras 1.87 gol attesi (2° con 74 punti, 64 gol fatti e 29 subiti in 37 gare), Coritiba 1.01 (12° con 46 punti, 43 fatti e 54 subiti in 37 gare). Somma attesa 2.88 gol. Correzione per squadra molto offensiva applicata.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "finale",
-        "punteggio": "1-2",
-        "aggiornato": "2026-11-29T02:10:00Z"
+        "stato": "non_iniziata",
+        "punteggio": null,
+        "aggiornato": null
       }
     },
     {
-      "casa": "Coritiba",
-      "trasferta": "Flamengo",
-      "data": "2026-11-29T16:00:00-03:00",
-      "forma_casa": "12° posto, 45 pt in 36 gare (12V-9N-15P), 41-52",
-      "forma_trasferta": "1° posto, 80 pt in 36 gare (24V-8N-4P), 74-31",
-      "pick_1x2": {
-        "esito": "2",
-        "etichetta": "Vittoria Flamengo",
-        "probabilita": 0.51,
-        "modello": "v2"
-      },
-      "pick_dc": {
-        "esito": "X2",
-        "etichetta": "Pareggio o Flamengo",
-        "probabilita": 0.76,
-        "modello": "v2"
-      },
-      "pick_uo": {
-        "esito": "over",
-        "etichetta": "Over 2.5",
-        "probabilita": 0.58,
-        "modello": "v2"
-      },
-      "pick_uo35": {
-        "esito": "under",
-        "etichetta": "Under 3.5",
-        "probabilita": 0.64,
-        "modello": "v2"
-      },
-      "pick_gg": {
-        "esito": "gol",
-        "etichetta": "Gol",
-        "probabilita": 0.6,
-        "modello": "v2"
-      },
-      "nota": "Modello a gol attesi (con vantaggio casa): Coritiba 1.21 gol attesi (12° con 45 punti, 41 gol fatti e 52 subiti in 36 gare), Flamengo 1.82 (1° con 80 punti, 74 fatti e 31 subiti in 36 gare). Somma attesa 3.03 gol. Correzione per squadra molto offensiva applicata.",
-      "confidenza_dati": "ALTA",
-      "risultato": {
-        "stato": "finale",
-        "punteggio": "2-2",
-        "aggiornato": "2026-11-29T22:15:00Z"
-      }
-    },
-    {
-      "casa": "Vitória",
-      "trasferta": "Santos",
-      "data": "2026-11-29T16:00:00-03:00",
-      "forma_casa": "13° posto, 44 pt in 36 gare (12V-8N-16P), 42-54",
-      "forma_trasferta": "9° posto, 50 pt in 36 gare (13V-11N-12P), 51-51",
+      "casa": "Red Bull Bragantino",
+      "trasferta": "Fluminense",
+      "data": "2026-12-02T21:30:00-03:00",
+      "forma_casa": "9° posto, 50 pt in 37 gare (14V-8N-15P), 46-42",
+      "forma_trasferta": "4° posto, 63 pt in 37 gare (18V-9N-10P), 57-43",
       "pick_1x2": {
         "esito": "1",
-        "etichetta": "Vittoria Vitória",
+        "etichetta": "Vittoria Red Bull Bragantino",
         "probabilita": 0.38,
         "modello": "v2"
       },
       "pick_dc": {
         "esito": "12",
-        "etichetta": "Vitória o Santos",
-        "probabilita": 0.73,
+        "etichetta": "Red Bull Bragantino o Fluminense",
+        "probabilita": 0.72,
+        "modello": "v2"
+      },
+      "pick_uo": {
+        "esito": "over",
+        "etichetta": "Over 2.5",
+        "probabilita": 0.52,
+        "modello": "v2"
+      },
+      "pick_uo35": {
+        "esito": "under",
+        "etichetta": "Under 3.5",
+        "probabilita": 0.7,
+        "modello": "v2"
+      },
+      "pick_gg": {
+        "esito": "gol",
+        "etichetta": "Gol",
+        "probabilita": 0.57,
+        "modello": "v2"
+      },
+      "nota": "Modello a gol attesi (con vantaggio casa): Red Bull Bragantino 1.43 gol attesi (9° con 50 punti, 46 gol fatti e 42 subiti in 37 gare), Fluminense 1.34 (4° con 63 punti, 57 fatti e 43 subiti in 37 gare). Somma attesa 2.76 gol.",
+      "confidenza_dati": "ALTA",
+      "risultato": {
+        "stato": "non_iniziata",
+        "punteggio": null,
+        "aggiornato": null
+      }
+    },
+    {
+      "casa": "Cruzeiro",
+      "trasferta": "Internacional",
+      "data": "2026-12-02T21:30:00-03:00",
+      "forma_casa": "3° posto, 69 pt in 37 gare (21V-6N-10P), 60-50",
+      "forma_trasferta": "17° posto, 41 pt in 37 gare (10V-11N-16P), 42-49",
+      "pick_1x2": {
+        "esito": "1",
+        "etichetta": "Vittoria Cruzeiro",
+        "probabilita": 0.47,
+        "modello": "v2"
+      },
+      "pick_dc": {
+        "esito": "12",
+        "etichetta": "Cruzeiro o Internacional",
+        "probabilita": 0.74,
         "modello": "v2"
       },
       "pick_uo": {
@@ -257,120 +257,32 @@
       "pick_gg": {
         "esito": "gol",
         "etichetta": "Gol",
-        "probabilita": 0.61,
+        "probabilita": 0.6,
         "modello": "v2"
       },
-      "nota": "Modello a gol attesi (con vantaggio casa): Vitória 1.52 gol attesi (13° con 44 punti, 42 gol fatti e 54 subiti in 36 gare), Santos 1.44 (9° con 50 punti, 51 fatti e 51 subiti in 36 gare). Somma attesa 2.96 gol.",
+      "nota": "Modello a gol attesi (con vantaggio casa): Cruzeiro 1.71 gol attesi (3° con 69 punti, 60 gol fatti e 50 subiti in 37 gare), Internacional 1.25 (17° con 41 punti, 42 fatti e 49 subiti in 37 gare). Somma attesa 2.96 gol.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "finale",
-        "punteggio": "2-3",
-        "aggiornato": "2026-11-29T22:15:00Z"
+        "stato": "non_iniziata",
+        "punteggio": null,
+        "aggiornato": null
       }
     },
     {
-      "casa": "Corinthians",
-      "trasferta": "Grêmio",
-      "data": "2026-11-29T18:30:00-03:00",
-      "forma_casa": "15° posto, 41 pt in 36 gare (10V-11N-15P), 41-43",
-      "forma_trasferta": "16° posto, 41 pt in 36 gare (10V-11N-15P), 40-47",
+      "casa": "Grêmio",
+      "trasferta": "Mirassol",
+      "data": "2026-12-02T21:30:00-03:00",
+      "forma_casa": "18° posto, 41 pt in 37 gare (10V-11N-16P), 41-50",
+      "forma_trasferta": "14° posto, 44 pt in 37 gare (11V-11N-15P), 42-49",
       "pick_1x2": {
         "esito": "1",
-        "etichetta": "Vittoria Corinthians",
-        "probabilita": 0.42,
+        "etichetta": "Vittoria Grêmio",
+        "probabilita": 0.4,
         "modello": "v2"
       },
       "pick_dc": {
         "esito": "12",
-        "etichetta": "Corinthians o Grêmio",
-        "probabilita": 0.72,
-        "modello": "v2"
-      },
-      "pick_uo": {
-        "esito": "under",
-        "etichetta": "Under 2.5",
-        "probabilita": 0.51,
-        "modello": "v2"
-      },
-      "pick_uo35": {
-        "esito": "under",
-        "etichetta": "Under 3.5",
-        "probabilita": 0.73,
-        "modello": "v2"
-      },
-      "pick_gg": {
-        "esito": "gol",
-        "etichetta": "Gol",
-        "probabilita": 0.54,
-        "modello": "v2"
-      },
-      "nota": "Modello a gol attesi (con vantaggio casa): Corinthians 1.45 gol attesi (15° con 41 punti, 41 gol fatti e 43 subiti in 36 gare), Grêmio 1.17 (16° con 41 punti, 40 fatti e 47 subiti in 36 gare). Somma attesa 2.62 gol.",
-      "confidenza_dati": "ALTA",
-      "risultato": {
-        "stato": "finale",
-        "punteggio": "3-1",
-        "aggiornato": "2026-11-30T00:15:00Z"
-      }
-    },
-    {
-      "casa": "Mirassol",
-      "trasferta": "Athletico-PR",
-      "data": "2026-11-29T18:30:00-03:00",
-      "forma_casa": "17° posto, 41 pt in 36 gare (10V-11N-15P), 39-49",
-      "forma_trasferta": "5° posto, 57 pt in 36 gare (16V-9N-11P), 56-47",
-      "pick_1x2": {
-        "esito": "2",
-        "etichetta": "Vittoria Athletico-PR",
-        "probabilita": 0.37,
-        "modello": "v2"
-      },
-      "pick_dc": {
-        "esito": "12",
-        "etichetta": "Mirassol o Athletico-PR",
-        "probabilita": 0.73,
-        "modello": "v2"
-      },
-      "pick_uo": {
-        "esito": "over",
-        "etichetta": "Over 2.5",
-        "probabilita": 0.54,
-        "modello": "v2"
-      },
-      "pick_uo35": {
-        "esito": "under",
-        "etichetta": "Under 3.5",
-        "probabilita": 0.68,
-        "modello": "v2"
-      },
-      "pick_gg": {
-        "esito": "gol",
-        "etichetta": "Gol",
-        "probabilita": 0.59,
-        "modello": "v2"
-      },
-      "nota": "Modello a gol attesi (con vantaggio casa): Mirassol 1.42 gol attesi (17° con 41 punti, 39 gol fatti e 49 subiti in 36 gare), Athletico-PR 1.44 (5° con 57 punti, 56 fatti e 47 subiti in 36 gare). Somma attesa 2.86 gol.",
-      "confidenza_dati": "ALTA",
-      "risultato": {
-        "stato": "finale",
-        "punteggio": "3-0",
-        "aggiornato": "2026-11-30T00:15:00Z"
-      }
-    },
-    {
-      "casa": "Internacional",
-      "trasferta": "Red Bull Bragantino",
-      "data": "2026-11-29T18:30:00-03:00",
-      "forma_casa": "18° posto, 38 pt in 36 gare (9V-11N-16P), 41-49",
-      "forma_trasferta": "8° posto, 50 pt in 36 gare (14V-8N-14P), 46-41",
-      "pick_1x2": {
-        "esito": "1",
-        "etichetta": "Vittoria Internacional",
-        "probabilita": 0.37,
-        "modello": "v2"
-      },
-      "pick_dc": {
-        "esito": "12",
-        "etichetta": "Internacional o Red Bull Bragantino",
+        "etichetta": "Grêmio o Mirassol",
         "probabilita": 0.72,
         "modello": "v2"
       },
@@ -392,29 +304,29 @@
         "probabilita": 0.56,
         "modello": "v2"
       },
-      "nota": "Modello a gol attesi (con vantaggio casa): Internacional 1.36 gol attesi (18° con 38 punti, 41 gol fatti e 49 subiti in 36 gare), Red Bull Bragantino 1.32 (8° con 50 punti, 46 fatti e 41 subiti in 36 gare). Somma attesa 2.68 gol.",
+      "nota": "Modello a gol attesi (con vantaggio casa): Grêmio 1.44 gol attesi (18° con 41 punti, 41 gol fatti e 50 subiti in 37 gare), Mirassol 1.25 (14° con 44 punti, 42 fatti e 49 subiti in 37 gare). Somma attesa 2.69 gol.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "finale",
-        "punteggio": "1-0",
-        "aggiornato": "2026-11-30T00:15:00Z"
+        "stato": "non_iniziata",
+        "punteggio": null,
+        "aggiornato": null
       }
     },
     {
-      "casa": "Atlético-MG",
-      "trasferta": "Vasco da Gama",
-      "data": "2026-11-29T19:30:00-03:00",
-      "forma_casa": "7° posto, 52 pt in 36 gare (14V-10N-12P), 45-41",
-      "forma_trasferta": "10° posto, 47 pt in 36 gare (13V-8N-15P), 47-52",
+      "casa": "Athletico-PR",
+      "trasferta": "São Paulo",
+      "data": "2026-12-02T21:30:00-03:00",
+      "forma_casa": "5° posto, 57 pt in 37 gare (16V-9N-12P), 56-50",
+      "forma_trasferta": "11° posto, 48 pt in 37 gare (13V-9N-15P), 43-42",
       "pick_1x2": {
         "esito": "1",
-        "etichetta": "Vittoria Atlético-MG",
-        "probabilita": 0.44,
+        "etichetta": "Vittoria Athletico-PR",
+        "probabilita": 0.43,
         "modello": "v2"
       },
       "pick_dc": {
         "esito": "12",
-        "etichetta": "Atlético-MG o Vasco da Gama",
+        "etichetta": "Athletico-PR o São Paulo",
         "probabilita": 0.73,
         "modello": "v2"
       },
@@ -433,10 +345,98 @@
       "pick_gg": {
         "esito": "gol",
         "etichetta": "Gol",
+        "probabilita": 0.58,
+        "modello": "v2"
+      },
+      "nota": "Modello a gol attesi (con vantaggio casa): Athletico-PR 1.55 gol attesi (5° con 57 punti, 56 gol fatti e 50 subiti in 37 gare), São Paulo 1.26 (11° con 48 punti, 43 fatti e 42 subiti in 37 gare). Somma attesa 2.82 gol.",
+      "confidenza_dati": "ALTA",
+      "risultato": {
+        "stato": "non_iniziata",
+        "punteggio": null,
+        "aggiornato": null
+      }
+    },
+    {
+      "casa": "Bahia",
+      "trasferta": "Atlético-MG",
+      "data": "2026-12-02T21:30:00-03:00",
+      "forma_casa": "6° posto, 57 pt in 37 gare (15V-12N-10P), 52-47",
+      "forma_trasferta": "8° posto, 52 pt in 37 gare (14V-10N-13P), 45-43",
+      "pick_1x2": {
+        "esito": "1",
+        "etichetta": "Vittoria Bahia",
+        "probabilita": 0.42,
+        "modello": "v2"
+      },
+      "pick_dc": {
+        "esito": "12",
+        "etichetta": "Bahia o Atlético-MG",
+        "probabilita": 0.72,
+        "modello": "v2"
+      },
+      "pick_uo": {
+        "esito": "over",
+        "etichetta": "Over 2.5",
+        "probabilita": 0.52,
+        "modello": "v2"
+      },
+      "pick_uo35": {
+        "esito": "under",
+        "etichetta": "Under 3.5",
+        "probabilita": 0.7,
+        "modello": "v2"
+      },
+      "pick_gg": {
+        "esito": "gol",
+        "etichetta": "Gol",
         "probabilita": 0.57,
         "modello": "v2"
       },
-      "nota": "Modello a gol attesi (con vantaggio casa): Atlético-MG 1.58 gol attesi (7° con 52 punti, 45 gol fatti e 41 subiti in 36 gare), Vasco da Gama 1.23 (10° con 47 punti, 47 fatti e 52 subiti in 36 gare). Somma attesa 2.81 gol.",
+      "nota": "Modello a gol attesi (con vantaggio casa): Bahia 1.51 gol attesi (6° con 57 punti, 52 gol fatti e 47 subiti in 37 gare), Atlético-MG 1.25 (8° con 52 punti, 45 fatti e 43 subiti in 37 gare). Somma attesa 2.76 gol.",
+      "confidenza_dati": "ALTA",
+      "risultato": {
+        "stato": "non_iniziata",
+        "punteggio": null,
+        "aggiornato": null
+      }
+    },
+    {
+      "casa": "Remo",
+      "trasferta": "Corinthians",
+      "data": "2026-12-02T21:30:00-03:00",
+      "forma_casa": "19° posto, 32 pt in 37 gare (7V-11N-19P), 42-64",
+      "forma_trasferta": "13° posto, 44 pt in 37 gare (11V-11N-15P), 44-44",
+      "pick_1x2": {
+        "esito": "2",
+        "etichetta": "Vittoria Corinthians",
+        "probabilita": 0.38,
+        "modello": "v2"
+      },
+      "pick_dc": {
+        "esito": "12",
+        "etichetta": "Remo o Corinthians",
+        "probabilita": 0.73,
+        "modello": "v2"
+      },
+      "pick_uo": {
+        "esito": "over",
+        "etichetta": "Over 2.5",
+        "probabilita": 0.54,
+        "modello": "v2"
+      },
+      "pick_uo35": {
+        "esito": "under",
+        "etichetta": "Under 3.5",
+        "probabilita": 0.69,
+        "modello": "v2"
+      },
+      "pick_gg": {
+        "esito": "gol",
+        "etichetta": "Gol",
+        "probabilita": 0.58,
+        "modello": "v2"
+      },
+      "nota": "Modello a gol attesi (con vantaggio casa): Remo 1.38 gol attesi (19° con 32 punti, 42 gol fatti e 64 subiti in 37 gare), Corinthians 1.44 (13° con 44 punti, 44 fatti e 44 subiti in 37 gare). Somma attesa 2.83 gol.",
       "confidenza_dati": "ALTA",
       "risultato": {
         "stato": "non_iniziata",
