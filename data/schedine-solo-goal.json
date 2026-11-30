@@ -930,8 +930,8 @@
           "probabilita_modello": 0.62,
           "confidenza_dati": "MEDIA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Cagliari 1.28 gol attesi (11° con 16 punti, 10 gol fatti e 17 subiti in 12 gare), Milan 1.90 (4° con 27 punti, 28 fatti e 14 subiti in 12 gare). Somma attesa 3.18 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "0-1"
         }
       ],
       "esito_finale": "persa",
@@ -1484,8 +1484,8 @@
           "probabilita_modello": 0.62,
           "confidenza_dati": "MEDIA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Cagliari 1.28 gol attesi (11° con 16 punti, 10 gol fatti e 17 subiti in 12 gare), Milan 1.90 (4° con 27 punti, 28 fatti e 14 subiti in 12 gare). Somma attesa 3.18 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "0-1"
         },
         {
           "partita": "Crystal Palace - Hull City",
@@ -1792,8 +1792,8 @@
           "probabilita_modello": 0.62,
           "confidenza_dati": "MEDIA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Cagliari 1.28 gol attesi (11° con 16 punti, 10 gol fatti e 17 subiti in 12 gare), Milan 1.90 (4° con 27 punti, 28 fatti e 14 subiti in 12 gare). Somma attesa 3.18 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "0-1"
         },
         {
           "partita": "Crystal Palace - Hull City",
@@ -2073,8 +2073,8 @@
           "probabilita_modello": 0.62,
           "confidenza_dati": "MEDIA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Cagliari 1.28 gol attesi (11° con 16 punti, 10 gol fatti e 17 subiti in 12 gare), Milan 1.90 (4° con 27 punti, 28 fatti e 14 subiti in 12 gare). Somma attesa 3.18 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "0-1"
         }
       ],
       "quota_max": 6,
@@ -2192,8 +2192,8 @@
           "probabilita_modello": 0.51,
           "confidenza_dati": "BASSA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Espanyol 1.58 gol attesi (11° con 15 punti, 14 gol fatti e 14 subiti in 13 gare), Getafe 0.97 (17° con 12 punti, 8 fatti e 21 subiti in 13 gare). Somma attesa 2.56 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "0-0"
         }
       ],
       "quota_max": 7,
@@ -2544,8 +2544,8 @@
           "probabilita_modello": 0.62,
           "confidenza_dati": "MEDIA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Cagliari 1.28 gol attesi (11° con 16 punti, 10 gol fatti e 17 subiti in 12 gare), Milan 1.90 (4° con 27 punti, 28 fatti e 14 subiti in 12 gare). Somma attesa 3.18 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "0-1"
         },
         {
           "partita": "Mirassol - Athletico-PR",
@@ -2646,8 +2646,8 @@
           "probabilita_modello": 0.51,
           "confidenza_dati": "BASSA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Espanyol 1.58 gol attesi (11° con 15 punti, 14 gol fatti e 14 subiti in 13 gare), Getafe 0.97 (17° con 12 punti, 8 fatti e 21 subiti in 13 gare). Somma attesa 2.56 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "0-0"
         }
       ],
       "quota_max": 5,
@@ -2705,8 +2705,8 @@
           "probabilita_modello": 0.62,
           "confidenza_dati": "MEDIA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Cagliari 1.28 gol attesi (11° con 16 punti, 10 gol fatti e 17 subiti in 12 gare), Milan 1.90 (4° con 27 punti, 28 fatti e 14 subiti in 12 gare). Somma attesa 3.18 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "0-1"
         },
         {
           "partita": "Atlético-MG - Vasco da Gama",
@@ -2809,8 +2809,8 @@
           "probabilita_modello": 0.62,
           "confidenza_dati": "MEDIA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Cagliari 1.28 gol attesi (11° con 16 punti, 10 gol fatti e 17 subiti in 12 gare), Milan 1.90 (4° con 27 punti, 28 fatti e 14 subiti in 12 gare). Somma attesa 3.18 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "0-1"
         },
         {
           "partita": "Mirassol - Athletico-PR",
@@ -2837,7 +2837,7 @@
       "variante": "quota_max",
       "quota_combinata": 9.78,
       "probabilita_combinata": 0.102,
-      "stato": "pubblicata",
+      "stato": "archiviata",
       "eventi": [
         {
           "partita": "Beşiktaş - Galatasaray",
@@ -2851,8 +2851,8 @@
           "probabilita_modello": 0.75,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Beşiktaş 2.11 gol attesi (3° con 25 punti, 27 gol fatti e 14 subiti in 12 gare), Galatasaray 1.85 (1° con 31 punti, 29 fatti e 16 subiti in 12 gare). Somma attesa 3.96 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-1"
         },
         {
           "partita": "Lecce - Atalanta",
@@ -2866,8 +2866,8 @@
           "probabilita_modello": 0.69,
           "confidenza_dati": "MEDIA-ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Lecce 1.72 gol attesi (15° con 10 punti, 12 gol fatti e 25 subiti in 12 gare), Atalanta 1.79 (12° con 15 punti, 21 fatti e 24 subiti in 12 gare). Somma attesa 3.52 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-2"
         },
         {
           "partita": "Cagliari - Milan",
@@ -2881,8 +2881,8 @@
           "probabilita_modello": 0.62,
           "confidenza_dati": "MEDIA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Cagliari 1.28 gol attesi (11° con 16 punti, 10 gol fatti e 17 subiti in 12 gare), Milan 1.90 (4° con 27 punti, 28 fatti e 14 subiti in 12 gare). Somma attesa 3.18 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "0-1"
         },
         {
           "partita": "Espanyol - Getafe",
@@ -2896,12 +2896,14 @@
           "probabilita_modello": 0.51,
           "confidenza_dati": "BASSA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Espanyol 1.58 gol attesi (11° con 15 punti, 14 gol fatti e 14 subiti in 13 gare), Getafe 0.97 (17° con 12 punti, 8 fatti e 21 subiti in 13 gare). Somma attesa 2.56 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "0-0"
         }
       ],
       "quota_max": 4,
-      "quota_rispettata": false
+      "quota_rispettata": false,
+      "esito_finale": "persa",
+      "archiviata_il": "2026-11-30T22:06:46.326764+00:00"
     },
     {
       "id": "L5-7",
@@ -3578,6 +3580,78 @@
           "risultato_reale": null
         }
       ]
+    },
+    {
+      "id": "L4-10",
+      "livello_rischio": 4,
+      "variante": "quota_max",
+      "quota_combinata": 6.35,
+      "probabilita_combinata": 0.158,
+      "stato": "pubblicata",
+      "eventi": [
+        {
+          "partita": "RB Leipzig - 1. FSV Mainz 05",
+          "campionato": "Bundesliga",
+          "data": "2026-12-05T15:30:00+01:00",
+          "mercato": "GGNG",
+          "pronostico": "Gol",
+          "esito_pick": "gol",
+          "probabilita_stimata": 0.63,
+          "quota_stimata": 1.58,
+          "probabilita_modello": 0.77,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): RB Leipzig 2.96 gol attesi (4° con 22 punti, 34 gol fatti e 16 subiti in 11 gare), 1. FSV Mainz 05 1.65 (12° con 13 punti, 21 fatti e 23 subiti in 11 gare). Somma attesa 4.61 gol. Correzione per squadra molto offensiva applicata.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Telstar - FC Groningen",
+          "campionato": "Eredivisie",
+          "data": "2026-12-04T20:00:00+01:00",
+          "mercato": "GGNG",
+          "pronostico": "Gol",
+          "esito_pick": "gol",
+          "probabilita_stimata": 0.63,
+          "quota_stimata": 1.58,
+          "probabilita_modello": 0.77,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Telstar 2.02 gol attesi (16° con 10 punti, 19 gol fatti e 29 subiti in 14 gare), FC Groningen 2.10 (11° con 16 punti, 31 fatti e 32 subiti in 14 gare). Somma attesa 4.11 gol. Correzione per squadra molto offensiva applicata.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "sc Heerenveen - SC Cambuur",
+          "campionato": "Eredivisie",
+          "data": "2026-12-06T12:15:00+01:00",
+          "mercato": "GGNG",
+          "pronostico": "Gol",
+          "esito_pick": "gol",
+          "probabilita_stimata": 0.63,
+          "quota_stimata": 1.59,
+          "probabilita_modello": 0.76,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): sc Heerenveen 2.40 gol attesi (5° con 27 punti, 29 gol fatti e 18 subiti in 14 gare), SC Cambuur 1.75 (8° con 19 punti, 30 fatti e 31 subiti in 14 gare). Somma attesa 4.15 gol. Correzione per squadra molto offensiva applicata.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Ajax - FC Utrecht",
+          "campionato": "Eredivisie",
+          "data": "2026-12-06T14:30:00+01:00",
+          "mercato": "GGNG",
+          "pronostico": "Gol",
+          "esito_pick": "gol",
+          "probabilita_stimata": 0.63,
+          "quota_stimata": 1.59,
+          "probabilita_modello": 0.76,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Ajax 3.04 gol attesi (3° con 29 punti, 36 gol fatti e 16 subiti in 14 gare), FC Utrecht 1.56 (13° con 15 punti, 27 fatti e 40 subiti in 14 gare). Somma attesa 4.60 gol. Correzione per squadra molto offensiva applicata.",
+          "esito": null,
+          "risultato_reale": null
+        }
+      ],
+      "quota_max": 4,
+      "quota_rispettata": false
     }
   ]
 }

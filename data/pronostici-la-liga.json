@@ -502,9 +502,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Espanyol 1.58 gol attesi (11° con 15 punti, 14 gol fatti e 14 subiti in 13 gare), Getafe 0.97 (17° con 12 punti, 8 fatti e 21 subiti in 13 gare). Somma attesa 2.56 gol.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "0-0",
+        "aggiornato": "2026-11-30T22:06:46Z"
       },
       "pick_corner": {
         "esito": "under",
