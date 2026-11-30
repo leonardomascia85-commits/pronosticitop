@@ -2,7 +2,7 @@
   "id": "solo-under-2026-10-03",
   "titolo": "Solo Under 3.5 / 4.5 gol",
   "generato_il": "2026-10-03",
-  "aggiornato_il": "2026-11-29",
+  "aggiornato_il": "2026-11-30",
   "stato": "pubblicata",
   "nota_dati": "Schedine costruite usando esclusivamente i mercati Under 3.5 e Under 4.5 gol (il più probabile per ogni partita). Il backtest su 441 partite concluse mostra che Over/Under 2.5 vinceva circa il 60%, mentre Under 4.5 vince l'83% (84% con probabilità stimata oltre l'85%).",
   "schedine": [
@@ -10931,8 +10931,8 @@
           "probabilita_modello": 0.87,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Corinthians 1.45 gol attesi (15° con 41 punti, 41 gol fatti e 43 subiti in 36 gare), Grêmio 1.17 (16° con 41 punti, 40 fatti e 47 subiti in 36 gare). Somma attesa 2.62 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "3-1"
         },
         {
           "partita": "Internacional - Red Bull Bragantino",
@@ -10946,8 +10946,8 @@
           "probabilita_modello": 0.86,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Internacional 1.36 gol attesi (18° con 38 punti, 41 gol fatti e 49 subiti in 36 gare), Red Bull Bragantino 1.32 (8° con 50 punti, 46 fatti e 41 subiti in 36 gare). Somma attesa 2.68 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-0"
         },
         {
           "partita": "Valencia - Osasuna",
@@ -11005,8 +11005,8 @@
           "probabilita_modello": 0.84,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Mirassol 1.42 gol attesi (17° con 41 punti, 39 gol fatti e 49 subiti in 36 gare), Athletico-PR 1.44 (5° con 57 punti, 56 fatti e 47 subiti in 36 gare). Somma attesa 2.86 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "3-0"
         },
         {
           "partita": "Paris Saint-Germain - FC Lorient",
@@ -11167,7 +11167,7 @@
       "variante": "quota_max",
       "quota_combinata": 2.82,
       "probabilita_combinata": 0.354,
-      "stato": "pubblicata",
+      "stato": "archiviata",
       "eventi": [
         {
           "partita": "Corinthians - Grêmio",
@@ -11181,8 +11181,8 @@
           "probabilita_modello": 0.87,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Corinthians 1.45 gol attesi (15° con 41 punti, 41 gol fatti e 43 subiti in 36 gare), Grêmio 1.17 (16° con 41 punti, 40 fatti e 47 subiti in 36 gare). Somma attesa 2.62 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "3-1"
         },
         {
           "partita": "Everton - Liverpool",
@@ -11196,8 +11196,8 @@
           "probabilita_modello": 0.86,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Everton 1.29 gol attesi (9° con 16 punti, 12 gol fatti e 14 subiti in 11 gare), Liverpool 1.43 (4° con 21 punti, 18 fatti e 10 subiti in 11 gare). Somma attesa 2.72 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-1"
         },
         {
           "partita": "Internacional - Red Bull Bragantino",
@@ -11211,8 +11211,8 @@
           "probabilita_modello": 0.86,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Internacional 1.36 gol attesi (18° con 38 punti, 41 gol fatti e 49 subiti in 36 gare), Red Bull Bragantino 1.32 (8° con 50 punti, 46 fatti e 41 subiti in 36 gare). Somma attesa 2.68 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-0"
         },
         {
           "partita": "Valencia - Osasuna",
@@ -11226,8 +11226,8 @@
           "probabilita_modello": 0.85,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Valencia 1.48 gol attesi (16° con 12 punti, 9 gol fatti e 20 subiti in 13 gare), Osasuna 1.29 (13° con 15 punti, 13 fatti e 23 subiti in 13 gare). Somma attesa 2.77 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-1"
         },
         {
           "partita": "Coritiba - Flamengo",
@@ -11241,8 +11241,8 @@
           "probabilita_modello": 0.81,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Coritiba 1.21 gol attesi (12° con 45 punti, 41 gol fatti e 52 subiti in 36 gare), Flamengo 1.82 (1° con 80 punti, 74 fatti e 31 subiti in 36 gare). Somma attesa 3.03 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-2"
         },
         {
           "partita": "Arsenal - Manchester City",
@@ -11256,12 +11256,14 @@
           "probabilita_modello": 0.8,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Arsenal 1.64 gol attesi (1° con 28 punti, 17 gol fatti e 7 subiti in 11 gare), Manchester City 1.40 (3° con 22 punti, 22 fatti e 14 subiti in 11 gare). Somma attesa 3.04 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-2"
         }
       ],
       "quota_max": 6,
-      "quota_rispettata": true
+      "quota_rispettata": true,
+      "esito_finale": "vinta",
+      "archiviata_il": "2026-11-30T00:07:00.638748+00:00"
     },
     {
       "id": "L6-31",
@@ -11269,7 +11271,7 @@
       "variante": "libera",
       "quota_combinata": 6.18,
       "probabilita_combinata": 0.162,
-      "stato": "pubblicata",
+      "stato": "archiviata",
       "eventi": [
         {
           "partita": "Çorum FK - Kocaelispor",
@@ -11283,8 +11285,8 @@
           "probabilita_modello": 0.76,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Çorum FK 1.70 gol attesi (11° con 16 punti, 23 gol fatti e 25 subiti in 12 gare), Kocaelispor 1.59 (8° con 20 punti, 15 fatti e 11 subiti in 12 gare). Somma attesa 3.29 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "0-1"
         },
         {
           "partita": "Real Sociedad - Sevilla",
@@ -11298,8 +11300,8 @@
           "probabilita_modello": 0.75,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Real Sociedad 1.88 gol attesi (5° con 22 punti, 23 gol fatti e 23 subiti in 13 gare), Sevilla 1.53 (6° con 19 punti, 18 fatti e 20 subiti in 13 gare). Somma attesa 3.41 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "2-4"
         },
         {
           "partita": "Sassuolo - Napoli",
@@ -11313,8 +11315,8 @@
           "probabilita_modello": 0.74,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Sassuolo 1.50 gol attesi (18° con 8 punti, 16 gol fatti e 31 subiti in 12 gare), Napoli 1.90 (8° con 18 punti, 19 fatti e 14 subiti in 12 gare). Somma attesa 3.40 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "0-0"
         },
         {
           "partita": "Brighton & Hove Albion - Newcastle United",
@@ -11328,8 +11330,8 @@
           "probabilita_modello": 0.73,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Brighton & Hove Albion 2.30 gol attesi (2° con 22 punti, 26 gol fatti e 9 subiti in 11 gare), Newcastle United 1.17 (13° con 13 punti, 15 fatti e 18 subiti in 11 gare). Somma attesa 3.46 gol. Correzione per squadra molto offensiva applicata. Orario da confermare.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "0-1"
         },
         {
           "partita": "Fortuna Sittard - sc Heerenveen",
@@ -11343,8 +11345,8 @@
           "probabilita_modello": 0.73,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Fortuna Sittard 1.69 gol attesi (7° con 23 punti, 21 gol fatti e 20 subiti in 13 gare), sc Heerenveen 1.80 (6° con 24 punti, 27 fatti e 17 subiti in 13 gare). Somma attesa 3.48 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-2"
         },
         {
           "partita": "Real Madrid - Deportivo Alavés",
@@ -11358,10 +11360,12 @@
           "probabilita_modello": 0.72,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Real Madrid 2.34 gol attesi (2° con 33 punti, 33 gol fatti e 11 subiti in 13 gare), Deportivo Alavés 1.17 (9° con 16 punti, 18 fatti e 18 subiti in 13 gare). Somma attesa 3.51 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-2"
         }
-      ]
+      ],
+      "esito_finale": "persa",
+      "archiviata_il": "2026-11-30T00:07:00.638748+00:00"
     },
     {
       "id": "L5-31",
@@ -11485,8 +11489,8 @@
           "probabilita_modello": 0.84,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Mirassol 1.42 gol attesi (17° con 41 punti, 39 gol fatti e 49 subiti in 36 gare), Athletico-PR 1.44 (5° con 57 punti, 56 fatti e 47 subiti in 36 gare). Somma attesa 2.86 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "3-0"
         },
         {
           "partita": "Botafogo - Bahia",
@@ -11774,8 +11778,8 @@
           "probabilita_modello": 0.86,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Internacional 1.36 gol attesi (18° con 38 punti, 41 gol fatti e 49 subiti in 36 gare), Red Bull Bragantino 1.32 (8° con 50 punti, 46 fatti e 41 subiti in 36 gare). Somma attesa 2.68 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-0"
         },
         {
           "partita": "Atlético-MG - Vasco da Gama",
@@ -11804,8 +11808,8 @@
           "probabilita_modello": 0.84,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Mirassol 1.42 gol attesi (17° con 41 punti, 39 gol fatti e 49 subiti in 36 gare), Athletico-PR 1.44 (5° con 57 punti, 56 fatti e 47 subiti in 36 gare). Somma attesa 2.86 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "3-0"
         },
         {
           "partita": "Como - Juventus",

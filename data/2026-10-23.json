@@ -6615,8 +6615,8 @@
           "probabilita_modello": 0.72,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Corinthians 1.45 gol attesi (15° con 41 punti, 41 gol fatti e 43 subiti in 36 gare), Grêmio 1.17 (16° con 41 punti, 40 fatti e 47 subiti in 36 gare). Somma attesa 2.62 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "3-1"
         },
         {
           "partita": "Internacional - Red Bull Bragantino",
@@ -6630,8 +6630,8 @@
           "probabilita_modello": 0.72,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Internacional 1.36 gol attesi (18° con 38 punti, 41 gol fatti e 49 subiti in 36 gare), Red Bull Bragantino 1.32 (8° con 50 punti, 46 fatti e 41 subiti in 36 gare). Somma attesa 2.68 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-0"
         },
         {
           "partita": "NEC Nijmegen - FC Twente",
@@ -6734,8 +6734,8 @@
           "probabilita_modello": 0.73,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Mirassol 1.42 gol attesi (17° con 41 punti, 39 gol fatti e 49 subiti in 36 gare), Athletico-PR 1.44 (5° con 57 punti, 56 fatti e 47 subiti in 36 gare). Somma attesa 2.86 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "3-0"
         },
         {
           "partita": "Atlético-MG - Vasco da Gama",
