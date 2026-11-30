@@ -352,9 +352,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Göztepe 1.59 gol attesi (9° con 18 punti, 23 gol fatti e 19 subiti in 12 gare), Trabzonspor 1.91 (2° con 28 punti, 27 fatti e 8 subiti in 12 gare). Somma attesa 3.50 gol. Correzione per squadra molto offensiva applicata.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "0-1",
+        "aggiornato": "2026-11-30T18:06:42Z"
       }
     },
     {
