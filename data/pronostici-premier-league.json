@@ -43,9 +43,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Coventry City 1.76 gol attesi (16° con 12 punti, 13 gol fatti e 24 subiti in 12 gare), Ipswich Town 1.62 (15° con 12 punti, 17 fatti e 24 subiti in 12 gare). Somma attesa 3.38 gol.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "2-0",
+        "aggiornato": "2026-12-01T22:06:49Z"
       },
       "pick_corner": {
         "esito": "under",
