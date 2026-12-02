@@ -94,9 +94,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Chelsea 2.34 gol attesi (11° con 16 punti, 22 gol fatti e 23 subiti in 12 gare), Crystal Palace 1.50 (20° con 7 punti, 14 fatti e 30 subiti in 12 gare). Somma attesa 3.84 gol. Correzione per squadra molto offensiva applicata.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "2-1",
+        "aggiornato": "2026-12-02T22:07:08Z"
       },
       "pick_corner": {
         "esito": "over",
@@ -145,9 +145,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Hull City 1.61 gol attesi (9° con 17 punti, 16 gol fatti e 13 subiti in 12 gare), Nottingham Forest 1.12 (14° con 12 punti, 12 fatti e 17 subiti in 12 gare). Somma attesa 2.74 gol.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "1-1",
+        "aggiornato": "2026-12-02T22:07:08Z"
       },
       "pick_corner": {
         "esito": "under",
@@ -196,9 +196,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Liverpool 1.79 gol attesi (4° con 22 punti, 19 gol fatti e 11 subiti in 12 gare), Sunderland 0.94 (18° con 9 punti, 8 fatti e 19 subiti in 12 gare). Somma attesa 2.73 gol.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "2-1",
+        "aggiornato": "2026-12-02T22:07:08Z"
       },
       "pick_corner": {
         "esito": "under",
@@ -247,9 +247,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Manchester City 1.69 gol attesi (2° con 23 punti, 24 gol fatti e 16 subiti in 12 gare), Leeds United 1.37 (7° con 20 punti, 17 fatti e 9 subiti in 12 gare). Somma attesa 3.06 gol. Correzione per squadra molto offensiva applicata.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "2-0",
+        "aggiornato": "2026-12-02T22:07:08Z"
       },
       "pick_corner": {
         "esito": "under",
