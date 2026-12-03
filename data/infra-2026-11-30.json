@@ -2,7 +2,7 @@
   "id": "infra-2026-11-30",
   "titolo": "Turno infrasettimanale del 1-3 dicembre 2026",
   "generato_il": "2026-11-29",
-  "aggiornato_il": "2026-11-29",
+  "aggiornato_il": "2026-12-03",
   "stato": "pubblicata",
   "chiave_turno": "2026-11-30",
   "campionati_coperti": [
@@ -91,7 +91,7 @@
       "quota_max": 4,
       "quota_combinata": 2.64,
       "probabilita_combinata": 0.379,
-      "stato": "pubblicata",
+      "stato": "archiviata",
       "eventi": [
         {
           "partita": "Coventry City - Ipswich Town",
@@ -105,8 +105,8 @@
           "probabilita_modello": 0.75,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Coventry City 1.76 gol attesi (16° con 12 punti, 13 gol fatti e 24 subiti in 12 gare), Ipswich Town 1.62 (15° con 12 punti, 17 fatti e 24 subiti in 12 gare). Somma attesa 3.38 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-0"
         },
         {
           "partita": "Hull City - Nottingham Forest",
@@ -120,8 +120,8 @@
           "probabilita_modello": 0.75,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Hull City 1.61 gol attesi (9° con 17 punti, 16 gol fatti e 13 subiti in 12 gare), Nottingham Forest 1.12 (14° con 12 punti, 12 fatti e 17 subiti in 12 gare). Somma attesa 2.74 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-1"
         },
         {
           "partita": "Liverpool - Sunderland",
@@ -135,8 +135,8 @@
           "probabilita_modello": 0.82,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Liverpool 1.79 gol attesi (4° con 22 punti, 19 gol fatti e 11 subiti in 12 gare), Sunderland 0.94 (18° con 9 punti, 8 fatti e 19 subiti in 12 gare). Somma attesa 2.73 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-1"
         },
         {
           "partita": "AFC Bournemouth - Brighton & Hove Albion",
@@ -150,8 +150,8 @@
           "probabilita_modello": 0.75,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): AFC Bournemouth 1.50 gol attesi (5° con 21 punti, 20 gol fatti e 15 subiti in 12 gare), Brighton & Hove Albion 1.73 (3° con 22 punti, 26 fatti e 10 subiti in 12 gare). Somma attesa 3.24 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "0-0"
         },
         {
           "partita": "Newcastle United - Manchester United",
@@ -165,10 +165,12 @@
           "probabilita_modello": 0.76,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Newcastle United 1.98 gol attesi (12° con 16 punti, 16 gol fatti e 18 subiti in 12 gare), Manchester United 1.34 (19° con 8 punti, 14 fatti e 27 subiti in 12 gare). Somma attesa 3.32 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-1"
         }
-      ]
+      ],
+      "esito_finale": "persa",
+      "archiviata_il": "2026-12-03T00:06:59.490540+00:00"
     },
     {
       "id": "L6-1",
@@ -178,7 +180,7 @@
       "quota_max": 5,
       "quota_combinata": 3.3,
       "probabilita_combinata": 0.303,
-      "stato": "pubblicata",
+      "stato": "archiviata",
       "eventi": [
         {
           "partita": "Manchester City - Leeds United",
@@ -192,8 +194,8 @@
           "probabilita_modello": 0.74,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Manchester City 1.69 gol attesi (2° con 23 punti, 24 gol fatti e 16 subiti in 12 gare), Leeds United 1.37 (7° con 20 punti, 17 fatti e 9 subiti in 12 gare). Somma attesa 3.06 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-0"
         },
         {
           "partita": "Hull City - Nottingham Forest",
@@ -207,8 +209,8 @@
           "probabilita_modello": 0.75,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Hull City 1.61 gol attesi (9° con 17 punti, 16 gol fatti e 13 subiti in 12 gare), Nottingham Forest 1.12 (14° con 12 punti, 12 fatti e 17 subiti in 12 gare). Somma attesa 2.74 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-1"
         },
         {
           "partita": "Liverpool - Sunderland",
@@ -222,8 +224,8 @@
           "probabilita_modello": 0.82,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Liverpool 1.79 gol attesi (4° con 22 punti, 19 gol fatti e 11 subiti in 12 gare), Sunderland 0.94 (18° con 9 punti, 8 fatti e 19 subiti in 12 gare). Somma attesa 2.73 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-1"
         },
         {
           "partita": "Brentford - Arsenal",
@@ -237,8 +239,8 @@
           "probabilita_modello": 0.74,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Brentford 1.69 gol attesi (6° con 20 punti, 24 gol fatti e 11 subiti in 12 gare), Arsenal 1.28 (1° con 29 punti, 19 fatti e 9 subiti in 12 gare). Somma attesa 2.97 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "1-1"
         },
         {
           "partita": "Aston Villa - Everton",
@@ -252,8 +254,8 @@
           "probabilita_modello": 0.73,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Aston Villa 1.54 gol attesi (13° con 15 punti, 16 gol fatti e 19 subiti in 12 gare), Everton 1.34 (10° con 17 punti, 13 fatti e 15 subiti in 12 gare). Somma attesa 2.88 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-1"
         },
         {
           "partita": "Tottenham Hotspur - Fulham",
@@ -270,7 +272,9 @@
           "esito": null,
           "risultato_reale": null
         }
-      ]
+      ],
+      "esito_finale": "persa",
+      "archiviata_il": "2026-12-03T00:06:59.490540+00:00"
     },
     {
       "id": "L7-1",
@@ -280,7 +284,7 @@
       "quota_max": 6,
       "quota_combinata": 3.87,
       "probabilita_combinata": 0.258,
-      "stato": "pubblicata",
+      "stato": "archiviata",
       "eventi": [
         {
           "partita": "Coventry City - Ipswich Town",
@@ -294,8 +298,8 @@
           "probabilita_modello": 0.75,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Coventry City 1.76 gol attesi (16° con 12 punti, 13 gol fatti e 24 subiti in 12 gare), Ipswich Town 1.62 (15° con 12 punti, 17 fatti e 24 subiti in 12 gare). Somma attesa 3.38 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-0"
         },
         {
           "partita": "Chelsea - Crystal Palace",
@@ -309,8 +313,8 @@
           "probabilita_modello": 0.79,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Chelsea 2.34 gol attesi (11° con 16 punti, 22 gol fatti e 23 subiti in 12 gare), Crystal Palace 1.50 (20° con 7 punti, 14 fatti e 30 subiti in 12 gare). Somma attesa 3.84 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-1"
         },
         {
           "partita": "Hull City - Nottingham Forest",
@@ -324,8 +328,8 @@
           "probabilita_modello": 0.75,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Hull City 1.61 gol attesi (9° con 17 punti, 16 gol fatti e 13 subiti in 12 gare), Nottingham Forest 1.12 (14° con 12 punti, 12 fatti e 17 subiti in 12 gare). Somma attesa 2.74 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-1"
         },
         {
           "partita": "Liverpool - Sunderland",
@@ -339,8 +343,8 @@
           "probabilita_modello": 0.82,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Liverpool 1.79 gol attesi (4° con 22 punti, 19 gol fatti e 11 subiti in 12 gare), Sunderland 0.94 (18° con 9 punti, 8 fatti e 19 subiti in 12 gare). Somma attesa 2.73 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-1"
         },
         {
           "partita": "Newcastle United - Manchester United",
@@ -354,8 +358,8 @@
           "probabilita_modello": 0.76,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Newcastle United 1.98 gol attesi (12° con 16 punti, 16 gol fatti e 18 subiti in 12 gare), Manchester United 1.34 (19° con 8 punti, 14 fatti e 27 subiti in 12 gare). Somma attesa 3.32 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-1"
         },
         {
           "partita": "AFC Bournemouth - Brighton & Hove Albion",
@@ -369,6 +373,197 @@
           "probabilita_modello": 0.75,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): AFC Bournemouth 1.50 gol attesi (5° con 21 punti, 20 gol fatti e 15 subiti in 12 gare), Brighton & Hove Albion 1.73 (3° con 22 punti, 26 fatti e 10 subiti in 12 gare). Somma attesa 3.24 gol. Correzione per squadra molto offensiva applicata.",
+          "esito": "perso",
+          "risultato_reale": "0-0"
+        },
+        {
+          "partita": "Tottenham Hotspur - Fulham",
+          "campionato": "Premier League",
+          "data": "2026-12-03T20:00:00+00:00",
+          "mercato": "DC",
+          "pronostico": "Tottenham Hotspur o pareggio",
+          "esito_pick": "1X",
+          "probabilita_stimata": 0.83,
+          "quota_stimata": 1.21,
+          "probabilita_modello": 0.74,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Tottenham Hotspur 1.47 gol attesi (8° con 18 punti, 14 gol fatti e 11 subiti in 12 gare), Fulham 1.06 (17° con 11 punti, 12 fatti e 15 subiti in 12 gare). Somma attesa 2.53 gol.",
+          "esito": null,
+          "risultato_reale": null
+        }
+      ],
+      "esito_finale": "persa",
+      "archiviata_il": "2026-12-03T00:06:59.490540+00:00"
+    },
+    {
+      "id": "L5-2",
+      "livello_rischio": 5,
+      "fascia": 1,
+      "rischio": "Rischio basso",
+      "quota_max": 4,
+      "quota_combinata": 2.49,
+      "probabilita_combinata": 0.402,
+      "stato": "pubblicata",
+      "eventi": [
+        {
+          "partita": "Cruzeiro - Internacional",
+          "campionato": "Brasileirão",
+          "data": "2026-12-02T21:30:00-03:00",
+          "mercato": "DC",
+          "pronostico": "Cruzeiro o Internacional",
+          "esito_pick": "12",
+          "probabilita_stimata": 0.81,
+          "quota_stimata": 1.24,
+          "probabilita_modello": 0.74,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Cruzeiro 1.71 gol attesi (3° con 69 punti, 60 gol fatti e 50 subiti in 37 gare), Internacional 1.25 (17° con 41 punti, 42 fatti e 49 subiti in 37 gare). Somma attesa 2.96 gol.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Santos - Botafogo",
+          "campionato": "Brasileirão",
+          "data": "2026-12-02T21:30:00-03:00",
+          "mercato": "DC",
+          "pronostico": "Santos o Botafogo",
+          "esito_pick": "12",
+          "probabilita_stimata": 0.81,
+          "quota_stimata": 1.23,
+          "probabilita_modello": 0.75,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Santos 1.78 gol attesi (7° con 53 punti, 54 gol fatti e 53 subiti in 37 gare), Botafogo 1.36 (16° con 43 punti, 48 fatti e 60 subiti in 37 gare). Somma attesa 3.14 gol.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Palmeiras - Coritiba",
+          "campionato": "Brasileirão",
+          "data": "2026-12-02T21:30:00-03:00",
+          "mercato": "DC",
+          "pronostico": "Palmeiras o pareggio",
+          "esito_pick": "1X",
+          "probabilita_stimata": 0.86,
+          "quota_stimata": 1.16,
+          "probabilita_modello": 0.81,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Palmeiras 1.87 gol attesi (2° con 74 punti, 64 gol fatti e 29 subiti in 37 gare), Coritiba 1.01 (12° con 46 punti, 43 fatti e 54 subiti in 37 gare). Somma attesa 2.88 gol. Correzione per squadra molto offensiva applicata.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Vasco da Gama - Vitória",
+          "campionato": "Brasileirão",
+          "data": "2026-12-02T21:30:00-03:00",
+          "mercato": "DC",
+          "pronostico": "Vasco da Gama o Vitória",
+          "esito_pick": "12",
+          "probabilita_stimata": 0.81,
+          "quota_stimata": 1.24,
+          "probabilita_modello": 0.74,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Vasco da Gama 1.67 gol attesi (10° con 50 punti, 49 gol fatti e 52 subiti in 37 gare), Vitória 1.30 (15° con 44 punti, 44 fatti e 57 subiti in 37 gare). Somma attesa 2.97 gol.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Flamengo - Chapecoense",
+          "campionato": "Brasileirão",
+          "data": "2026-12-02T21:30:00-03:00",
+          "mercato": "DC",
+          "pronostico": "Flamengo o pareggio",
+          "esito_pick": "1X",
+          "probabilita_stimata": 0.88,
+          "quota_stimata": 1.14,
+          "probabilita_modello": 0.87,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Flamengo 2.41 gol attesi (1° con 81 punti, 76 gol fatti e 33 subiti in 37 gare), Chapecoense 0.98 (20° con 24 punti, 37 fatti e 74 subiti in 37 gare). Somma attesa 3.39 gol. Correzione per squadra molto offensiva applicata.",
+          "esito": null,
+          "risultato_reale": null
+        }
+      ]
+    },
+    {
+      "id": "L6-2",
+      "livello_rischio": 6,
+      "fascia": 1,
+      "rischio": "Rischio basso",
+      "quota_max": 5,
+      "quota_combinata": 3.11,
+      "probabilita_combinata": 0.322,
+      "stato": "pubblicata",
+      "eventi": [
+        {
+          "partita": "Grêmio - Mirassol",
+          "campionato": "Brasileirão",
+          "data": "2026-12-02T21:30:00-03:00",
+          "mercato": "DC",
+          "pronostico": "Grêmio o Mirassol",
+          "esito_pick": "12",
+          "probabilita_stimata": 0.8,
+          "quota_stimata": 1.25,
+          "probabilita_modello": 0.72,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Grêmio 1.44 gol attesi (18° con 41 punti, 41 gol fatti e 50 subiti in 37 gare), Mirassol 1.25 (14° con 44 punti, 42 fatti e 49 subiti in 37 gare). Somma attesa 2.69 gol.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Palmeiras - Coritiba",
+          "campionato": "Brasileirão",
+          "data": "2026-12-02T21:30:00-03:00",
+          "mercato": "DC",
+          "pronostico": "Palmeiras o pareggio",
+          "esito_pick": "1X",
+          "probabilita_stimata": 0.86,
+          "quota_stimata": 1.16,
+          "probabilita_modello": 0.81,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Palmeiras 1.87 gol attesi (2° con 74 punti, 64 gol fatti e 29 subiti in 37 gare), Coritiba 1.01 (12° con 46 punti, 43 fatti e 54 subiti in 37 gare). Somma attesa 2.88 gol. Correzione per squadra molto offensiva applicata.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Bahia - Atlético-MG",
+          "campionato": "Brasileirão",
+          "data": "2026-12-02T21:30:00-03:00",
+          "mercato": "DC",
+          "pronostico": "Bahia o Atlético-MG",
+          "esito_pick": "12",
+          "probabilita_stimata": 0.8,
+          "quota_stimata": 1.25,
+          "probabilita_modello": 0.72,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Bahia 1.51 gol attesi (6° con 57 punti, 52 gol fatti e 47 subiti in 37 gare), Atlético-MG 1.25 (8° con 52 punti, 45 fatti e 43 subiti in 37 gare). Somma attesa 2.76 gol.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Flamengo - Chapecoense",
+          "campionato": "Brasileirão",
+          "data": "2026-12-02T21:30:00-03:00",
+          "mercato": "DC",
+          "pronostico": "Flamengo o pareggio",
+          "esito_pick": "1X",
+          "probabilita_stimata": 0.88,
+          "quota_stimata": 1.14,
+          "probabilita_modello": 0.87,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Flamengo 2.41 gol attesi (1° con 81 punti, 76 gol fatti e 33 subiti in 37 gare), Chapecoense 0.98 (20° con 24 punti, 37 fatti e 74 subiti in 37 gare). Somma attesa 3.39 gol. Correzione per squadra molto offensiva applicata.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Red Bull Bragantino - Fluminense",
+          "campionato": "Brasileirão",
+          "data": "2026-12-02T21:30:00-03:00",
+          "mercato": "DC",
+          "pronostico": "Red Bull Bragantino o Fluminense",
+          "esito_pick": "12",
+          "probabilita_stimata": 0.8,
+          "quota_stimata": 1.25,
+          "probabilita_modello": 0.72,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Red Bull Bragantino 1.43 gol attesi (9° con 50 punti, 46 gol fatti e 42 subiti in 37 gare), Fluminense 1.34 (4° con 63 punti, 57 fatti e 43 subiti in 37 gare). Somma attesa 2.76 gol.",
           "esito": null,
           "risultato_reale": null
         },
@@ -380,7 +575,124 @@
           "pronostico": "Tottenham Hotspur o pareggio",
           "esito_pick": "1X",
           "probabilita_stimata": 0.83,
-          "quota_stimata": 1.21,
+          "quota_stimata": 1.2,
+          "probabilita_modello": 0.74,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Tottenham Hotspur 1.47 gol attesi (8° con 18 punti, 14 gol fatti e 11 subiti in 12 gare), Fulham 1.06 (17° con 11 punti, 12 fatti e 15 subiti in 12 gare). Somma attesa 2.53 gol.",
+          "esito": null,
+          "risultato_reale": null
+        }
+      ]
+    },
+    {
+      "id": "L7-2",
+      "livello_rischio": 7,
+      "fascia": 1,
+      "rischio": "Rischio basso",
+      "quota_max": 6,
+      "quota_combinata": 3.79,
+      "probabilita_combinata": 0.264,
+      "stato": "pubblicata",
+      "eventi": [
+        {
+          "partita": "Palmeiras - Coritiba",
+          "campionato": "Brasileirão",
+          "data": "2026-12-02T21:30:00-03:00",
+          "mercato": "DC",
+          "pronostico": "Palmeiras o pareggio",
+          "esito_pick": "1X",
+          "probabilita_stimata": 0.86,
+          "quota_stimata": 1.16,
+          "probabilita_modello": 0.81,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Palmeiras 1.87 gol attesi (2° con 74 punti, 64 gol fatti e 29 subiti in 37 gare), Coritiba 1.01 (12° con 46 punti, 43 fatti e 54 subiti in 37 gare). Somma attesa 2.88 gol. Correzione per squadra molto offensiva applicata.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Flamengo - Chapecoense",
+          "campionato": "Brasileirão",
+          "data": "2026-12-02T21:30:00-03:00",
+          "mercato": "DC",
+          "pronostico": "Flamengo o pareggio",
+          "esito_pick": "1X",
+          "probabilita_stimata": 0.88,
+          "quota_stimata": 1.14,
+          "probabilita_modello": 0.87,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Flamengo 2.41 gol attesi (1° con 81 punti, 76 gol fatti e 33 subiti in 37 gare), Chapecoense 0.98 (20° con 24 punti, 37 fatti e 74 subiti in 37 gare). Somma attesa 3.39 gol. Correzione per squadra molto offensiva applicata.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Vasco da Gama - Vitória",
+          "campionato": "Brasileirão",
+          "data": "2026-12-02T21:30:00-03:00",
+          "mercato": "DC",
+          "pronostico": "Vasco da Gama o Vitória",
+          "esito_pick": "12",
+          "probabilita_stimata": 0.81,
+          "quota_stimata": 1.24,
+          "probabilita_modello": 0.74,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Vasco da Gama 1.67 gol attesi (10° con 50 punti, 49 gol fatti e 52 subiti in 37 gare), Vitória 1.30 (15° con 44 punti, 44 fatti e 57 subiti in 37 gare). Somma attesa 2.97 gol.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Athletico-PR - São Paulo",
+          "campionato": "Brasileirão",
+          "data": "2026-12-02T21:30:00-03:00",
+          "mercato": "DC",
+          "pronostico": "Athletico-PR o São Paulo",
+          "esito_pick": "12",
+          "probabilita_stimata": 0.8,
+          "quota_stimata": 1.25,
+          "probabilita_modello": 0.73,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Athletico-PR 1.55 gol attesi (5° con 57 punti, 56 gol fatti e 50 subiti in 37 gare), São Paulo 1.26 (11° con 48 punti, 43 fatti e 42 subiti in 37 gare). Somma attesa 2.82 gol.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Santos - Botafogo",
+          "campionato": "Brasileirão",
+          "data": "2026-12-02T21:30:00-03:00",
+          "mercato": "DC",
+          "pronostico": "Santos o Botafogo",
+          "esito_pick": "12",
+          "probabilita_stimata": 0.81,
+          "quota_stimata": 1.23,
+          "probabilita_modello": 0.75,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Santos 1.78 gol attesi (7° con 53 punti, 54 gol fatti e 53 subiti in 37 gare), Botafogo 1.36 (16° con 43 punti, 48 fatti e 60 subiti in 37 gare). Somma attesa 3.14 gol.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Remo - Corinthians",
+          "campionato": "Brasileirão",
+          "data": "2026-12-02T21:30:00-03:00",
+          "mercato": "DC",
+          "pronostico": "Remo o Corinthians",
+          "esito_pick": "12",
+          "probabilita_stimata": 0.8,
+          "quota_stimata": 1.25,
+          "probabilita_modello": 0.73,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Remo 1.38 gol attesi (19° con 32 punti, 42 gol fatti e 64 subiti in 37 gare), Corinthians 1.44 (13° con 44 punti, 44 fatti e 44 subiti in 37 gare). Somma attesa 2.83 gol.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Tottenham Hotspur - Fulham",
+          "campionato": "Premier League",
+          "data": "2026-12-03T20:00:00+00:00",
+          "mercato": "DC",
+          "pronostico": "Tottenham Hotspur o pareggio",
+          "esito_pick": "1X",
+          "probabilita_stimata": 0.83,
+          "quota_stimata": 1.2,
           "probabilita_modello": 0.74,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Tottenham Hotspur 1.47 gol attesi (8° con 18 punti, 14 gol fatti e 11 subiti in 12 gare), Fulham 1.06 (17° con 11 punti, 12 fatti e 15 subiti in 12 gare). Somma attesa 2.53 gol.",

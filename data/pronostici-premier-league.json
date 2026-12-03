@@ -298,9 +298,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): AFC Bournemouth 1.50 gol attesi (5° con 21 punti, 20 gol fatti e 15 subiti in 12 gare), Brighton & Hove Albion 1.73 (3° con 22 punti, 26 fatti e 10 subiti in 12 gare). Somma attesa 3.24 gol. Correzione per squadra molto offensiva applicata.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "0-0",
+        "aggiornato": "2026-12-03T00:06:59Z"
       },
       "pick_corner": {
         "esito": "under",
@@ -349,9 +349,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Aston Villa 1.54 gol attesi (13° con 15 punti, 16 gol fatti e 19 subiti in 12 gare), Everton 1.34 (10° con 17 punti, 13 fatti e 15 subiti in 12 gare). Somma attesa 2.88 gol.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "2-1",
+        "aggiornato": "2026-12-03T00:06:59Z"
       },
       "pick_corner": {
         "esito": "under",
@@ -400,9 +400,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Brentford 1.69 gol attesi (6° con 20 punti, 24 gol fatti e 11 subiti in 12 gare), Arsenal 1.28 (1° con 29 punti, 19 fatti e 9 subiti in 12 gare). Somma attesa 2.97 gol. Correzione per squadra molto offensiva applicata.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "1-1",
+        "aggiornato": "2026-12-03T00:06:59Z"
       },
       "pick_corner": {
         "esito": "under",
@@ -451,9 +451,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Newcastle United 1.98 gol attesi (12° con 16 punti, 16 gol fatti e 18 subiti in 12 gare), Manchester United 1.34 (19° con 8 punti, 14 fatti e 27 subiti in 12 gare). Somma attesa 3.32 gol.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "2-1",
+        "aggiornato": "2026-12-03T00:06:59Z"
       },
       "pick_corner": {
         "esito": "over",
