@@ -403,7 +403,7 @@
       "quota_max": 4,
       "quota_combinata": 2.49,
       "probabilita_combinata": 0.402,
-      "stato": "pubblicata",
+      "stato": "archiviata",
       "eventi": [
         {
           "partita": "Cruzeiro - Internacional",
@@ -417,8 +417,8 @@
           "probabilita_modello": 0.74,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Cruzeiro 1.71 gol attesi (3° con 69 punti, 60 gol fatti e 50 subiti in 37 gare), Internacional 1.25 (17° con 41 punti, 42 fatti e 49 subiti in 37 gare). Somma attesa 2.96 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "3-2"
         },
         {
           "partita": "Santos - Botafogo",
@@ -432,8 +432,8 @@
           "probabilita_modello": 0.75,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Santos 1.78 gol attesi (7° con 53 punti, 54 gol fatti e 53 subiti in 37 gare), Botafogo 1.36 (16° con 43 punti, 48 fatti e 60 subiti in 37 gare). Somma attesa 3.14 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "4-0"
         },
         {
           "partita": "Palmeiras - Coritiba",
@@ -447,8 +447,8 @@
           "probabilita_modello": 0.81,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Palmeiras 1.87 gol attesi (2° con 74 punti, 64 gol fatti e 29 subiti in 37 gare), Coritiba 1.01 (12° con 46 punti, 43 fatti e 54 subiti in 37 gare). Somma attesa 2.88 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-1"
         },
         {
           "partita": "Vasco da Gama - Vitória",
@@ -462,8 +462,8 @@
           "probabilita_modello": 0.74,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Vasco da Gama 1.67 gol attesi (10° con 50 punti, 49 gol fatti e 52 subiti in 37 gare), Vitória 1.30 (15° con 44 punti, 44 fatti e 57 subiti in 37 gare). Somma attesa 2.97 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "3-0"
         },
         {
           "partita": "Flamengo - Chapecoense",
@@ -477,10 +477,12 @@
           "probabilita_modello": 0.87,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Flamengo 2.41 gol attesi (1° con 81 punti, 76 gol fatti e 33 subiti in 37 gare), Chapecoense 0.98 (20° con 24 punti, 37 fatti e 74 subiti in 37 gare). Somma attesa 3.39 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "0-0"
         }
-      ]
+      ],
+      "esito_finale": "vinta",
+      "archiviata_il": "2026-12-03T12:07:11.057216+00:00"
     },
     {
       "id": "L6-2",
@@ -636,8 +638,8 @@
           "probabilita_modello": 0.74,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Vasco da Gama 1.67 gol attesi (10° con 50 punti, 49 gol fatti e 52 subiti in 37 gare), Vitória 1.30 (15° con 44 punti, 44 fatti e 57 subiti in 37 gare). Somma attesa 2.97 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "3-0"
         },
         {
           "partita": "Athletico-PR - São Paulo",
