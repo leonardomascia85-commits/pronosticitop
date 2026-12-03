@@ -502,9 +502,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Tottenham Hotspur 1.47 gol attesi (8° con 18 punti, 14 gol fatti e 11 subiti in 12 gare), Fulham 1.06 (17° con 11 punti, 12 fatti e 15 subiti in 12 gare). Somma attesa 2.53 gol.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "1-1",
+        "aggiornato": "2026-12-03T22:06:18Z"
       },
       "pick_corner": {
         "esito": "over",
