@@ -101,7 +101,7 @@
       "pick_corner": {
         "esito": "over",
         "etichetta": "Over 9.5 corner",
-        "probabilita": 0.51,
+        "probabilita": 0.5,
         "corner_attesi_totali": 9.8,
         "modello": "corner-v2"
       }
@@ -407,8 +407,8 @@
       "pick_corner": {
         "esito": "over",
         "etichetta": "Over 9.5 corner",
-        "probabilita": 0.54,
-        "corner_attesi_totali": 10.1,
+        "probabilita": 0.53,
+        "corner_attesi_totali": 10.0,
         "modello": "corner-v2"
       }
     },
@@ -509,8 +509,8 @@
       "pick_corner": {
         "esito": "over",
         "etichetta": "Over 9.5 corner",
-        "probabilita": 0.54,
-        "corner_attesi_totali": 10.1,
+        "probabilita": 0.53,
+        "corner_attesi_totali": 10.0,
         "modello": "corner-v2"
       }
     }
