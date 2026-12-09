@@ -43,9 +43,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Bologna 1.34 gol attesi (9° con 19 punti, 17 gol fatti e 15 subiti in 13 gare), Roma 2.26 (2° con 33 punti, 40 fatti e 11 subiti in 13 gare). Somma attesa 3.60 gol. Correzione per squadra molto offensiva applicata.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "1-0",
+        "aggiornato": "2026-12-09T10:07:32Z"
       },
       "pick_corner": {
         "esito": "under",
@@ -94,9 +94,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Monza 1.41 gol attesi (14° con 10 punti, 20 gol fatti e 29 subiti in 13 gare), Como 1.87 (5° con 29 punti, 23 fatti e 10 subiti in 13 gare). Somma attesa 3.29 gol. Correzione per squadra molto offensiva applicata.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "2-0",
+        "aggiornato": "2026-12-09T10:07:32Z"
       },
       "pick_corner": {
         "esito": "under",
@@ -145,9 +145,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Frosinone 2.04 gol attesi (6° con 23 punti, 28 gol fatti e 20 subiti in 13 gare), Inter 2.22 (3° con 32 punti, 36 fatti e 17 subiti in 13 gare). Somma attesa 4.26 gol. Correzione per squadra molto offensiva applicata.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "4-4",
+        "aggiornato": "2026-12-09T10:07:32Z"
       },
       "pick_corner": {
         "esito": "over",
@@ -196,9 +196,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Napoli 1.96 gol attesi (8° con 19 punti, 19 gol fatti e 14 subiti in 13 gare), Lecce 1.12 (15° con 10 punti, 13 fatti e 27 subiti in 13 gare). Somma attesa 3.08 gol.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "0-1",
+        "aggiornato": "2026-12-09T10:07:32Z"
       },
       "pick_corner": {
         "esito": "over",
@@ -247,9 +247,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Genoa 1.52 gol attesi (11° con 16 punti, 13 gol fatti e 20 subiti in 13 gare), Torino 1.38 (13° con 14 punti, 16 fatti e 20 subiti in 13 gare). Somma attesa 2.90 gol.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "2-2",
+        "aggiornato": "2026-12-09T10:07:32Z"
       },
       "pick_corner": {
         "esito": "under",
@@ -298,9 +298,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Lazio 2.42 gol attesi (1° con 35 punti, 30 gol fatti e 10 subiti in 13 gare), Atalanta 1.32 (10° con 18 punti, 23 fatti e 25 subiti in 13 gare). Somma attesa 3.74 gol. Correzione per squadra molto offensiva applicata.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "2-2",
+        "aggiornato": "2026-12-09T10:07:32Z"
       },
       "pick_corner": {
         "esito": "over",
@@ -349,9 +349,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Juventus 1.93 gol attesi (7° con 21 punti, 19 gol fatti e 15 subiti in 13 gare), Udinese 1.17 (17° con 9 punti, 14 fatti e 26 subiti in 13 gare). Somma attesa 3.10 gol.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "4-0",
+        "aggiornato": "2026-12-09T10:07:32Z"
       },
       "pick_corner": {
         "esito": "over",
@@ -400,9 +400,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Milan 2.37 gol attesi (4° con 30 punti, 29 gol fatti e 14 subiti in 13 gare), Parma 1.03 (19° con 8 punti, 10 fatti e 25 subiti in 13 gare). Somma attesa 3.40 gol. Correzione per squadra molto offensiva applicata.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "1-0",
+        "aggiornato": "2026-12-09T10:07:32Z"
       },
       "pick_corner": {
         "esito": "under",
@@ -451,9 +451,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Venezia 1.72 gol attesi (20° con 7 punti, 8 gol fatti e 25 subiti in 13 gare), Sassuolo 1.53 (18° con 9 punti, 16 fatti e 31 subiti in 13 gare). Somma attesa 3.25 gol.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "2-1",
+        "aggiornato": "2026-12-09T10:07:32Z"
       },
       "pick_corner": {
         "esito": "under",
@@ -502,9 +502,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Fiorentina 1.58 gol attesi (16° con 9 punti, 17 gol fatti e 29 subiti in 13 gare), Cagliari 1.47 (12° con 16 punti, 10 fatti e 18 subiti in 13 gare). Somma attesa 3.05 gol.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "3-1",
+        "aggiornato": "2026-12-09T10:07:32Z"
       },
       "pick_corner": {
         "esito": "under",

@@ -43,9 +43,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): FC Bayern München 2.46 gol attesi (2° con 23 punti, 30 gol fatti e 10 subiti in 11 gare), SC Paderborn 07 1.23 (11° con 13 punti, 16 fatti e 16 subiti in 11 gare). Somma attesa 3.69 gol. Correzione per squadra molto offensiva applicata.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "1-0",
+        "aggiornato": "2026-12-09T10:07:32Z"
       },
       "pick_corner": {
         "esito": "over",
@@ -101,8 +101,8 @@
       "pick_corner": {
         "esito": "over",
         "etichetta": "Over 9.5 corner",
-        "probabilita": 0.57,
-        "corner_attesi_totali": 10.4,
+        "probabilita": 0.58,
+        "corner_attesi_totali": 10.5,
         "modello": "corner-v2"
       }
     },
@@ -145,9 +145,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Bayer 04 Leverkusen 2.73 gol attesi (5° con 22 punti, 26 gol fatti e 18 subiti in 11 gare), Borussia Mönchengladbach 1.46 (18° con 5 punti, 15 fatti e 29 subiti in 11 gare). Somma attesa 4.19 gol. Correzione per squadra molto offensiva applicata.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "3-1",
+        "aggiornato": "2026-12-09T10:07:32Z"
       },
       "pick_corner": {
         "esito": "over",
@@ -196,9 +196,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): SC Freiburg 2.28 gol attesi (3° con 23 punti, 23 gol fatti e 12 subiti in 11 gare), TSG Hoffenheim 1.30 (15° con 12 punti, 16 fatti e 22 subiti in 11 gare). Somma attesa 3.58 gol. Correzione per squadra molto offensiva applicata.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "1-1",
+        "aggiornato": "2026-12-09T10:07:32Z"
       },
       "pick_corner": {
         "esito": "over",
@@ -247,9 +247,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): FC Augsburg 2.24 gol attesi (8° con 15 punti, 27 gol fatti e 21 subiti in 11 gare), 1. FC Köln 1.60 (10° con 13 punti, 16 fatti e 15 subiti in 11 gare). Somma attesa 3.84 gol. Correzione per squadra molto offensiva applicata.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "2-0",
+        "aggiornato": "2026-12-09T10:07:32Z"
       },
       "pick_corner": {
         "esito": "over",
@@ -298,9 +298,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): 1. FC Union Berlin 1.72 gol attesi (17° con 7 punti, 9 gol fatti e 28 subiti in 11 gare), Hamburger SV 1.63 (14° con 13 punti, 10 fatti e 24 subiti in 11 gare). Somma attesa 3.35 gol.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "1-2",
+        "aggiornato": "2026-12-09T10:07:32Z"
       },
       "pick_corner": {
         "esito": "under",
@@ -349,9 +349,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Eintracht Frankfurt 1.84 gol attesi (7° con 16 punti, 18 gol fatti e 22 subiti in 11 gare), SV Werder Bremen 2.01 (6° con 19 punti, 24 fatti e 18 subiti in 11 gare). Somma attesa 3.84 gol. Correzione per squadra molto offensiva applicata.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "2-1",
+        "aggiornato": "2026-12-09T10:07:32Z"
       },
       "pick_corner": {
         "esito": "over",
@@ -400,9 +400,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): FC Schalke 04 1.02 gol attesi (16° con 7 punti, 6 gol fatti e 19 subiti in 11 gare), Borussia Dortmund 1.60 (1° con 24 punti, 18 fatti e 9 subiti in 11 gare). Somma attesa 2.62 gol.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "0-1",
+        "aggiornato": "2026-12-09T10:07:32Z"
       },
       "pick_corner": {
         "esito": "over",
@@ -451,9 +451,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): SV Elversberg 1.76 gol attesi (13° con 13 punti, 17 gol fatti e 24 subiti in 11 gare), VfB Stuttgart 1.73 (9° con 14 punti, 17 fatti e 17 subiti in 11 gare). Somma attesa 3.49 gol.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "5-2",
+        "aggiornato": "2026-12-09T10:07:32Z"
       },
       "pick_corner": {
         "esito": "over",

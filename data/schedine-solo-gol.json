@@ -2,7 +2,7 @@
   "id": "solo-gol-2026-10-03",
   "titolo": "Solo Over 1.5 gol",
   "generato_il": "2026-10-03",
-  "aggiornato_il": "2026-11-30",
+  "aggiornato_il": "2026-12-09",
   "stato": "pubblicata",
   "nota_dati": "Schedine costruite usando esclusivamente il mercato Over 1.5 gol (almeno 2 gol nella partita) per ogni partita. Il backtest su 441 partite concluse mostra che Gol/No Gol vinceva solo il 56%, mentre Over 1.5 vince l'81% (86% con probabilità stimata oltre l'85%).",
   "schedine": [
@@ -14215,7 +14215,7 @@
       "variante": "quota_max",
       "quota_combinata": 1.29,
       "probabilita_combinata": 0.772,
-      "stato": "pubblicata",
+      "stato": "archiviata",
       "eventi": [
         {
           "partita": "RB Leipzig - 1. FSV Mainz 05",
@@ -14244,8 +14244,8 @@
           "probabilita_modello": 0.94,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): AZ Alkmaar 1.97 gol attesi (4° con 27 punti, 30 gol fatti e 18 subiti in 14 gare), PSV 2.53 (1° con 32 punti, 48 fatti e 16 subiti in 14 gare). Somma attesa 4.50 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-2"
         },
         {
           "partita": "Ajax - FC Utrecht",
@@ -14259,8 +14259,8 @@
           "probabilita_modello": 0.94,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Ajax 3.04 gol attesi (3° con 29 punti, 36 gol fatti e 16 subiti in 14 gare), FC Utrecht 1.56 (13° con 15 punti, 27 fatti e 40 subiti in 14 gare). Somma attesa 4.60 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "4-0"
         },
         {
           "partita": "Willem II - Feyenoord",
@@ -14274,12 +14274,14 @@
           "probabilita_modello": 0.93,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Willem II 1.46 gol attesi (18° con 4 punti, 13 gol fatti e 43 subiti in 14 gare), Feyenoord 2.84 (6° con 26 punti, 39 fatti e 21 subiti in 14 gare). Somma attesa 4.30 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "1-0"
         }
       ],
       "quota_max": 4,
-      "quota_rispettata": true
+      "quota_rispettata": true,
+      "esito_finale": "persa",
+      "archiviata_il": "2026-12-09T10:07:32.759613+00:00"
     },
     {
       "id": "L4-41",
@@ -14287,7 +14289,7 @@
       "variante": "libera",
       "quota_combinata": 1.43,
       "probabilita_combinata": 0.701,
-      "stato": "pubblicata",
+      "stato": "archiviata",
       "eventi": [
         {
           "partita": "Bayer 04 Leverkusen - Borussia Mönchengladbach",
@@ -14301,8 +14303,8 @@
           "probabilita_modello": 0.92,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Bayer 04 Leverkusen 2.73 gol attesi (5° con 22 punti, 26 gol fatti e 18 subiti in 11 gare), Borussia Mönchengladbach 1.46 (18° con 5 punti, 15 fatti e 29 subiti in 11 gare). Somma attesa 4.19 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "3-1"
         },
         {
           "partita": "Telstar - FC Groningen",
@@ -14316,8 +14318,8 @@
           "probabilita_modello": 0.92,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Telstar 2.02 gol attesi (16° con 10 punti, 19 gol fatti e 29 subiti in 14 gare), FC Groningen 2.10 (11° con 16 punti, 31 fatti e 32 subiti in 14 gare). Somma attesa 4.11 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-1"
         },
         {
           "partita": "sc Heerenveen - SC Cambuur",
@@ -14331,8 +14333,8 @@
           "probabilita_modello": 0.92,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): sc Heerenveen 2.40 gol attesi (5° con 27 punti, 29 gol fatti e 18 subiti in 14 gare), SC Cambuur 1.75 (8° con 19 punti, 30 fatti e 31 subiti in 14 gare). Somma attesa 4.15 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-1"
         },
         {
           "partita": "FC Augsburg - 1. FC Köln",
@@ -14346,10 +14348,12 @@
           "probabilita_modello": 0.9,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): FC Augsburg 2.24 gol attesi (8° con 15 punti, 27 gol fatti e 21 subiti in 11 gare), 1. FC Köln 1.60 (10° con 13 punti, 16 fatti e 15 subiti in 11 gare). Somma attesa 3.84 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-0"
         }
-      ]
+      ],
+      "esito_finale": "vinta",
+      "archiviata_il": "2026-12-09T10:07:32.759613+00:00"
     },
     {
       "id": "L5-40",
@@ -14357,7 +14361,7 @@
       "variante": "libera",
       "quota_combinata": 1.77,
       "probabilita_combinata": 0.565,
-      "stato": "pubblicata",
+      "stato": "archiviata",
       "eventi": [
         {
           "partita": "Eintracht Frankfurt - SV Werder Bremen",
@@ -14371,8 +14375,8 @@
           "probabilita_modello": 0.9,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Eintracht Frankfurt 1.84 gol attesi (7° con 16 punti, 18 gol fatti e 22 subiti in 11 gare), SV Werder Bremen 2.01 (6° con 19 punti, 24 fatti e 18 subiti in 11 gare). Somma attesa 3.84 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-1"
         },
         {
           "partita": "Sparta Rotterdam - NEC Nijmegen",
@@ -14386,8 +14390,8 @@
           "probabilita_modello": 0.9,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Sparta Rotterdam 2.00 gol attesi (15° con 13 punti, 24 gol fatti e 36 subiti in 14 gare), NEC Nijmegen 1.88 (14° con 14 punti, 21 fatti e 26 subiti in 14 gare). Somma attesa 3.88 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "0-3"
         },
         {
           "partita": "Go Ahead Eagles - FC Twente",
@@ -14401,8 +14405,8 @@
           "probabilita_modello": 0.89,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Go Ahead Eagles 1.58 gol attesi (9° con 17 punti, 24 gol fatti e 32 subiti in 14 gare), FC Twente 2.27 (2° con 30 punti, 33 fatti e 13 subiti in 14 gare). Somma attesa 3.84 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "3-2"
         },
         {
           "partita": "ADO Den Haag - Excelsior",
@@ -14431,10 +14435,12 @@
           "probabilita_modello": 0.88,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): FC Bayern München 2.46 gol attesi (2° con 23 punti, 30 gol fatti e 10 subiti in 11 gare), SC Paderborn 07 1.23 (11° con 13 punti, 16 fatti e 16 subiti in 11 gare). Somma attesa 3.69 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "1-0"
         }
-      ]
+      ],
+      "esito_finale": "persa",
+      "archiviata_il": "2026-12-09T10:07:32.759613+00:00"
     },
     {
       "id": "L6-37",
@@ -14442,7 +14448,7 @@
       "variante": "libera",
       "quota_combinata": 2.39,
       "probabilita_combinata": 0.419,
-      "stato": "pubblicata",
+      "stato": "archiviata",
       "eventi": [
         {
           "partita": "SC Freiburg - TSG Hoffenheim",
@@ -14456,8 +14462,8 @@
           "probabilita_modello": 0.87,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): SC Freiburg 2.28 gol attesi (3° con 23 punti, 23 gol fatti e 12 subiti in 11 gare), TSG Hoffenheim 1.30 (15° con 12 punti, 16 fatti e 22 subiti in 11 gare). Somma attesa 3.58 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-1"
         },
         {
           "partita": "RC Lens - Le Havre AC",
@@ -14471,8 +14477,8 @@
           "probabilita_modello": 0.87,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): RC Lens 2.32 gol attesi (9° con 17 punti, 23 gol fatti e 18 subiti in 12 gare), Le Havre AC 1.25 (18° con 2 punti, 11 fatti e 28 subiti in 12 gare). Somma attesa 3.57 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "0-1"
         },
         {
           "partita": "Stade Rennais FC - Stade Brestois 29",
@@ -14486,8 +14492,8 @@
           "probabilita_modello": 0.87,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Stade Rennais FC 1.80 gol attesi (11° con 17 punti, 24 gol fatti e 25 subiti in 12 gare), Stade Brestois 29 1.75 (4° con 21 punti, 20 fatti e 12 subiti in 12 gare). Somma attesa 3.54 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "4-3"
         },
         {
           "partita": "Olympique de Marseille - OGC Nice",
@@ -14501,8 +14507,8 @@
           "probabilita_modello": 0.87,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Olympique de Marseille 2.05 gol attesi (3° con 21 punti, 26 gol fatti e 17 subiti in 12 gare), OGC Nice 1.55 (6° con 20 punti, 21 fatti e 16 subiti in 12 gare). Somma attesa 3.60 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "1-0"
         },
         {
           "partita": "SV Elversberg - VfB Stuttgart",
@@ -14516,8 +14522,8 @@
           "probabilita_modello": 0.86,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): SV Elversberg 1.76 gol attesi (13° con 13 punti, 17 gol fatti e 24 subiti in 11 gare), VfB Stuttgart 1.73 (9° con 14 punti, 17 fatti e 17 subiti in 11 gare). Somma attesa 3.49 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "5-2"
         },
         {
           "partita": "1. FC Union Berlin - Hamburger SV",
@@ -14531,10 +14537,12 @@
           "probabilita_modello": 0.85,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): 1. FC Union Berlin 1.72 gol attesi (17° con 7 punti, 9 gol fatti e 28 subiti in 11 gare), Hamburger SV 1.63 (14° con 13 punti, 10 fatti e 24 subiti in 11 gare). Somma attesa 3.35 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-2"
         }
-      ]
+      ],
+      "esito_finale": "persa",
+      "archiviata_il": "2026-12-09T10:07:32.759613+00:00"
     },
     {
       "id": "L7-39",
@@ -14542,7 +14550,7 @@
       "variante": "libera",
       "quota_combinata": 4.12,
       "probabilita_combinata": 0.242,
-      "stato": "pubblicata",
+      "stato": "archiviata",
       "eventi": [
         {
           "partita": "Toulouse FC - Paris Saint-Germain",
@@ -14556,8 +14564,8 @@
           "probabilita_modello": 0.85,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Toulouse FC 1.54 gol attesi (10° con 17 punti, 19 gol fatti e 17 subiti in 12 gare), Paris Saint-Germain 1.85 (1° con 29 punti, 27 fatti e 12 subiti in 12 gare). Somma attesa 3.38 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "0-2"
         },
         {
           "partita": "Fortuna Sittard - PEC Zwolle",
@@ -14571,8 +14579,8 @@
           "probabilita_modello": 0.84,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Fortuna Sittard 1.92 gol attesi (7° con 23 punti, 22 gol fatti e 22 subiti in 14 gare), PEC Zwolle 1.39 (12° con 16 punti, 17 fatti e 26 subiti in 14 gare). Somma attesa 3.30 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "0-0"
         },
         {
           "partita": "Paris FC - Le Mans FC",
@@ -14586,8 +14594,8 @@
           "probabilita_modello": 0.83,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Paris FC 1.99 gol attesi (2° con 23 punti, 21 gol fatti e 11 subiti in 12 gare), Le Mans FC 1.22 (13° con 14 punti, 17 fatti e 22 subiti in 12 gare). Somma attesa 3.21 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "0-0"
         },
         {
           "partita": "AS Monaco - Angers SCO",
@@ -14601,8 +14609,8 @@
           "probabilita_modello": 0.82,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): AS Monaco 2.05 gol attesi (8° con 20 punti, 17 gol fatti e 13 subiti in 12 gare), Angers SCO 1.09 (17° con 8 punti, 11 fatti e 28 subiti in 12 gare). Somma attesa 3.14 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-1"
         },
         {
           "partita": "LOSC Lille - AJ Auxerre",
@@ -14616,8 +14624,8 @@
           "probabilita_modello": 0.81,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): LOSC Lille 1.94 gol attesi (5° con 21 punti, 15 gol fatti e 10 subiti in 12 gare), AJ Auxerre 1.09 (16° con 11 punti, 14 fatti e 27 subiti in 12 gare). Somma attesa 3.03 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-1"
         },
         {
           "partita": "RC Strasbourg Alsace - FC Lorient",
@@ -14631,8 +14639,8 @@
           "probabilita_modello": 0.8,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): RC Strasbourg Alsace 1.59 gol attesi (14° con 13 punti, 21 gol fatti e 24 subiti in 12 gare), FC Lorient 1.40 (12° con 16 punti, 10 fatti e 11 subiti in 12 gare). Somma attesa 3.00 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "0-2"
         },
         {
           "partita": "ESTAC Troyes - Olympique Lyonnais",
@@ -14646,10 +14654,12 @@
           "probabilita_modello": 0.77,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): ESTAC Troyes 1.25 gol attesi (15° con 11 punti, 11 gol fatti e 22 subiti in 12 gare), Olympique Lyonnais 1.56 (7° con 20 punti, 17 fatti e 12 subiti in 12 gare). Somma attesa 2.81 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-2"
         }
-      ]
+      ],
+      "esito_finale": "persa",
+      "archiviata_il": "2026-12-09T10:07:32.759613+00:00"
     },
     {
       "id": "L5-41",
@@ -14657,7 +14667,7 @@
       "variante": "quota_max",
       "quota_combinata": 1.75,
       "probabilita_combinata": 0.572,
-      "stato": "pubblicata",
+      "stato": "archiviata",
       "eventi": [
         {
           "partita": "RB Leipzig - 1. FSV Mainz 05",
@@ -14686,8 +14696,8 @@
           "probabilita_modello": 0.94,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): AZ Alkmaar 1.97 gol attesi (4° con 27 punti, 30 gol fatti e 18 subiti in 14 gare), PSV 2.53 (1° con 32 punti, 48 fatti e 16 subiti in 14 gare). Somma attesa 4.50 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-2"
         },
         {
           "partita": "Ajax - FC Utrecht",
@@ -14701,8 +14711,8 @@
           "probabilita_modello": 0.94,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Ajax 3.04 gol attesi (3° con 29 punti, 36 gol fatti e 16 subiti in 14 gare), FC Utrecht 1.56 (13° con 15 punti, 27 fatti e 40 subiti in 14 gare). Somma attesa 4.60 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "4-0"
         },
         {
           "partita": "Willem II - Feyenoord",
@@ -14716,8 +14726,8 @@
           "probabilita_modello": 0.93,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Willem II 1.46 gol attesi (18° con 4 punti, 13 gol fatti e 43 subiti in 14 gare), Feyenoord 2.84 (6° con 26 punti, 39 fatti e 21 subiti in 14 gare). Somma attesa 4.30 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "1-0"
         },
         {
           "partita": "FC Schalke 04 - Borussia Dortmund",
@@ -14731,12 +14741,14 @@
           "probabilita_modello": 0.74,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): FC Schalke 04 1.02 gol attesi (16° con 7 punti, 6 gol fatti e 19 subiti in 11 gare), Borussia Dortmund 1.60 (1° con 24 punti, 18 fatti e 9 subiti in 11 gare). Somma attesa 2.62 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "0-1"
         }
       ],
       "quota_max": 5,
-      "quota_rispettata": true
+      "quota_rispettata": true,
+      "esito_finale": "persa",
+      "archiviata_il": "2026-12-09T10:07:32.759613+00:00"
     },
     {
       "id": "L6-38",
@@ -14846,7 +14858,7 @@
       "variante": "quota_max",
       "quota_combinata": 2.02,
       "probabilita_combinata": 0.494,
-      "stato": "pubblicata",
+      "stato": "archiviata",
       "eventi": [
         {
           "partita": "Willem II - Feyenoord",
@@ -14860,8 +14872,8 @@
           "probabilita_modello": 0.93,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Willem II 1.46 gol attesi (18° con 4 punti, 13 gol fatti e 43 subiti in 14 gare), Feyenoord 2.84 (6° con 26 punti, 39 fatti e 21 subiti in 14 gare). Somma attesa 4.30 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "1-0"
         },
         {
           "partita": "Bayer 04 Leverkusen - Borussia Mönchengladbach",
@@ -14875,8 +14887,8 @@
           "probabilita_modello": 0.92,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Bayer 04 Leverkusen 2.73 gol attesi (5° con 22 punti, 26 gol fatti e 18 subiti in 11 gare), Borussia Mönchengladbach 1.46 (18° con 5 punti, 15 fatti e 29 subiti in 11 gare). Somma attesa 4.19 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "3-1"
         },
         {
           "partita": "FC Augsburg - 1. FC Köln",
@@ -14890,8 +14902,8 @@
           "probabilita_modello": 0.9,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): FC Augsburg 2.24 gol attesi (8° con 15 punti, 27 gol fatti e 21 subiti in 11 gare), 1. FC Köln 1.60 (10° con 13 punti, 16 fatti e 15 subiti in 11 gare). Somma attesa 3.84 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-0"
         },
         {
           "partita": "Eintracht Frankfurt - SV Werder Bremen",
@@ -14905,8 +14917,8 @@
           "probabilita_modello": 0.9,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Eintracht Frankfurt 1.84 gol attesi (7° con 16 punti, 18 gol fatti e 22 subiti in 11 gare), SV Werder Bremen 2.01 (6° con 19 punti, 24 fatti e 18 subiti in 11 gare). Somma attesa 3.84 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-1"
         },
         {
           "partita": "Sparta Rotterdam - NEC Nijmegen",
@@ -14920,8 +14932,8 @@
           "probabilita_modello": 0.9,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Sparta Rotterdam 2.00 gol attesi (15° con 13 punti, 24 gol fatti e 36 subiti in 14 gare), NEC Nijmegen 1.88 (14° con 14 punti, 21 fatti e 26 subiti in 14 gare). Somma attesa 3.88 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "0-3"
         },
         {
           "partita": "Go Ahead Eagles - FC Twente",
@@ -14935,8 +14947,8 @@
           "probabilita_modello": 0.89,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Go Ahead Eagles 1.58 gol attesi (9° con 17 punti, 24 gol fatti e 32 subiti in 14 gare), FC Twente 2.27 (2° con 30 punti, 33 fatti e 13 subiti in 14 gare). Somma attesa 3.84 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "3-2"
         },
         {
           "partita": "ADO Den Haag - Excelsior",
@@ -14955,7 +14967,9 @@
         }
       ],
       "quota_max": 7,
-      "quota_rispettata": true
+      "quota_rispettata": true,
+      "esito_finale": "persa",
+      "archiviata_il": "2026-12-09T10:07:32.759613+00:00"
     }
   ]
 }

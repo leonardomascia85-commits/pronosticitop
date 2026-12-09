@@ -43,9 +43,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Chelsea 1.66 gol attesi (9° con 19 punti, 24 gol fatti e 24 subiti in 13 gare), Liverpool 1.64 (3° con 25 punti, 21 fatti e 12 subiti in 13 gare). Somma attesa 3.30 gol. Correzione per squadra molto offensiva applicata.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "3-0",
+        "aggiornato": "2026-12-09T10:07:32Z"
       },
       "pick_corner": {
         "esito": "over",
@@ -94,9 +94,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Aston Villa 2.10 gol attesi (12° con 18 punti, 18 gol fatti e 20 subiti in 13 gare), Crystal Palace 1.35 (20° con 7 punti, 15 fatti e 32 subiti in 13 gare). Somma attesa 3.45 gol.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "3-3",
+        "aggiornato": "2026-12-09T10:07:32Z"
       },
       "pick_corner": {
         "esito": "over",
@@ -145,9 +145,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): AFC Bournemouth 1.55 gol attesi (5° con 22 punti, 20 gol fatti e 15 subiti in 13 gare), Hull City 1.26 (11° con 18 punti, 17 fatti e 14 subiti in 13 gare). Somma attesa 2.81 gol.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "0-2",
+        "aggiornato": "2026-12-09T10:07:32Z"
       },
       "pick_corner": {
         "esito": "under",
@@ -196,9 +196,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Leeds United 1.86 gol attesi (7° con 20 punti, 17 gol fatti e 11 subiti in 13 gare), Ipswich Town 1.15 (17° con 12 punti, 17 fatti e 26 subiti in 13 gare). Somma attesa 3.00 gol.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "2-1",
+        "aggiornato": "2026-12-09T10:07:32Z"
       },
       "pick_corner": {
         "esito": "under",
@@ -247,9 +247,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Manchester United 1.72 gol attesi (19° con 8 punti, 15 gol fatti e 29 subiti in 13 gare), Coventry City 1.61 (14° con 15 punti, 15 fatti e 24 subiti in 13 gare). Somma attesa 3.34 gol.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "3-1",
+        "aggiornato": "2026-12-09T10:07:32Z"
       },
       "pick_corner": {
         "esito": "under",
@@ -298,9 +298,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Nottingham Forest 1.17 gol attesi (15° con 13 punti, 13 gol fatti e 18 subiti in 13 gare), Brighton & Hove Albion 1.69 (4° con 23 punti, 26 fatti e 10 subiti in 13 gare). Somma attesa 2.86 gol. Correzione per squadra molto offensiva applicata.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "0-0",
+        "aggiornato": "2026-12-09T10:07:32Z"
       },
       "pick_corner": {
         "esito": "under",
@@ -349,9 +349,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Brentford 1.85 gol attesi (6° con 21 punti, 25 gol fatti e 12 subiti in 13 gare), Manchester City 1.52 (2° con 26 punti, 26 fatti e 16 subiti in 13 gare). Somma attesa 3.37 gol. Correzione per squadra molto offensiva applicata.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "1-1",
+        "aggiornato": "2026-12-09T10:07:32Z"
       },
       "pick_corner": {
         "esito": "under",
@@ -400,9 +400,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Everton 1.41 gol attesi (13° con 17 punti, 14 gol fatti e 17 subiti in 13 gare), Fulham 1.20 (16° con 12 punti, 13 fatti e 16 subiti in 13 gare). Somma attesa 2.62 gol.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "2-2",
+        "aggiornato": "2026-12-09T10:07:32Z"
       },
       "pick_corner": {
         "esito": "over",
@@ -451,9 +451,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Newcastle United 1.72 gol attesi (10° con 19 punti, 18 gol fatti e 19 subiti in 13 gare), Sunderland 1.15 (18° con 9 punti, 9 fatti e 21 subiti in 13 gare). Somma attesa 2.87 gol.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "0-1",
+        "aggiornato": "2026-12-09T10:07:32Z"
       },
       "pick_corner": {
         "esito": "under",
@@ -502,9 +502,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Tottenham Hotspur 1.24 gol attesi (8° con 19 punti, 15 gol fatti e 12 subiti in 13 gare), Arsenal 1.26 (1° con 30 punti, 20 fatti e 10 subiti in 13 gare). Somma attesa 2.50 gol.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "1-1",
+        "aggiornato": "2026-12-09T10:07:32Z"
       },
       "pick_corner": {
         "esito": "over",

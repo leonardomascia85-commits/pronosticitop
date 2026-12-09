@@ -2,7 +2,7 @@
   "id": "2026-10-23",
   "titolo": "Turno del 23-26 ottobre 2026",
   "generato_il": "2026-10-20",
-  "aggiornato_il": "2026-11-30",
+  "aggiornato_il": "2026-12-09",
   "stato": "pubblicata",
   "campionati_coperti": [
     "Bundesliga",
@@ -6900,7 +6900,7 @@
       "quota_max": 3,
       "quota_combinata": 1.27,
       "probabilita_combinata": 0.789,
-      "stato": "pubblicata",
+      "stato": "archiviata",
       "eventi": [
         {
           "partita": "RB Leipzig - 1. FSV Mainz 05",
@@ -6929,8 +6929,8 @@
           "probabilita_modello": 0.93,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Willem II 1.46 gol attesi (18° con 4 punti, 13 gol fatti e 43 subiti in 14 gare), Feyenoord 2.84 (6° con 26 punti, 39 fatti e 21 subiti in 14 gare). Somma attesa 4.30 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "1-0"
         },
         {
           "partita": "AZ Alkmaar - PSV",
@@ -6944,8 +6944,8 @@
           "probabilita_modello": 0.94,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): AZ Alkmaar 1.97 gol attesi (4° con 27 punti, 30 gol fatti e 18 subiti in 14 gare), PSV 2.53 (1° con 32 punti, 48 fatti e 16 subiti in 14 gare). Somma attesa 4.50 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-2"
         },
         {
           "partita": "Ajax - FC Utrecht",
@@ -6959,10 +6959,12 @@
           "probabilita_modello": 0.95,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Ajax 3.04 gol attesi (3° con 29 punti, 36 gol fatti e 16 subiti in 14 gare), FC Utrecht 1.56 (13° con 15 punti, 27 fatti e 40 subiti in 14 gare). Somma attesa 4.60 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "4-0"
         }
-      ]
+      ],
+      "esito_finale": "persa",
+      "archiviata_il": "2026-12-09T10:07:32.759613+00:00"
     },
     {
       "id": "L6-26",
@@ -6972,7 +6974,7 @@
       "quota_max": 5,
       "quota_combinata": 1.69,
       "probabilita_combinata": 0.59,
-      "stato": "pubblicata",
+      "stato": "archiviata",
       "eventi": [
         {
           "partita": "FC Bayern München - SC Paderborn 07",
@@ -6986,8 +6988,8 @@
           "probabilita_modello": 0.83,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): FC Bayern München 2.46 gol attesi (2° con 23 punti, 30 gol fatti e 10 subiti in 11 gare), SC Paderborn 07 1.23 (11° con 13 punti, 16 fatti e 16 subiti in 11 gare). Somma attesa 3.69 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-0"
         },
         {
           "partita": "RB Leipzig - 1. FSV Mainz 05",
@@ -7016,8 +7018,8 @@
           "probabilita_modello": 0.93,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Willem II 1.46 gol attesi (18° con 4 punti, 13 gol fatti e 43 subiti in 14 gare), Feyenoord 2.84 (6° con 26 punti, 39 fatti e 21 subiti in 14 gare). Somma attesa 4.30 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "1-0"
         },
         {
           "partita": "AZ Alkmaar - PSV",
@@ -7031,8 +7033,8 @@
           "probabilita_modello": 0.94,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): AZ Alkmaar 1.97 gol attesi (4° con 27 punti, 30 gol fatti e 18 subiti in 14 gare), PSV 2.53 (1° con 32 punti, 48 fatti e 16 subiti in 14 gare). Somma attesa 4.50 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-2"
         },
         {
           "partita": "RC Lens - Le Havre AC",
@@ -7046,8 +7048,8 @@
           "probabilita_modello": 0.81,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): RC Lens 2.32 gol attesi (9° con 17 punti, 23 gol fatti e 18 subiti in 12 gare), Le Havre AC 1.25 (18° con 2 punti, 11 fatti e 28 subiti in 12 gare). Somma attesa 3.57 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "0-1"
         },
         {
           "partita": "Ajax - FC Utrecht",
@@ -7061,10 +7063,12 @@
           "probabilita_modello": 0.95,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Ajax 3.04 gol attesi (3° con 29 punti, 36 gol fatti e 16 subiti in 14 gare), FC Utrecht 1.56 (13° con 15 punti, 27 fatti e 40 subiti in 14 gare). Somma attesa 4.60 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "4-0"
         }
-      ]
+      ],
+      "esito_finale": "persa",
+      "archiviata_il": "2026-12-09T10:07:32.759613+00:00"
     },
     {
       "id": "L7-29",
@@ -7074,7 +7078,7 @@
       "quota_max": 6,
       "quota_combinata": 1.97,
       "probabilita_combinata": 0.508,
-      "stato": "pubblicata",
+      "stato": "archiviata",
       "eventi": [
         {
           "partita": "FC Bayern München - SC Paderborn 07",
@@ -7088,8 +7092,8 @@
           "probabilita_modello": 0.83,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): FC Bayern München 2.46 gol attesi (2° con 23 punti, 30 gol fatti e 10 subiti in 11 gare), SC Paderborn 07 1.23 (11° con 13 punti, 16 fatti e 16 subiti in 11 gare). Somma attesa 3.69 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-0"
         },
         {
           "partita": "RB Leipzig - 1. FSV Mainz 05",
@@ -7118,8 +7122,8 @@
           "probabilita_modello": 0.82,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Bayer 04 Leverkusen 2.73 gol attesi (5° con 22 punti, 26 gol fatti e 18 subiti in 11 gare), Borussia Mönchengladbach 1.46 (18° con 5 punti, 15 fatti e 29 subiti in 11 gare). Somma attesa 4.19 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "3-1"
         },
         {
           "partita": "Willem II - Feyenoord",
@@ -7133,8 +7137,8 @@
           "probabilita_modello": 0.93,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Willem II 1.46 gol attesi (18° con 4 punti, 13 gol fatti e 43 subiti in 14 gare), Feyenoord 2.84 (6° con 26 punti, 39 fatti e 21 subiti in 14 gare). Somma attesa 4.30 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "1-0"
         },
         {
           "partita": "AZ Alkmaar - PSV",
@@ -7148,8 +7152,8 @@
           "probabilita_modello": 0.94,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): AZ Alkmaar 1.97 gol attesi (4° con 27 punti, 30 gol fatti e 18 subiti in 14 gare), PSV 2.53 (1° con 32 punti, 48 fatti e 16 subiti in 14 gare). Somma attesa 4.50 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-2"
         },
         {
           "partita": "AS Monaco - Angers SCO",
@@ -7163,8 +7167,8 @@
           "probabilita_modello": 0.81,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): AS Monaco 2.05 gol attesi (8° con 20 punti, 17 gol fatti e 13 subiti in 12 gare), Angers SCO 1.09 (17° con 8 punti, 11 fatti e 28 subiti in 12 gare). Somma attesa 3.14 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-1"
         },
         {
           "partita": "Ajax - FC Utrecht",
@@ -7178,10 +7182,12 @@
           "probabilita_modello": 0.95,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Ajax 3.04 gol attesi (3° con 29 punti, 36 gol fatti e 16 subiti in 14 gare), FC Utrecht 1.56 (13° con 15 punti, 27 fatti e 40 subiti in 14 gare). Somma attesa 4.60 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "4-0"
         }
-      ]
+      ],
+      "esito_finale": "persa",
+      "archiviata_il": "2026-12-09T10:07:32.759613+00:00"
     },
     {
       "id": "L5-27",
@@ -7191,7 +7197,7 @@
       "quota_max": 4,
       "quota_combinata": 1.63,
       "probabilita_combinata": 0.614,
-      "stato": "pubblicata",
+      "stato": "archiviata",
       "eventi": [
         {
           "partita": "FC Bayern München - SC Paderborn 07",
@@ -7205,8 +7211,8 @@
           "probabilita_modello": 0.83,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): FC Bayern München 2.46 gol attesi (2° con 23 punti, 30 gol fatti e 10 subiti in 11 gare), SC Paderborn 07 1.23 (11° con 13 punti, 16 fatti e 16 subiti in 11 gare). Somma attesa 3.69 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-0"
         },
         {
           "partita": "SC Freiburg - TSG Hoffenheim",
@@ -7220,8 +7226,8 @@
           "probabilita_modello": 0.8,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): SC Freiburg 2.28 gol attesi (3° con 23 punti, 23 gol fatti e 12 subiti in 11 gare), TSG Hoffenheim 1.30 (15° con 12 punti, 16 fatti e 22 subiti in 11 gare). Somma attesa 3.58 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-1"
         },
         {
           "partita": "Willem II - Feyenoord",
@@ -7235,8 +7241,8 @@
           "probabilita_modello": 0.93,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Willem II 1.46 gol attesi (18° con 4 punti, 13 gol fatti e 43 subiti in 14 gare), Feyenoord 2.84 (6° con 26 punti, 39 fatti e 21 subiti in 14 gare). Somma attesa 4.30 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "1-0"
         },
         {
           "partita": "AZ Alkmaar - PSV",
@@ -7250,8 +7256,8 @@
           "probabilita_modello": 0.94,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): AZ Alkmaar 1.97 gol attesi (4° con 27 punti, 30 gol fatti e 18 subiti in 14 gare), PSV 2.53 (1° con 32 punti, 48 fatti e 16 subiti in 14 gare). Somma attesa 4.50 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-2"
         },
         {
           "partita": "Ajax - FC Utrecht",
@@ -7265,10 +7271,12 @@
           "probabilita_modello": 0.95,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Ajax 3.04 gol attesi (3° con 29 punti, 36 gol fatti e 16 subiti in 14 gare), FC Utrecht 1.56 (13° con 15 punti, 27 fatti e 40 subiti in 14 gare). Somma attesa 4.60 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "4-0"
         }
-      ]
+      ],
+      "esito_finale": "persa",
+      "archiviata_il": "2026-12-09T10:07:32.759613+00:00"
     }
   ]
 }
