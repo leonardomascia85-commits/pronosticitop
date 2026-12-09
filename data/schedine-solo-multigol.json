@@ -12359,7 +12359,7 @@
       "variante": "libera",
       "quota_combinata": 8.07,
       "probabilita_combinata": 0.124,
-      "stato": "pubblicata",
+      "stato": "archiviata",
       "eventi": [
         {
           "partita": "Bayer 04 Leverkusen - Borussia Mönchengladbach",
@@ -12373,8 +12373,8 @@
           "probabilita_modello": 0.74,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Bayer 04 Leverkusen 2.73 gol attesi (5° con 22 punti, 26 gol fatti e 18 subiti in 11 gare), Borussia Mönchengladbach 1.46 (18° con 5 punti, 15 fatti e 29 subiti in 11 gare). Somma attesa 4.19 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "3-1"
         },
         {
           "partita": "sc Heerenveen - SC Cambuur",
@@ -12388,8 +12388,8 @@
           "probabilita_modello": 0.74,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): sc Heerenveen 2.40 gol attesi (5° con 27 punti, 29 gol fatti e 18 subiti in 14 gare), SC Cambuur 1.75 (8° con 19 punti, 30 fatti e 31 subiti in 14 gare). Somma attesa 4.15 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-1"
         },
         {
           "partita": "Willem II - Feyenoord",
@@ -12403,8 +12403,8 @@
           "probabilita_modello": 0.72,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Willem II 1.46 gol attesi (18° con 4 punti, 13 gol fatti e 43 subiti in 14 gare), Feyenoord 2.84 (6° con 26 punti, 39 fatti e 21 subiti in 14 gare). Somma attesa 4.30 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-0"
         },
         {
           "partita": "AZ Alkmaar - PSV",
@@ -12418,8 +12418,8 @@
           "probabilita_modello": 0.69,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): AZ Alkmaar 1.97 gol attesi (4° con 27 punti, 30 gol fatti e 18 subiti in 14 gare), PSV 2.53 (1° con 32 punti, 48 fatti e 16 subiti in 14 gare). Somma attesa 4.50 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-2"
         },
         {
           "partita": "Ajax - FC Utrecht",
@@ -12433,8 +12433,8 @@
           "probabilita_modello": 0.68,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Ajax 3.04 gol attesi (3° con 29 punti, 36 gol fatti e 16 subiti in 14 gare), FC Utrecht 1.56 (13° con 15 punti, 27 fatti e 40 subiti in 14 gare). Somma attesa 4.60 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "4-0"
         },
         {
           "partita": "RB Leipzig - 1. FSV Mainz 05",
@@ -12448,10 +12448,12 @@
           "probabilita_modello": 0.67,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): RB Leipzig 2.96 gol attesi (4° con 22 punti, 34 gol fatti e 16 subiti in 11 gare), 1. FSV Mainz 05 1.65 (12° con 13 punti, 21 fatti e 23 subiti in 11 gare). Somma attesa 4.61 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-3"
         }
-      ]
+      ],
+      "esito_finale": "vinta",
+      "archiviata_il": "2026-12-09T10:09:37.188810+00:00"
     },
     {
       "id": "L4-33",
@@ -13391,6 +13393,106 @@
           "probabilita_modello": 0.83,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Eyüpspor 1.11 gol attesi (18° con 4 punti, 4 gol fatti e 36 subiti in 14 gare), Galatasaray 2.38 (1° con 35 punti, 33 fatti e 19 subiti in 14 gare). Somma attesa 3.48 gol. Correzione per squadra molto offensiva applicata.",
+          "esito": null,
+          "risultato_reale": null
+        }
+      ]
+    },
+    {
+      "id": "L6-35",
+      "livello_rischio": 6,
+      "variante": "libera",
+      "quota_combinata": 2.5,
+      "probabilita_combinata": 0.4,
+      "stato": "pubblicata",
+      "eventi": [
+        {
+          "partita": "Hamburger SV - FC Schalke 04",
+          "campionato": "Bundesliga",
+          "data": "2026-12-11T20:30:00+01:00",
+          "mercato": "MULTIGOL",
+          "pronostico": "Multigol 1-5",
+          "esito_pick": "1-5",
+          "probabilita_stimata": 0.87,
+          "quota_stimata": 1.15,
+          "probabilita_modello": 0.87,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Hamburger SV 1.57 gol attesi (11° con 16 punti, 12 gol fatti e 25 subiti in 12 gare), FC Schalke 04 1.31 (16° con 7 punti, 6 fatti e 20 subiti in 12 gare). Somma attesa 2.88 gol.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "FC Lorient - LOSC Lille",
+          "campionato": "Ligue 1",
+          "data": "2026-12-13T15:00:00+01:00",
+          "mercato": "MULTIGOL",
+          "pronostico": "Multigol 1-5",
+          "esito_pick": "1-5",
+          "probabilita_stimata": 0.87,
+          "quota_stimata": 1.15,
+          "probabilita_modello": 0.87,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): FC Lorient 1.17 gol attesi (10° con 19 punti, 12 gol fatti e 11 subiti in 13 gare), LOSC Lille 1.12 (6° con 22 punti, 16 fatti e 11 subiti in 13 gare). Somma attesa 2.29 gol.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Stade Brestois 29 - ESTAC Troyes",
+          "campionato": "Ligue 1",
+          "data": "2026-12-12T20:45:00+01:00",
+          "mercato": "MULTIGOL",
+          "pronostico": "Multigol 1-5",
+          "esito_pick": "1-5",
+          "probabilita_stimata": 0.86,
+          "quota_stimata": 1.17,
+          "probabilita_modello": 0.86,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Stade Brestois 29 2.02 gol attesi (7° con 21 punti, 23 gol fatti e 16 subiti in 13 gare), ESTAC Troyes 1.15 (16° con 11 punti, 12 fatti e 24 subiti in 13 gare). Somma attesa 3.17 gol. Correzione per squadra molto offensiva applicata.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "AJ Auxerre - Toulouse FC",
+          "campionato": "Ligue 1",
+          "data": "2026-12-11T20:45:00+01:00",
+          "mercato": "MULTIGOL",
+          "pronostico": "Multigol 1-5",
+          "esito_pick": "1-5",
+          "probabilita_stimata": 0.85,
+          "quota_stimata": 1.18,
+          "probabilita_modello": 0.85,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): AJ Auxerre 1.55 gol attesi (15° con 12 punti, 15 gol fatti e 28 subiti in 13 gare), Toulouse FC 1.70 (12° con 17 punti, 19 fatti e 19 subiti in 13 gare). Somma attesa 3.25 gol.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Paris Saint-Germain - Paris FC",
+          "campionato": "Ligue 1",
+          "data": "2026-12-12T17:15:00+01:00",
+          "mercato": "MULTIGOL",
+          "pronostico": "Multigol 1-5",
+          "esito_pick": "1-5",
+          "probabilita_stimata": 0.85,
+          "quota_stimata": 1.17,
+          "probabilita_modello": 0.85,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Paris Saint-Germain 1.89 gol attesi (1° con 32 punti, 29 gol fatti e 12 subiti in 13 gare), Paris FC 1.29 (3° con 24 punti, 21 fatti e 11 subiti in 13 gare). Somma attesa 3.18 gol. Correzione per squadra molto offensiva applicata.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Le Havre AC - Le Mans FC",
+          "campionato": "Ligue 1",
+          "data": "2026-12-12T20:45:00+01:00",
+          "mercato": "MULTIGOL",
+          "pronostico": "Multigol 1-5",
+          "esito_pick": "1-5",
+          "probabilita_stimata": 0.85,
+          "quota_stimata": 1.17,
+          "probabilita_modello": 0.85,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Le Havre AC 1.55 gol attesi (18° con 5 punti, 12 gol fatti e 28 subiti in 13 gare), Le Mans FC 1.64 (13° con 15 punti, 17 fatti e 22 subiti in 13 gare). Somma attesa 3.19 gol.",
           "esito": null,
           "risultato_reale": null
         }
