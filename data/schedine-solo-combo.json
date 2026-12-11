@@ -4775,7 +4775,7 @@
       "variante": "libera",
       "quota_combinata": 11.11,
       "probabilita_combinata": 0.09,
-      "stato": "pubblicata",
+      "stato": "archiviata",
       "eventi": [
         {
           "partita": "Çorum FK - Amedspor",
@@ -4789,8 +4789,8 @@
           "probabilita_modello": 0.64,
           "confidenza_dati": "MEDIA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Çorum FK 1.72 gol attesi (11° con 16 punti, 23 gol fatti e 29 subiti in 14 gare), Amedspor 2.10 (4° con 27 punti, 31 fatti e 19 subiti in 14 gare). Somma attesa 3.82 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "0-4"
         },
         {
           "partita": "Napoli - Milan",
@@ -4852,8 +4852,95 @@
           "esito": null,
           "risultato_reale": null
         }
+      ],
+      "esito_finale": "persa",
+      "archiviata_il": "2026-12-11T20:05:54.451706+00:00"
+    },
+    {
+      "id": "L5-32",
+      "livello_rischio": 5,
+      "variante": "libera",
+      "quota_combinata": 6.98,
+      "probabilita_combinata": 0.143,
+      "stato": "pubblicata",
+      "eventi": [
+        {
+          "partita": "Stade Rennais FC - AS Monaco",
+          "campionato": "Ligue 1",
+          "data": "2026-12-13T17:15:00+01:00",
+          "mercato": "COMBO",
+          "pronostico": "Nessun pareggio + Over 1.5",
+          "esito_pick": "12_o15",
+          "probabilita_stimata": 0.69,
+          "quota_stimata": 1.45,
+          "probabilita_modello": 0.69,
+          "confidenza_dati": "MEDIA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Stade Rennais FC 1.94 gol attesi (9° con 20 punti, 28 gol fatti e 28 subiti in 13 gare), AS Monaco 1.70 (5° con 23 punti, 19 fatti e 14 subiti in 13 gare). Somma attesa 3.64 gol. Correzione per squadra molto offensiva applicata.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Borussia Dortmund - FC Augsburg",
+          "campionato": "Bundesliga",
+          "data": "2026-12-12T15:30:00+01:00",
+          "mercato": "COMBO",
+          "pronostico": "Nessun pareggio + Over 1.5",
+          "esito_pick": "12_o15",
+          "probabilita_stimata": 0.68,
+          "quota_stimata": 1.47,
+          "probabilita_modello": 0.68,
+          "confidenza_dati": "MEDIA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Borussia Dortmund 1.87 gol attesi (1° con 27 punti, 19 gol fatti e 9 subiti in 12 gare), FC Augsburg 1.70 (8° con 18 punti, 29 fatti e 21 subiti in 12 gare). Somma attesa 3.56 gol. Correzione per squadra molto offensiva applicata.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "SC Paderborn 07 - SV Elversberg",
+          "campionato": "Bundesliga",
+          "data": "2026-12-12T15:30:00+01:00",
+          "mercato": "COMBO",
+          "pronostico": "Nessun pareggio + Over 1.5",
+          "esito_pick": "12_o15",
+          "probabilita_stimata": 0.68,
+          "quota_stimata": 1.47,
+          "probabilita_modello": 0.68,
+          "confidenza_dati": "MEDIA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): SC Paderborn 07 1.94 gol attesi (14° con 13 punti, 16 gol fatti e 17 subiti in 12 gare), SV Elversberg 1.60 (10° con 16 punti, 22 fatti e 26 subiti in 12 gare). Somma attesa 3.54 gol. Correzione per squadra molto offensiva applicata.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "VfB Stuttgart - 1. FC Union Berlin",
+          "campionato": "Bundesliga",
+          "data": "2026-12-12T15:30:00+01:00",
+          "mercato": "COMBO",
+          "pronostico": "VfB Stuttgart o pareggio + Over 1.5",
+          "esito_pick": "1x_o15",
+          "probabilita_stimata": 0.67,
+          "quota_stimata": 1.49,
+          "probabilita_modello": 0.67,
+          "confidenza_dati": "MEDIA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): VfB Stuttgart 2.19 gol attesi (12° con 14 punti, 19 gol fatti e 22 subiti in 12 gare), 1. FC Union Berlin 1.34 (17° con 7 punti, 10 fatti e 30 subiti in 12 gare). Somma attesa 3.54 gol.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "TSG Hoffenheim - FC Bayern München",
+          "campionato": "Bundesliga",
+          "data": "2026-12-13T17:30:00+01:00",
+          "mercato": "COMBO",
+          "pronostico": "Pareggio o FC Bayern München + Over 1.5",
+          "esito_pick": "x2_o15",
+          "probabilita_stimata": 0.67,
+          "quota_stimata": 1.49,
+          "probabilita_modello": 0.67,
+          "confidenza_dati": "MEDIA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): TSG Hoffenheim 1.39 gol attesi (15° con 13 punti, 17 gol fatti e 23 subiti in 12 gare), FC Bayern München 2.23 (2° con 26 punti, 31 fatti e 10 subiti in 12 gare). Somma attesa 3.62 gol. Correzione per squadra molto offensiva applicata.",
+          "esito": null,
+          "risultato_reale": null
+        }
       ]
     }
   ],
-  "aggiornato_il": "2026-12-09"
+  "aggiornato_il": "2026-12-11"
 }

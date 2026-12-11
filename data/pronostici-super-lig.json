@@ -44,9 +44,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Çorum FK 1.72 gol attesi (11° con 16 punti, 23 gol fatti e 29 subiti in 14 gare), Amedspor 2.10 (4° con 27 punti, 31 fatti e 19 subiti in 14 gare). Somma attesa 3.82 gol. Correzione per squadra molto offensiva applicata.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "0-4",
+        "aggiornato": "2026-12-11T20:05:54Z"
       }
     },
     {
