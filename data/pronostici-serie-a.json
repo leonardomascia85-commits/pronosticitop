@@ -43,9 +43,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Udinese 1.59 gol attesi (19° con 9 punti, 14 gol fatti e 30 subiti in 14 gare), Frosinone 2.17 (6° con 24 punti, 32 fatti e 24 subiti in 14 gare). Somma attesa 3.76 gol. Correzione per squadra molto offensiva applicata.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "2-3",
+        "aggiornato": "2026-12-11T22:06:11Z"
       },
       "pick_corner": {
         "esito": "over",
