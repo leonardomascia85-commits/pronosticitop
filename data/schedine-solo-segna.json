@@ -2,7 +2,7 @@
   "id": "solo-segna-2026-10-09",
   "titolo": "Solo Squadra segna",
   "generato_il": "2026-10-09",
-  "aggiornato_il": "2026-12-09",
+  "aggiornato_il": "2026-12-12",
   "stato": "pubblicata",
   "nota_dati": "Schedine costruite usando esclusivamente il mercato \"Segna la squadra\" (la squadra indicata segna almeno un gol), scelto per ogni partita in base ai gol attesi stimati dai dati reali delle due squadre. Nessun altro mercato viene considerato in questa sezione.",
   "schedine": [
@@ -9656,7 +9656,7 @@
       "variante": "quota_max",
       "quota_combinata": 1.75,
       "probabilita_combinata": 0.573,
-      "stato": "pubblicata",
+      "stato": "archiviata",
       "eventi": [
         {
           "partita": "VfB Stuttgart - 1. FC Union Berlin",
@@ -9670,8 +9670,8 @@
           "probabilita_modello": 0.89,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): VfB Stuttgart 2.19 gol attesi (12° con 14 punti, 19 gol fatti e 22 subiti in 12 gare), 1. FC Union Berlin 1.34 (17° con 7 punti, 10 fatti e 30 subiti in 12 gare). Somma attesa 3.54 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-1"
         },
         {
           "partita": "SV Werder Bremen - Bayer 04 Leverkusen",
@@ -9700,8 +9700,8 @@
           "probabilita_modello": 0.87,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Stade Brestois 29 2.02 gol attesi (7° con 21 punti, 23 gol fatti e 16 subiti in 13 gare), ESTAC Troyes 1.15 (16° con 11 punti, 12 fatti e 24 subiti in 13 gare). Somma attesa 3.17 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "0-1"
         },
         {
           "partita": "SC Paderborn 07 - SV Elversberg",
@@ -9715,12 +9715,14 @@
           "probabilita_modello": 0.85,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): SC Paderborn 07 1.94 gol attesi (14° con 13 punti, 16 gol fatti e 17 subiti in 12 gare), SV Elversberg 1.60 (10° con 16 punti, 22 fatti e 26 subiti in 12 gare). Somma attesa 3.54 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-4"
         }
       ],
       "quota_max": 4,
-      "quota_rispettata": true
+      "quota_rispettata": true,
+      "esito_finale": "persa",
+      "archiviata_il": "2026-12-12T22:06:08.852094+00:00"
     },
     {
       "id": "L5-26",
@@ -9728,7 +9730,7 @@
       "variante": "libera",
       "quota_combinata": 2.05,
       "probabilita_combinata": 0.487,
-      "stato": "pubblicata",
+      "stato": "archiviata",
       "eventi": [
         {
           "partita": "VfB Stuttgart - 1. FC Union Berlin",
@@ -9742,8 +9744,8 @@
           "probabilita_modello": 0.89,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): VfB Stuttgart 2.19 gol attesi (12° con 14 punti, 19 gol fatti e 22 subiti in 12 gare), 1. FC Union Berlin 1.34 (17° con 7 punti, 10 fatti e 30 subiti in 12 gare). Somma attesa 3.54 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-1"
         },
         {
           "partita": "SV Werder Bremen - Bayer 04 Leverkusen",
@@ -9772,8 +9774,8 @@
           "probabilita_modello": 0.87,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Stade Brestois 29 2.02 gol attesi (7° con 21 punti, 23 gol fatti e 16 subiti in 13 gare), ESTAC Troyes 1.15 (16° con 11 punti, 12 fatti e 24 subiti in 13 gare). Somma attesa 3.17 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "0-1"
         },
         {
           "partita": "Stade Rennais FC - AS Monaco",
@@ -9802,10 +9804,12 @@
           "probabilita_modello": 0.85,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): SC Paderborn 07 1.94 gol attesi (14° con 13 punti, 16 gol fatti e 17 subiti in 12 gare), SV Elversberg 1.60 (10° con 16 punti, 22 fatti e 26 subiti in 12 gare). Somma attesa 3.54 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-4"
         }
-      ]
+      ],
+      "esito_finale": "persa",
+      "archiviata_il": "2026-12-12T22:06:08.852094+00:00"
     },
     {
       "id": "L7-28",
@@ -9813,7 +9817,7 @@
       "variante": "libera",
       "quota_combinata": 2.54,
       "probabilita_combinata": 0.394,
-      "stato": "pubblicata",
+      "stato": "archiviata",
       "eventi": [
         {
           "partita": "Inter - Torino",
@@ -9842,8 +9846,8 @@
           "probabilita_modello": 0.89,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): VfB Stuttgart 2.19 gol attesi (12° con 14 punti, 19 gol fatti e 22 subiti in 12 gare), 1. FC Union Berlin 1.34 (17° con 7 punti, 10 fatti e 30 subiti in 12 gare). Somma attesa 3.54 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-1"
         },
         {
           "partita": "SV Werder Bremen - Bayer 04 Leverkusen",
@@ -9872,6 +9876,78 @@
           "probabilita_modello": 0.87,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Stade Brestois 29 2.02 gol attesi (7° con 21 punti, 23 gol fatti e 16 subiti in 13 gare), ESTAC Troyes 1.15 (16° con 11 punti, 12 fatti e 24 subiti in 13 gare). Somma attesa 3.17 gol. Correzione per squadra molto offensiva applicata.",
+          "esito": "perso",
+          "risultato_reale": "0-1"
+        },
+        {
+          "partita": "Lazio - Roma",
+          "campionato": "Serie A",
+          "data": "2026-12-13T12:30:00+01:00",
+          "mercato": "SEGNA",
+          "pronostico": "Segna la squadra di casa (Lazio)",
+          "esito_pick": "casa",
+          "probabilita_stimata": 0.86,
+          "quota_stimata": 1.16,
+          "probabilita_modello": 0.86,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Lazio 1.94 gol attesi (1° con 36 punti, 32 gol fatti e 12 subiti in 14 gare), Roma 2.02 (2° con 33 punti, 40 fatti e 12 subiti in 14 gare). Somma attesa 3.96 gol. Correzione per squadra molto offensiva applicata.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Fenerbahçe - Trabzonspor",
+          "campionato": "Süper Lig",
+          "data": "2026-12-13T19:00:00+03:00",
+          "mercato": "SEGNA",
+          "pronostico": "Segna la squadra di casa (Fenerbahçe)",
+          "esito_pick": "casa",
+          "probabilita_stimata": 0.86,
+          "quota_stimata": 1.16,
+          "probabilita_modello": 0.86,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Fenerbahçe 2.00 gol attesi (5° con 24 punti, 36 gol fatti e 14 subiti in 14 gare), Trabzonspor 1.68 (2° con 34 punti, 31 fatti e 8 subiti in 14 gare). Somma attesa 3.68 gol. Correzione per squadra molto offensiva applicata.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Stade Rennais FC - AS Monaco",
+          "campionato": "Ligue 1",
+          "data": "2026-12-13T17:15:00+01:00",
+          "mercato": "SEGNA",
+          "pronostico": "Segna la squadra di casa (Stade Rennais FC)",
+          "esito_pick": "casa",
+          "probabilita_stimata": 0.85,
+          "quota_stimata": 1.17,
+          "probabilita_modello": 0.85,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Stade Rennais FC 1.94 gol attesi (9° con 20 punti, 28 gol fatti e 28 subiti in 13 gare), AS Monaco 1.70 (5° con 23 punti, 19 fatti e 14 subiti in 13 gare). Somma attesa 3.64 gol. Correzione per squadra molto offensiva applicata.",
+          "esito": null,
+          "risultato_reale": null
+        }
+      ],
+      "esito_finale": "persa",
+      "archiviata_il": "2026-12-12T22:06:08.852094+00:00"
+    },
+    {
+      "id": "L4-30",
+      "livello_rischio": 4,
+      "variante": "quota_max",
+      "quota_combinata": 1.83,
+      "probabilita_combinata": 0.547,
+      "stato": "pubblicata",
+      "eventi": [
+        {
+          "partita": "SV Werder Bremen - Bayer 04 Leverkusen",
+          "campionato": "Bundesliga",
+          "data": "2026-12-13T19:30:00+01:00",
+          "mercato": "SEGNA",
+          "pronostico": "Segna la squadra di casa (SV Werder Bremen)",
+          "esito_pick": "casa",
+          "probabilita_stimata": 0.87,
+          "quota_stimata": 1.14,
+          "probabilita_modello": 0.87,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): SV Werder Bremen 2.11 gol attesi (6° con 19 punti, 25 gol fatti e 20 subiti in 12 gare), Bayer 04 Leverkusen 2.04 (3° con 25 punti, 29 fatti e 19 subiti in 12 gare). Somma attesa 4.14 gol. Correzione per squadra molto offensiva applicata.",
           "esito": null,
           "risultato_reale": null
         },
@@ -9917,6 +9993,123 @@
           "probabilita_modello": 0.85,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Stade Rennais FC 1.94 gol attesi (9° con 20 punti, 28 gol fatti e 28 subiti in 13 gare), AS Monaco 1.70 (5° con 23 punti, 19 fatti e 14 subiti in 13 gare). Somma attesa 3.64 gol. Correzione per squadra molto offensiva applicata.",
+          "esito": null,
+          "risultato_reale": null
+        }
+      ],
+      "quota_max": 4,
+      "quota_rispettata": true
+    },
+    {
+      "id": "L7-29",
+      "livello_rischio": 7,
+      "variante": "libera",
+      "quota_combinata": 2.66,
+      "probabilita_combinata": 0.376,
+      "stato": "pubblicata",
+      "eventi": [
+        {
+          "partita": "Inter - Torino",
+          "campionato": "Serie A",
+          "data": "2026-12-13T15:00:00+01:00",
+          "mercato": "SEGNA",
+          "pronostico": "Segna la squadra di casa (Inter)",
+          "esito_pick": "casa",
+          "probabilita_stimata": 0.93,
+          "quota_stimata": 1.08,
+          "probabilita_modello": 0.93,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Inter 2.65 gol attesi (3° con 33 punti, 40 gol fatti e 21 subiti in 14 gare), Torino 1.39 (13° con 15 punti, 18 fatti e 22 subiti in 14 gare). Somma attesa 4.04 gol. Correzione per squadra molto offensiva applicata.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "SV Werder Bremen - Bayer 04 Leverkusen",
+          "campionato": "Bundesliga",
+          "data": "2026-12-13T19:30:00+01:00",
+          "mercato": "SEGNA",
+          "pronostico": "Segna la squadra di casa (SV Werder Bremen)",
+          "esito_pick": "casa",
+          "probabilita_stimata": 0.87,
+          "quota_stimata": 1.14,
+          "probabilita_modello": 0.87,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): SV Werder Bremen 2.11 gol attesi (6° con 19 punti, 25 gol fatti e 20 subiti in 12 gare), Bayer 04 Leverkusen 2.04 (3° con 25 punti, 29 fatti e 19 subiti in 12 gare). Somma attesa 4.14 gol. Correzione per squadra molto offensiva applicata.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Juventus - Monza",
+          "campionato": "Serie A",
+          "data": "2026-12-14T20:45:00+01:00",
+          "mercato": "SEGNA",
+          "pronostico": "Segna la squadra di casa (Juventus)",
+          "esito_pick": "casa",
+          "probabilita_stimata": 0.87,
+          "quota_stimata": 1.15,
+          "probabilita_modello": 0.87,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Juventus 2.05 gol attesi (7° con 24 punti, 23 gol fatti e 15 subiti in 14 gare), Monza 1.33 (14° con 13 punti, 22 fatti e 29 subiti in 14 gare). Somma attesa 3.38 gol.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Lazio - Roma",
+          "campionato": "Serie A",
+          "data": "2026-12-13T12:30:00+01:00",
+          "mercato": "SEGNA",
+          "pronostico": "Segna la squadra di casa (Lazio)",
+          "esito_pick": "casa",
+          "probabilita_stimata": 0.86,
+          "quota_stimata": 1.16,
+          "probabilita_modello": 0.86,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Lazio 1.94 gol attesi (1° con 36 punti, 32 gol fatti e 12 subiti in 14 gare), Roma 2.02 (2° con 33 punti, 40 fatti e 12 subiti in 14 gare). Somma attesa 3.96 gol. Correzione per squadra molto offensiva applicata.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Fenerbahçe - Trabzonspor",
+          "campionato": "Süper Lig",
+          "data": "2026-12-13T19:00:00+03:00",
+          "mercato": "SEGNA",
+          "pronostico": "Segna la squadra di casa (Fenerbahçe)",
+          "esito_pick": "casa",
+          "probabilita_stimata": 0.86,
+          "quota_stimata": 1.16,
+          "probabilita_modello": 0.86,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Fenerbahçe 2.00 gol attesi (5° con 24 punti, 36 gol fatti e 14 subiti in 14 gare), Trabzonspor 1.68 (2° con 34 punti, 31 fatti e 8 subiti in 14 gare). Somma attesa 3.68 gol. Correzione per squadra molto offensiva applicata.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Stade Rennais FC - AS Monaco",
+          "campionato": "Ligue 1",
+          "data": "2026-12-13T17:15:00+01:00",
+          "mercato": "SEGNA",
+          "pronostico": "Segna la squadra di casa (Stade Rennais FC)",
+          "esito_pick": "casa",
+          "probabilita_stimata": 0.85,
+          "quota_stimata": 1.17,
+          "probabilita_modello": 0.85,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Stade Rennais FC 1.94 gol attesi (9° con 20 punti, 28 gol fatti e 28 subiti in 13 gare), AS Monaco 1.70 (5° con 23 punti, 19 fatti e 14 subiti in 13 gare). Somma attesa 3.64 gol. Correzione per squadra molto offensiva applicata.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Atalanta - Genoa",
+          "campionato": "Serie A",
+          "data": "2026-12-14T18:30:00+01:00",
+          "mercato": "SEGNA",
+          "pronostico": "Segna la squadra di casa (Atalanta)",
+          "esito_pick": "casa",
+          "probabilita_stimata": 0.85,
+          "quota_stimata": 1.18,
+          "probabilita_modello": 0.85,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Atalanta 1.92 gol attesi (10° con 19 punti, 25 gol fatti e 27 subiti in 14 gare), Genoa 1.47 (11° con 17 punti, 15 fatti e 22 subiti in 14 gare). Somma attesa 3.38 gol. Correzione per squadra molto offensiva applicata.",
           "esito": null,
           "risultato_reale": null
         }

@@ -12785,8 +12785,8 @@
           "probabilita_modello": 0.88,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Como 1.59 gol attesi (5° con 29 punti, 23 gol fatti e 12 subiti in 14 gare), Bologna 1.14 (8° con 22 punti, 18 fatti e 15 subiti in 14 gare). Somma attesa 2.73 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-1"
         },
         {
           "partita": "Liverpool - Leeds United",
@@ -13237,8 +13237,8 @@
           "probabilita_modello": 0.88,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Como 1.59 gol attesi (5° con 29 punti, 23 gol fatti e 12 subiti in 14 gare), Bologna 1.14 (8° con 22 punti, 18 fatti e 15 subiti in 14 gare). Somma attesa 2.73 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-1"
         },
         {
           "partita": "Liverpool - Leeds United",
