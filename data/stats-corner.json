@@ -16,9 +16,9 @@
    "con": 5.07
   },
   "Udinese": {
-   "g": 14,
-   "fav": 4.21,
-   "con": 5.43
+   "g": 15,
+   "fav": 4.33,
+   "con": 5.47
   },
   "Inter Milan": {
    "g": 14,
@@ -46,9 +46,9 @@
    "con": 7.29
   },
   "Frosinone": {
-   "g": 14,
-   "fav": 7.14,
-   "con": 5.86
+   "g": 15,
+   "fav": 7.07,
+   "con": 5.87
   },
   "Atalanta": {
    "g": 14,
@@ -240,9 +240,9 @@
    "con": 5.44
   },
   "Sevilla": {
-   "g": 15,
-   "fav": 3.67,
-   "con": 3.27
+   "g": 16,
+   "fav": 3.5,
+   "con": 3.44
   },
   "Racing Santander": {
    "g": 15,
@@ -275,9 +275,9 @@
    "con": 5.6
   },
   "Elche": {
-   "g": 15,
-   "fav": 5.07,
-   "con": 4.13
+   "g": 16,
+   "fav": 5.13,
+   "con": 3.94
   },
   "Atletico Madrid": {
    "g": 16,
@@ -372,9 +372,9 @@
    "con": 3.0
   },
   "Hamburg": {
-   "g": 12,
-   "fav": 4.42,
-   "con": 4.92
+   "g": 13,
+   "fav": 4.62,
+   "con": 4.62
   },
   "SC Freiburg": {
    "g": 12,
@@ -392,9 +392,9 @@
    "con": 6.17
   },
   "Schalke": {
-   "g": 12,
-   "fav": 3.25,
-   "con": 5.58
+   "g": 13,
+   "fav": 3.08,
+   "con": 5.69
   }
  },
  "Ligue 1": {
@@ -404,9 +404,9 @@
    "con": 4.62
   },
   "Toulouse": {
-   "g": 13,
-   "fav": 4.23,
-   "con": 5.08
+   "g": 14,
+   "fav": 4.5,
+   "con": 5.0
   },
   "Le Mans": {
    "g": 13,
@@ -454,9 +454,9 @@
    "con": 4.08
   },
   "Auxerre": {
-   "g": 13,
-   "fav": 4.38,
-   "con": 6.38
+   "g": 14,
+   "fav": 4.36,
+   "con": 6.5
   },
   "Angers": {
    "g": 13,
@@ -489,6 +489,6 @@
    "con": 2.54
   }
  },
- "aggiornato": "2026-12-11T22:06:11+00:00",
+ "aggiornato": "2026-12-12T10:05:57+00:00",
  "fonte": "betaminic.com (corner a favore/contro per gara, tutte le partite)"
 }
