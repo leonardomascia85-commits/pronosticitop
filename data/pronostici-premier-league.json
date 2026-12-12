@@ -196,9 +196,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Manchester City 2.08 gol attesi (2° con 27 punti, 27 gol fatti e 17 subiti in 14 gare), Chelsea 1.59 (7° con 22 punti, 27 fatti e 24 subiti in 14 gare). Somma attesa 3.67 gol. Correzione per squadra molto offensiva applicata.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "3-3",
+        "aggiornato": "2026-12-12T20:06:19Z"
       },
       "pick_corner": {
         "esito": "over",

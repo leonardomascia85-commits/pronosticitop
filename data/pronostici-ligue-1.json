@@ -94,9 +94,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Paris Saint-Germain 1.89 gol attesi (1° con 32 punti, 29 gol fatti e 12 subiti in 13 gare), Paris FC 1.29 (3° con 24 punti, 21 fatti e 11 subiti in 13 gare). Somma attesa 3.18 gol. Correzione per squadra molto offensiva applicata.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "2-0",
+        "aggiornato": "2026-12-12T20:06:19Z"
       },
       "pick_corner": {
         "esito": "under",

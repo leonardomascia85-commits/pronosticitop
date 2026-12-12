@@ -145,9 +145,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Lecce 1.89 gol attesi (15° con 13 punti, 14 gol fatti e 27 subiti in 14 gare), Sassuolo 1.52 (18° con 9 punti, 17 fatti e 33 subiti in 14 gare). Somma attesa 3.41 gol.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "0-1",
+        "aggiornato": "2026-12-12T20:06:19Z"
       },
       "pick_corner": {
         "esito": "over",
