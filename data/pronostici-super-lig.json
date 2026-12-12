@@ -88,9 +88,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Erzurumspor 1.27 gol attesi (13° con 15 punti, 12 gol fatti e 23 subiti in 14 gare), Kasımpaşa 1.55 (7° con 24 punti, 22 fatti e 16 subiti in 14 gare). Somma attesa 2.82 gol.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "0-1",
+        "aggiornato": "2026-12-12T14:06:12Z"
       }
     },
     {
