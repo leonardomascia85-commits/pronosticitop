@@ -176,9 +176,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Eyüpspor 1.11 gol attesi (18° con 4 punti, 4 gol fatti e 36 subiti in 14 gare), Galatasaray 2.38 (1° con 35 punti, 33 fatti e 19 subiti in 14 gare). Somma attesa 3.48 gol. Correzione per squadra molto offensiva applicata.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "0-4",
+        "aggiornato": "2026-12-12T18:06:28Z"
       }
     },
     {

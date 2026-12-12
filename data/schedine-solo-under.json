@@ -2,7 +2,7 @@
   "id": "solo-under-2026-10-03",
   "titolo": "Solo Under 3.5 / 4.5 gol",
   "generato_il": "2026-10-03",
-  "aggiornato_il": "2026-12-11",
+  "aggiornato_il": "2026-12-12",
   "stato": "pubblicata",
   "nota_dati": "Schedine costruite usando esclusivamente i mercati Under 3.5 e Under 4.5 gol (il più probabile per ogni partita). Il backtest su 441 partite concluse mostra che Over/Under 2.5 vinceva circa il 60%, mentre Under 4.5 vince l'83% (84% con probabilità stimata oltre l'85%).",
   "schedine": [
@@ -13254,7 +13254,7 @@
       "variante": "libera",
       "quota_combinata": 4.52,
       "probabilita_combinata": 0.221,
-      "stato": "pubblicata",
+      "stato": "archiviata",
       "eventi": [
         {
           "partita": "OGC Nice - RC Lens",
@@ -13283,8 +13283,8 @@
           "probabilita_modello": 0.76,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Alanyaspor 1.89 gol attesi (15° con 13 punti, 12 gol fatti e 23 subiti in 14 gare), Samsunspor 1.41 (16° con 10 punti, 17 fatti e 35 subiti in 14 gare). Somma attesa 3.30 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-2"
         },
         {
           "partita": "Angers SCO - RC Strasbourg Alsace",
@@ -13313,8 +13313,8 @@
           "probabilita_modello": 0.72,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): VfB Stuttgart 2.19 gol attesi (12° con 14 punti, 19 gol fatti e 22 subiti in 12 gare), 1. FC Union Berlin 1.34 (17° con 7 punti, 10 fatti e 30 subiti in 12 gare). Somma attesa 3.54 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-1"
         },
         {
           "partita": "SC Paderborn 07 - SV Elversberg",
@@ -13328,6 +13328,93 @@
           "probabilita_modello": 0.72,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): SC Paderborn 07 1.94 gol attesi (14° con 13 punti, 16 gol fatti e 17 subiti in 12 gare), SV Elversberg 1.60 (10° con 16 punti, 22 fatti e 26 subiti in 12 gare). Somma attesa 3.54 gol. Correzione per squadra molto offensiva applicata.",
+          "esito": "perso",
+          "risultato_reale": "1-4"
+        }
+      ],
+      "esito_finale": "persa",
+      "archiviata_il": "2026-12-12T18:06:28.295660+00:00"
+    },
+    {
+      "id": "L5-38",
+      "livello_rischio": 5,
+      "variante": "libera",
+      "quota_combinata": 5.04,
+      "probabilita_combinata": 0.198,
+      "stato": "pubblicata",
+      "eventi": [
+        {
+          "partita": "OGC Nice - RC Lens",
+          "campionato": "Ligue 1",
+          "data": "2026-12-12T20:45:00+01:00",
+          "mercato": "TOT",
+          "pronostico": "Under 4.5 gol",
+          "esito_pick": "under45",
+          "probabilita_stimata": 0.77,
+          "quota_stimata": 1.31,
+          "probabilita_modello": 0.77,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): OGC Nice 1.76 gol attesi (8° con 20 punti, 21 gol fatti e 17 subiti in 13 gare), RC Lens 1.52 (11° con 17 punti, 23 fatti e 19 subiti in 13 gare). Somma attesa 3.28 gol. Correzione per squadra molto offensiva applicata.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Angers SCO - RC Strasbourg Alsace",
+          "campionato": "Ligue 1",
+          "data": "2026-12-12T20:45:00+01:00",
+          "mercato": "TOT",
+          "pronostico": "Under 4.5 gol",
+          "esito_pick": "under45",
+          "probabilita_stimata": 0.73,
+          "quota_stimata": 1.38,
+          "probabilita_modello": 0.73,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Angers SCO 1.69 gol attesi (17° con 8 punti, 12 gol fatti e 30 subiti in 13 gare), RC Strasbourg Alsace 1.82 (14° con 13 punti, 21 fatti e 26 subiti in 13 gare). Somma attesa 3.51 gol.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Rizespor - Başakşehir",
+          "campionato": "Süper Lig",
+          "data": "2026-12-13T16:00:00+03:00",
+          "mercato": "TOT",
+          "pronostico": "Under 4.5 gol",
+          "esito_pick": "under45",
+          "probabilita_stimata": 0.72,
+          "quota_stimata": 1.4,
+          "probabilita_modello": 0.72,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Rizespor 1.72 gol attesi (9° con 20 punti, 20 gol fatti e 21 subiti in 14 gare), Başakşehir 1.83 (6° con 24 punti, 30 fatti e 22 subiti in 14 gare). Somma attesa 3.55 gol. Correzione per squadra molto offensiva applicata.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "TSG Hoffenheim - FC Bayern München",
+          "campionato": "Bundesliga",
+          "data": "2026-12-13T17:30:00+01:00",
+          "mercato": "TOT",
+          "pronostico": "Under 4.5 gol",
+          "esito_pick": "under45",
+          "probabilita_stimata": 0.7,
+          "quota_stimata": 1.43,
+          "probabilita_modello": 0.7,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): TSG Hoffenheim 1.39 gol attesi (15° con 13 punti, 17 gol fatti e 23 subiti in 12 gare), FC Bayern München 2.23 (2° con 26 punti, 31 fatti e 10 subiti in 12 gare). Somma attesa 3.62 gol. Correzione per squadra molto offensiva applicata.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Stade Rennais FC - AS Monaco",
+          "campionato": "Ligue 1",
+          "data": "2026-12-13T17:15:00+01:00",
+          "mercato": "TOT",
+          "pronostico": "Under 4.5 gol",
+          "esito_pick": "under45",
+          "probabilita_stimata": 0.7,
+          "quota_stimata": 1.43,
+          "probabilita_modello": 0.7,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Stade Rennais FC 1.94 gol attesi (9° con 20 punti, 28 gol fatti e 28 subiti in 13 gare), AS Monaco 1.70 (5° con 23 punti, 19 fatti e 14 subiti in 13 gare). Somma attesa 3.64 gol. Correzione per squadra molto offensiva applicata.",
           "esito": null,
           "risultato_reale": null
         }

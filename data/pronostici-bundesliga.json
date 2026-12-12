@@ -94,9 +94,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Borussia Dortmund 1.87 gol attesi (1° con 27 punti, 19 gol fatti e 9 subiti in 12 gare), FC Augsburg 1.70 (8° con 18 punti, 29 fatti e 21 subiti in 12 gare). Somma attesa 3.56 gol. Correzione per squadra molto offensiva applicata.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "4-2",
+        "aggiornato": "2026-12-12T18:06:28Z"
       },
       "pick_corner": {
         "esito": "over",
@@ -145,9 +145,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): VfB Stuttgart 2.19 gol attesi (12° con 14 punti, 19 gol fatti e 22 subiti in 12 gare), 1. FC Union Berlin 1.34 (17° con 7 punti, 10 fatti e 30 subiti in 12 gare). Somma attesa 3.54 gol.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "2-1",
+        "aggiornato": "2026-12-12T18:06:28Z"
       },
       "pick_corner": {
         "esito": "over",
@@ -196,9 +196,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): 1. FC Köln 1.68 gol attesi (13° con 13 punti, 16 gol fatti e 17 subiti in 12 gare), RB Leipzig 2.24 (5° con 22 punti, 35 fatti e 19 subiti in 12 gare). Somma attesa 3.93 gol. Correzione per squadra molto offensiva applicata.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "4-1",
+        "aggiornato": "2026-12-12T18:06:28Z"
       },
       "pick_corner": {
         "esito": "over",
@@ -247,9 +247,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): SC Paderborn 07 1.94 gol attesi (14° con 13 punti, 16 gol fatti e 17 subiti in 12 gare), SV Elversberg 1.60 (10° con 16 punti, 22 fatti e 26 subiti in 12 gare). Somma attesa 3.54 gol. Correzione per squadra molto offensiva applicata.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "1-4",
+        "aggiornato": "2026-12-12T18:06:28Z"
       },
       "pick_corner": {
         "esito": "over",
