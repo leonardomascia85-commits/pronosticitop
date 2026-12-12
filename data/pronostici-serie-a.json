@@ -94,9 +94,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Cagliari 1.56 gol attesi (12° con 16 punti, 11 gol fatti e 21 subiti in 14 gare), Venezia 1.16 (17° con 10 punti, 10 fatti e 26 subiti in 14 gare). Somma attesa 2.73 gol.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "0-0",
+        "aggiornato": "2026-12-12T16:06:10Z"
       },
       "pick_corner": {
         "esito": "under",
