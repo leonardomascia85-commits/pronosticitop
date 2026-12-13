@@ -220,9 +220,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Kocaelispor 1.72 gol attesi (8° con 24 punti, 18 gol fatti e 13 subiti in 14 gare), Gençlerbirliği 1.05 (12° con 15 punti, 14 fatti e 24 subiti in 14 gare). Somma attesa 2.78 gol.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "2-1",
+        "aggiornato": "2026-12-13T14:06:09Z"
       }
     },
     {
