@@ -15097,8 +15097,8 @@
           "probabilita_modello": 0.88,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Fenerbahçe 2.00 gol attesi (5° con 24 punti, 36 gol fatti e 14 subiti in 14 gare), Trabzonspor 1.68 (2° con 34 punti, 31 fatti e 8 subiti in 14 gare). Somma attesa 3.68 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "3-1"
         },
         {
           "partita": "Lecce - Sassuolo",

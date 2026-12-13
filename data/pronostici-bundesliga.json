@@ -349,9 +349,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): 1. FSV Mainz 05 1.83 gol attesi (9° con 16 punti, 24 gol fatti e 24 subiti in 12 gare), SC Freiburg 1.91 (4° con 24 punti, 24 fatti e 13 subiti in 12 gare). Somma attesa 3.75 gol. Correzione per squadra molto offensiva applicata.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "1-4",
+        "aggiornato": "2026-12-13T18:06:11Z"
       },
       "pick_corner": {
         "esito": "under",
