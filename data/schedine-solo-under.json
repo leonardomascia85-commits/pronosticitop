@@ -2,7 +2,7 @@
   "id": "solo-under-2026-10-03",
   "titolo": "Solo Under 3.5 / 4.5 gol",
   "generato_il": "2026-10-03",
-  "aggiornato_il": "2026-12-12",
+  "aggiornato_il": "2026-12-13",
   "stato": "pubblicata",
   "nota_dati": "Schedine costruite usando esclusivamente i mercati Under 3.5 e Under 4.5 gol (il più probabile per ogni partita). Il backtest su 441 partite concluse mostra che Over/Under 2.5 vinceva circa il 60%, mentre Under 4.5 vince l'83% (84% con probabilità stimata oltre l'85%).",
   "schedine": [
@@ -12693,7 +12693,7 @@
       "variante": "quota_max",
       "quota_combinata": 2.31,
       "probabilita_combinata": 0.433,
-      "stato": "pubblicata",
+      "stato": "archiviata",
       "eventi": [
         {
           "partita": "Como - Bologna",
@@ -12707,8 +12707,8 @@
           "probabilita_modello": 0.86,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Como 1.59 gol attesi (5° con 29 punti, 23 gol fatti e 12 subiti in 14 gare), Bologna 1.14 (8° con 22 punti, 18 fatti e 15 subiti in 14 gare). Somma attesa 2.73 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-1"
         },
         {
           "partita": "Arsenal - AFC Bournemouth",
@@ -12722,8 +12722,8 @@
           "probabilita_modello": 0.85,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Arsenal 1.59 gol attesi (1° con 31 punti, 21 gol fatti e 11 subiti in 14 gare), AFC Bournemouth 1.16 (8° con 22 punti, 20 fatti e 17 subiti in 14 gare). Somma attesa 2.76 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "4-1"
         },
         {
           "partita": "Kocaelispor - Gençlerbirliği",
@@ -12737,8 +12737,8 @@
           "probabilita_modello": 0.85,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Kocaelispor 1.72 gol attesi (8° con 24 punti, 18 gol fatti e 13 subiti in 14 gare), Gençlerbirliği 1.05 (12° con 15 punti, 14 fatti e 24 subiti in 14 gare). Somma attesa 2.78 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-1"
         },
         {
           "partita": "Fulham - Brentford",
@@ -12752,8 +12752,8 @@
           "probabilita_modello": 0.84,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Fulham 1.27 gol attesi (16° con 13 punti, 15 gol fatti e 18 subiti in 14 gare), Brentford 1.57 (6° con 22 punti, 26 fatti e 13 subiti in 14 gare). Somma attesa 2.84 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "0-2"
         },
         {
           "partita": "Brighton & Hove Albion - Everton",
@@ -12767,12 +12767,14 @@
           "probabilita_modello": 0.83,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Brighton & Hove Albion 1.87 gol attesi (4° con 24 punti, 26 gol fatti e 10 subiti in 14 gare), Everton 1.03 (13° con 18 punti, 16 fatti e 19 subiti in 14 gare). Somma attesa 2.89 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-1"
         }
       ],
       "quota_max": 5,
-      "quota_rispettata": true
+      "quota_rispettata": true,
+      "esito_finale": "persa",
+      "archiviata_il": "2026-12-13T16:06:40.904640+00:00"
     },
     {
       "id": "L6-34",
@@ -12896,8 +12898,8 @@
           "probabilita_modello": 0.82,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Göztepe 1.77 gol attesi (10° con 19 punti, 24 gol fatti e 21 subiti in 14 gare), Konyaspor 1.22 (14° con 14 punti, 12 fatti e 19 subiti in 14 gare). Somma attesa 2.99 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "3-1"
         },
         {
           "partita": "Juventus - Monza",
@@ -13028,8 +13030,8 @@
           "probabilita_modello": 0.62,
           "confidenza_dati": "MEDIA-ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Inter 2.65 gol attesi (3° con 33 punti, 40 gol fatti e 21 subiti in 14 gare), Torino 1.39 (13° con 15 punti, 18 fatti e 22 subiti in 14 gare). Somma attesa 4.04 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "3-3"
         }
       ],
       "esito_finale": "persa",
@@ -13041,7 +13043,7 @@
       "variante": "libera",
       "quota_combinata": 3.11,
       "probabilita_combinata": 0.321,
-      "stato": "pubblicata",
+      "stato": "archiviata",
       "eventi": [
         {
           "partita": "Sunderland - Nottingham Forest",
@@ -13055,8 +13057,8 @@
           "probabilita_modello": 0.89,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Sunderland 1.27 gol attesi (18° con 12 punti, 10 gol fatti e 21 subiti in 14 gare), Nottingham Forest 1.25 (15° con 14 punti, 13 fatti e 18 subiti in 14 gare). Somma attesa 2.52 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-2"
         },
         {
           "partita": "Hull City - Tottenham Hotspur",
@@ -13085,8 +13087,8 @@
           "probabilita_modello": 0.87,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Liverpool 1.43 gol attesi (3° con 25 punti, 21 gol fatti e 15 subiti in 14 gare), Leeds United 1.25 (5° con 23 punti, 19 fatti e 12 subiti in 14 gare). Somma attesa 2.68 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "0-0"
         },
         {
           "partita": "Cagliari - Venezia",
@@ -13100,8 +13102,8 @@
           "probabilita_modello": 0.86,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Cagliari 1.56 gol attesi (12° con 16 punti, 11 gol fatti e 21 subiti in 14 gare), Venezia 1.16 (17° con 10 punti, 10 fatti e 26 subiti in 14 gare). Somma attesa 2.73 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "0-0"
         },
         {
           "partita": "Como - Bologna",
@@ -13115,8 +13117,8 @@
           "probabilita_modello": 0.86,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Como 1.59 gol attesi (5° con 29 punti, 23 gol fatti e 12 subiti in 14 gare), Bologna 1.14 (8° con 22 punti, 18 fatti e 15 subiti in 14 gare). Somma attesa 2.73 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-1"
         },
         {
           "partita": "Arsenal - AFC Bournemouth",
@@ -13130,8 +13132,8 @@
           "probabilita_modello": 0.85,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Arsenal 1.59 gol attesi (1° con 31 punti, 21 gol fatti e 11 subiti in 14 gare), AFC Bournemouth 1.16 (8° con 22 punti, 20 fatti e 17 subiti in 14 gare). Somma attesa 2.76 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "4-1"
         },
         {
           "partita": "Gaziantep FK - Beşiktaş",
@@ -13148,7 +13150,9 @@
           "esito": null,
           "risultato_reale": null
         }
-      ]
+      ],
+      "esito_finale": "persa",
+      "archiviata_il": "2026-12-13T16:06:40.904640+00:00"
     },
     {
       "id": "L6-35",
@@ -13487,6 +13491,208 @@
           "probabilita_modello": 0.69,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Crystal Palace 1.92 gol attesi (20° con 8 punti, 18 gol fatti e 35 subiti in 14 gare), Manchester United 1.77 (19° con 11 punti, 18 fatti e 30 subiti in 14 gare). Somma attesa 3.69 gol.",
+          "esito": null,
+          "risultato_reale": null
+        }
+      ]
+    },
+    {
+      "id": "L5-39",
+      "livello_rischio": 5,
+      "variante": "quota_max",
+      "quota_combinata": 4.05,
+      "probabilita_combinata": 0.247,
+      "stato": "pubblicata",
+      "eventi": [
+        {
+          "partita": "Hull City - Tottenham Hotspur",
+          "campionato": "Premier League",
+          "data": "2026-12-14T20:00:00+00:00",
+          "mercato": "TOT",
+          "pronostico": "Under 4.5 gol",
+          "esito_pick": "under45",
+          "probabilita_stimata": 0.88,
+          "quota_stimata": 1.13,
+          "probabilita_modello": 0.88,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Hull City 1.40 gol attesi (9° con 21 punti, 19 gol fatti e 14 subiti in 14 gare), Tottenham Hotspur 1.14 (10° con 20 punti, 16 fatti e 13 subiti in 14 gare). Somma attesa 2.54 gol.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Napoli - Milan",
+          "campionato": "Serie A",
+          "data": "2026-12-13T20:45:00+01:00",
+          "mercato": "TOT",
+          "pronostico": "Under 4.5 gol",
+          "esito_pick": "under45",
+          "probabilita_stimata": 0.8,
+          "quota_stimata": 1.25,
+          "probabilita_modello": 0.8,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Napoli 1.43 gol attesi (9° con 19 punti, 19 gol fatti e 15 subiti in 14 gare), Milan 1.66 (4° con 33 punti, 30 fatti e 14 subiti in 14 gare). Somma attesa 3.10 gol. Correzione per squadra molto offensiva applicata.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Olympique Lyonnais - Olympique de Marseille",
+          "campionato": "Ligue 1",
+          "data": "2026-12-13T20:45:00+01:00",
+          "mercato": "TOT",
+          "pronostico": "Under 4.5 gol",
+          "esito_pick": "under45",
+          "probabilita_stimata": 0.78,
+          "quota_stimata": 1.29,
+          "probabilita_modello": 0.78,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Olympique Lyonnais 1.62 gol attesi (4° con 23 punti, 19 gol fatti e 13 subiti in 13 gare), Olympique de Marseille 1.59 (2° con 24 punti, 27 fatti e 17 subiti in 13 gare). Somma attesa 3.21 gol. Correzione per squadra molto offensiva applicata.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Gaziantep FK - Beşiktaş",
+          "campionato": "Süper Lig",
+          "data": "2026-12-14T20:00:00+03:00",
+          "mercato": "TOT",
+          "pronostico": "Under 4.5 gol",
+          "esito_pick": "under45",
+          "probabilita_stimata": 0.75,
+          "quota_stimata": 1.33,
+          "probabilita_modello": 0.75,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Gaziantep FK 1.24 gol attesi (17° con 8 punti, 10 gol fatti e 24 subiti in 14 gare), Beşiktaş 2.09 (3° con 29 punti, 34 fatti e 17 subiti in 14 gare). Somma attesa 3.33 gol. Correzione per squadra molto offensiva applicata.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "SV Werder Bremen - Bayer 04 Leverkusen",
+          "campionato": "Bundesliga",
+          "data": "2026-12-13T19:30:00+01:00",
+          "mercato": "TOT",
+          "pronostico": "Under 4.5 gol",
+          "esito_pick": "under45",
+          "probabilita_stimata": 0.6,
+          "quota_stimata": 1.65,
+          "probabilita_modello": 0.6,
+          "confidenza_dati": "MEDIA-ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): SV Werder Bremen 2.11 gol attesi (6° con 19 punti, 25 gol fatti e 20 subiti in 12 gare), Bayer 04 Leverkusen 2.04 (3° con 25 punti, 29 fatti e 19 subiti in 12 gare). Somma attesa 4.14 gol. Correzione per squadra molto offensiva applicata.",
+          "esito": null,
+          "risultato_reale": null
+        }
+      ],
+      "quota_max": 5,
+      "quota_rispettata": true
+    },
+    {
+      "id": "L7-37",
+      "livello_rischio": 7,
+      "variante": "libera",
+      "quota_combinata": 5.46,
+      "probabilita_combinata": 0.183,
+      "stato": "pubblicata",
+      "eventi": [
+        {
+          "partita": "Hull City - Tottenham Hotspur",
+          "campionato": "Premier League",
+          "data": "2026-12-14T20:00:00+00:00",
+          "mercato": "TOT",
+          "pronostico": "Under 4.5 gol",
+          "esito_pick": "under45",
+          "probabilita_stimata": 0.88,
+          "quota_stimata": 1.13,
+          "probabilita_modello": 0.88,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Hull City 1.40 gol attesi (9° con 21 punti, 19 gol fatti e 14 subiti in 14 gare), Tottenham Hotspur 1.14 (10° con 20 punti, 16 fatti e 13 subiti in 14 gare). Somma attesa 2.54 gol.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Napoli - Milan",
+          "campionato": "Serie A",
+          "data": "2026-12-13T20:45:00+01:00",
+          "mercato": "TOT",
+          "pronostico": "Under 4.5 gol",
+          "esito_pick": "under45",
+          "probabilita_stimata": 0.8,
+          "quota_stimata": 1.25,
+          "probabilita_modello": 0.8,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Napoli 1.43 gol attesi (9° con 19 punti, 19 gol fatti e 15 subiti in 14 gare), Milan 1.66 (4° con 33 punti, 30 fatti e 14 subiti in 14 gare). Somma attesa 3.10 gol. Correzione per squadra molto offensiva applicata.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Olympique Lyonnais - Olympique de Marseille",
+          "campionato": "Ligue 1",
+          "data": "2026-12-13T20:45:00+01:00",
+          "mercato": "TOT",
+          "pronostico": "Under 4.5 gol",
+          "esito_pick": "under45",
+          "probabilita_stimata": 0.78,
+          "quota_stimata": 1.29,
+          "probabilita_modello": 0.78,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Olympique Lyonnais 1.62 gol attesi (4° con 23 punti, 19 gol fatti e 13 subiti in 13 gare), Olympique de Marseille 1.59 (2° con 24 punti, 27 fatti e 17 subiti in 13 gare). Somma attesa 3.21 gol. Correzione per squadra molto offensiva applicata.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Parma - Fiorentina",
+          "campionato": "Serie A",
+          "data": "2026-12-13T18:00:00+01:00",
+          "mercato": "TOT",
+          "pronostico": "Under 4.5 gol",
+          "esito_pick": "under45",
+          "probabilita_stimata": 0.77,
+          "quota_stimata": 1.3,
+          "probabilita_modello": 0.77,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Parma 1.66 gol attesi (20° con 8 punti, 10 gol fatti e 26 subiti in 14 gare), Fiorentina 1.58 (16° con 12 punti, 20 fatti e 30 subiti in 14 gare). Somma attesa 3.24 gol.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Coventry City - Aston Villa",
+          "campionato": "Premier League",
+          "data": "2026-12-13T16:30:00+00:00",
+          "mercato": "TOT",
+          "pronostico": "Under 4.5 gol",
+          "esito_pick": "under45",
+          "probabilita_stimata": 0.77,
+          "quota_stimata": 1.3,
+          "probabilita_modello": 0.77,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Coventry City 1.63 gol attesi (14° con 15 punti, 16 gol fatti e 27 subiti in 14 gare), Aston Villa 1.63 (11° con 19 punti, 21 fatti e 23 subiti in 14 gare). Somma attesa 3.26 gol.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Juventus - Monza",
+          "campionato": "Serie A",
+          "data": "2026-12-14T20:45:00+01:00",
+          "mercato": "TOT",
+          "pronostico": "Under 4.5 gol",
+          "esito_pick": "under45",
+          "probabilita_stimata": 0.75,
+          "quota_stimata": 1.34,
+          "probabilita_modello": 0.75,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Juventus 2.05 gol attesi (7° con 24 punti, 23 gol fatti e 15 subiti in 14 gare), Monza 1.33 (14° con 13 punti, 22 fatti e 29 subiti in 14 gare). Somma attesa 3.38 gol.",
+          "esito": null,
+          "risultato_reale": null
+        },
+        {
+          "partita": "Gaziantep FK - Beşiktaş",
+          "campionato": "Süper Lig",
+          "data": "2026-12-14T20:00:00+03:00",
+          "mercato": "TOT",
+          "pronostico": "Under 4.5 gol",
+          "esito_pick": "under45",
+          "probabilita_stimata": 0.75,
+          "quota_stimata": 1.33,
+          "probabilita_modello": 0.75,
+          "confidenza_dati": "ALTA",
+          "motivazione": "Modello a gol attesi (con vantaggio casa): Gaziantep FK 1.24 gol attesi (17° con 8 punti, 10 gol fatti e 24 subiti in 14 gare), Beşiktaş 2.09 (3° con 29 punti, 34 fatti e 17 subiti in 14 gare). Somma attesa 3.33 gol. Correzione per squadra molto offensiva applicata.",
           "esito": null,
           "risultato_reale": null
         }

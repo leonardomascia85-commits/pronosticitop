@@ -247,9 +247,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Arsenal 1.59 gol attesi (1° con 31 punti, 21 gol fatti e 11 subiti in 14 gare), AFC Bournemouth 1.16 (8° con 22 punti, 20 fatti e 17 subiti in 14 gare). Somma attesa 2.76 gol.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "4-1",
+        "aggiornato": "2026-12-13T16:06:40Z"
       },
       "pick_corner": {
         "esito": "under",
@@ -298,9 +298,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Brighton & Hove Albion 1.87 gol attesi (4° con 24 punti, 26 gol fatti e 10 subiti in 14 gare), Everton 1.03 (13° con 18 punti, 16 fatti e 19 subiti in 14 gare). Somma attesa 2.89 gol. Correzione per squadra molto offensiva applicata.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "2-1",
+        "aggiornato": "2026-12-13T16:06:40Z"
       },
       "pick_corner": {
         "esito": "over",
@@ -349,9 +349,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Sunderland 1.27 gol attesi (18° con 12 punti, 10 gol fatti e 21 subiti in 14 gare), Nottingham Forest 1.25 (15° con 14 punti, 13 fatti e 18 subiti in 14 gare). Somma attesa 2.52 gol.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "2-2",
+        "aggiornato": "2026-12-13T16:06:40Z"
       },
       "pick_corner": {
         "esito": "under",

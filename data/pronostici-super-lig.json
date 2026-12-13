@@ -264,9 +264,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Rizespor 1.72 gol attesi (9° con 20 punti, 20 gol fatti e 21 subiti in 14 gare), Başakşehir 1.83 (6° con 24 punti, 30 fatti e 22 subiti in 14 gare). Somma attesa 3.55 gol. Correzione per squadra molto offensiva applicata.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "2-0",
+        "aggiornato": "2026-12-13T16:06:40Z"
       }
     },
     {
@@ -308,9 +308,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Göztepe 1.77 gol attesi (10° con 19 punti, 24 gol fatti e 21 subiti in 14 gare), Konyaspor 1.22 (14° con 14 punti, 12 fatti e 19 subiti in 14 gare). Somma attesa 2.99 gol. Correzione per squadra molto offensiva applicata.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "3-1",
+        "aggiornato": "2026-12-13T16:06:40Z"
       }
     },
     {
