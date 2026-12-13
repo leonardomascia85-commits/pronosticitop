@@ -12811,8 +12811,8 @@
           "probabilita_modello": 0.8,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Napoli 1.43 gol attesi (9° con 19 punti, 19 gol fatti e 15 subiti in 14 gare), Milan 1.66 (4° con 33 punti, 30 fatti e 14 subiti in 14 gare). Somma attesa 3.10 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-1"
         },
         {
           "partita": "Ipswich Town - Newcastle United",
@@ -12987,8 +12987,8 @@
           "probabilita_modello": 0.69,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Crystal Palace 1.92 gol attesi (20° con 8 punti, 18 gol fatti e 35 subiti in 14 gare), Manchester United 1.77 (19° con 11 punti, 18 fatti e 30 subiti in 14 gare). Somma attesa 3.69 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-1"
         },
         {
           "partita": "Udinese - Frosinone",
@@ -13162,7 +13162,7 @@
       "variante": "libera",
       "quota_combinata": 3.49,
       "probabilita_combinata": 0.286,
-      "stato": "pubblicata",
+      "stato": "archiviata",
       "eventi": [
         {
           "partita": "FC Lorient - LOSC Lille",
@@ -13176,8 +13176,8 @@
           "probabilita_modello": 0.92,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): FC Lorient 1.17 gol attesi (10° con 19 punti, 12 gol fatti e 11 subiti in 13 gare), LOSC Lille 1.12 (6° con 22 punti, 16 fatti e 11 subiti in 13 gare). Somma attesa 2.29 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-0"
         },
         {
           "partita": "Hamburger SV - FC Schalke 04",
@@ -13191,8 +13191,8 @@
           "probabilita_modello": 0.83,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Hamburger SV 1.57 gol attesi (11° con 16 punti, 12 gol fatti e 25 subiti in 12 gare), FC Schalke 04 1.31 (16° con 7 punti, 6 fatti e 20 subiti in 12 gare). Somma attesa 2.88 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-3"
         },
         {
           "partita": "Stade Brestois 29 - ESTAC Troyes",
@@ -13206,8 +13206,8 @@
           "probabilita_modello": 0.79,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Stade Brestois 29 2.02 gol attesi (7° con 21 punti, 23 gol fatti e 16 subiti in 13 gare), ESTAC Troyes 1.15 (16° con 11 punti, 12 fatti e 24 subiti in 13 gare). Somma attesa 3.17 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "0-1"
         },
         {
           "partita": "Paris Saint-Germain - Paris FC",
@@ -13221,8 +13221,8 @@
           "probabilita_modello": 0.78,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Paris Saint-Germain 1.89 gol attesi (1° con 32 punti, 29 gol fatti e 12 subiti in 13 gare), Paris FC 1.29 (3° con 24 punti, 21 fatti e 11 subiti in 13 gare). Somma attesa 3.18 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-0"
         },
         {
           "partita": "Le Havre AC - Le Mans FC",
@@ -13236,8 +13236,8 @@
           "probabilita_modello": 0.78,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Le Havre AC 1.55 gol attesi (18° con 5 punti, 12 gol fatti e 28 subiti in 13 gare), Le Mans FC 1.64 (13° con 15 punti, 17 fatti e 22 subiti in 13 gare). Somma attesa 3.19 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-0"
         },
         {
           "partita": "Olympique Lyonnais - Olympique de Marseille",
@@ -13251,10 +13251,12 @@
           "probabilita_modello": 0.78,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Olympique Lyonnais 1.62 gol attesi (4° con 23 punti, 19 gol fatti e 13 subiti in 13 gare), Olympique de Marseille 1.59 (2° con 24 punti, 27 fatti e 17 subiti in 13 gare). Somma attesa 3.21 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-2"
         }
-      ]
+      ],
+      "esito_finale": "vinta",
+      "archiviata_il": "2026-12-13T22:06:06.696965+00:00"
     },
     {
       "id": "L5-37",
@@ -13622,8 +13624,8 @@
           "probabilita_modello": 0.8,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Napoli 1.43 gol attesi (9° con 19 punti, 19 gol fatti e 15 subiti in 14 gare), Milan 1.66 (4° con 33 punti, 30 fatti e 14 subiti in 14 gare). Somma attesa 3.10 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-1"
         },
         {
           "partita": "Olympique Lyonnais - Olympique de Marseille",
@@ -13637,8 +13639,8 @@
           "probabilita_modello": 0.78,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Olympique Lyonnais 1.62 gol attesi (4° con 23 punti, 19 gol fatti e 13 subiti in 13 gare), Olympique de Marseille 1.59 (2° con 24 punti, 27 fatti e 17 subiti in 13 gare). Somma attesa 3.21 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-2"
         },
         {
           "partita": "Parma - Fiorentina",

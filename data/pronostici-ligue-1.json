@@ -451,9 +451,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Olympique Lyonnais 1.62 gol attesi (4° con 23 punti, 19 gol fatti e 13 subiti in 13 gare), Olympique de Marseille 1.59 (2° con 24 punti, 27 fatti e 17 subiti in 13 gare). Somma attesa 3.21 gol. Correzione per squadra molto offensiva applicata.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "1-2",
+        "aggiornato": "2026-12-13T22:06:06Z"
       },
       "pick_corner": {
         "esito": "under",
