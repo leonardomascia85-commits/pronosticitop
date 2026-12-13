@@ -3809,8 +3809,8 @@
           "probabilita_modello": 0.63,
           "confidenza_dati": "MEDIA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Parma 1.66 gol attesi (20° con 8 punti, 10 gol fatti e 26 subiti in 14 gare), Fiorentina 1.58 (16° con 12 punti, 20 fatti e 30 subiti in 14 gare). Somma attesa 3.24 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "1-0"
         },
         {
           "partita": "Coventry City - Aston Villa",
@@ -3824,8 +3824,8 @@
           "probabilita_modello": 0.63,
           "confidenza_dati": "MEDIA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Coventry City 1.63 gol attesi (14° con 15 punti, 16 gol fatti e 27 subiti in 14 gare), Aston Villa 1.63 (11° con 19 punti, 21 fatti e 23 subiti in 14 gare). Somma attesa 3.26 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "0-6"
         },
         {
           "partita": "Sunderland - Nottingham Forest",
@@ -4491,8 +4491,8 @@
           "probabilita_modello": 0.7,
           "confidenza_dati": "MEDIA-ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): TSG Hoffenheim 1.39 gol attesi (15° con 13 punti, 17 gol fatti e 23 subiti in 12 gare), FC Bayern München 2.23 (2° con 26 punti, 31 fatti e 10 subiti in 12 gare). Somma attesa 3.62 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "3-1"
         },
         {
           "partita": "Stade Rennais FC - AS Monaco",
@@ -4506,8 +4506,8 @@
           "probabilita_modello": 0.7,
           "confidenza_dati": "MEDIA-ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Stade Rennais FC 1.94 gol attesi (9° con 20 punti, 28 gol fatti e 28 subiti in 13 gare), AS Monaco 1.70 (5° con 23 punti, 19 fatti e 14 subiti in 13 gare). Somma attesa 3.64 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "4-2"
         },
         {
           "partita": "Angers SCO - RC Strasbourg Alsace",
@@ -4942,7 +4942,7 @@
       "variante": "quota_max",
       "quota_combinata": 8.46,
       "probabilita_combinata": 0.118,
-      "stato": "pubblicata",
+      "stato": "archiviata",
       "eventi": [
         {
           "partita": "Crystal Palace - Manchester United",
@@ -4971,8 +4971,8 @@
           "probabilita_modello": 0.7,
           "confidenza_dati": "MEDIA-ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): TSG Hoffenheim 1.39 gol attesi (15° con 13 punti, 17 gol fatti e 23 subiti in 12 gare), FC Bayern München 2.23 (2° con 26 punti, 31 fatti e 10 subiti in 12 gare). Somma attesa 3.62 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "3-1"
         },
         {
           "partita": "Parma - Fiorentina",
@@ -4986,8 +4986,8 @@
           "probabilita_modello": 0.63,
           "confidenza_dati": "MEDIA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Parma 1.66 gol attesi (20° con 8 punti, 10 gol fatti e 26 subiti in 14 gare), Fiorentina 1.58 (16° con 12 punti, 20 fatti e 30 subiti in 14 gare). Somma attesa 3.24 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "1-0"
         },
         {
           "partita": "Coventry City - Aston Villa",
@@ -5001,12 +5001,14 @@
           "probabilita_modello": 0.63,
           "confidenza_dati": "MEDIA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Coventry City 1.63 gol attesi (14° con 15 punti, 16 gol fatti e 27 subiti in 14 gare), Aston Villa 1.63 (11° con 19 punti, 21 fatti e 23 subiti in 14 gare). Somma attesa 3.26 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "0-6"
         }
       ],
       "quota_max": 4,
-      "quota_rispettata": false
+      "quota_rispettata": false,
+      "esito_finale": "persa",
+      "archiviata_il": "2026-12-13T20:05:57.619136+00:00"
     },
     {
       "id": "L6-12",
@@ -5014,7 +5016,7 @@
       "variante": "quota_max",
       "quota_combinata": 21.85,
       "probabilita_combinata": 0.046,
-      "stato": "pubblicata",
+      "stato": "archiviata",
       "eventi": [
         {
           "partita": "SV Werder Bremen - Bayer 04 Leverkusen",
@@ -5043,8 +5045,8 @@
           "probabilita_modello": 0.7,
           "confidenza_dati": "MEDIA-ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Stade Rennais FC 1.94 gol attesi (9° con 20 punti, 28 gol fatti e 28 subiti in 13 gare), AS Monaco 1.70 (5° con 23 punti, 19 fatti e 14 subiti in 13 gare). Somma attesa 3.64 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "4-2"
         },
         {
           "partita": "Atalanta - Genoa",
@@ -5103,12 +5105,14 @@
           "probabilita_modello": 0.63,
           "confidenza_dati": "MEDIA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Parma 1.66 gol attesi (20° con 8 punti, 10 gol fatti e 26 subiti in 14 gare), Fiorentina 1.58 (16° con 12 punti, 20 fatti e 30 subiti in 14 gare). Somma attesa 3.24 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "1-0"
         }
       ],
       "quota_max": 6,
-      "quota_rispettata": false
+      "quota_rispettata": false,
+      "esito_finale": "persa",
+      "archiviata_il": "2026-12-13T20:05:57.619136+00:00"
     }
   ]
 }
