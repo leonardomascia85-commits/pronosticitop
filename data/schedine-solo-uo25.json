@@ -2,7 +2,7 @@
   "id": "solo-uo25-2026-11-22",
   "titolo": "Solo Under/Over 2.5",
   "generato_il": "2026-11-22",
-  "aggiornato_il": "2026-12-13",
+  "aggiornato_il": "2026-12-14",
   "stato": "pubblicata",
   "nota_dati": "Schedine costruite usando esclusivamente il mercato Under/Over 2.5 per ogni partita.",
   "schedine": [
@@ -3750,8 +3750,8 @@
           "probabilita_modello": 0.66,
           "confidenza_dati": "MEDIA-ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Atalanta 1.92 gol attesi (10° con 19 punti, 25 gol fatti e 27 subiti in 14 gare), Genoa 1.47 (11° con 17 punti, 15 fatti e 22 subiti in 14 gare). Somma attesa 3.38 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "3-0"
         }
       ],
       "quota_max": 5,
@@ -4017,8 +4017,8 @@
           "probabilita_modello": 0.65,
           "confidenza_dati": "MEDIA-ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Gaziantep FK 1.24 gol attesi (17° con 8 punti, 10 gol fatti e 24 subiti in 14 gare), Beşiktaş 2.09 (3° con 29 punti, 34 fatti e 17 subiti in 14 gare). Somma attesa 3.33 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-3"
         },
         {
           "partita": "Como - Bologna",
@@ -4336,8 +4336,8 @@
           "probabilita_modello": 0.66,
           "confidenza_dati": "MEDIA-ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Atalanta 1.92 gol attesi (10° con 19 punti, 25 gol fatti e 27 subiti in 14 gare), Genoa 1.47 (11° con 17 punti, 15 fatti e 22 subiti in 14 gare). Somma attesa 3.38 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "3-0"
         },
         {
           "partita": "Erzurumspor - Kasımpaşa",
@@ -4614,8 +4614,8 @@
           "probabilita_modello": 0.65,
           "confidenza_dati": "MEDIA-ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Gaziantep FK 1.24 gol attesi (17° con 8 punti, 10 gol fatti e 24 subiti in 14 gare), Beşiktaş 2.09 (3° con 29 punti, 34 fatti e 17 subiti in 14 gare). Somma attesa 3.33 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-3"
         },
         {
           "partita": "Olympique Lyonnais - Olympique de Marseille",
@@ -4672,7 +4672,7 @@
       "variante": "quota_max",
       "quota_combinata": 12.89,
       "probabilita_combinata": 0.078,
-      "stato": "pubblicata",
+      "stato": "archiviata",
       "eventi": [
         {
           "partita": "Fenerbahçe - Trabzonspor",
@@ -4686,8 +4686,8 @@
           "probabilita_modello": 0.71,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Fenerbahçe 2.00 gol attesi (5° con 24 punti, 36 gol fatti e 14 subiti in 14 gare), Trabzonspor 1.68 (2° con 34 punti, 31 fatti e 8 subiti in 14 gare). Somma attesa 3.68 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "3-1"
         },
         {
           "partita": "TSG Hoffenheim - FC Bayern München",
@@ -4701,8 +4701,8 @@
           "probabilita_modello": 0.7,
           "confidenza_dati": "MEDIA-ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): TSG Hoffenheim 1.39 gol attesi (15° con 13 punti, 17 gol fatti e 23 subiti in 12 gare), FC Bayern München 2.23 (2° con 26 punti, 31 fatti e 10 subiti in 12 gare). Somma attesa 3.62 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "3-1"
         },
         {
           "partita": "Stade Rennais FC - AS Monaco",
@@ -4716,8 +4716,8 @@
           "probabilita_modello": 0.7,
           "confidenza_dati": "MEDIA-ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Stade Rennais FC 1.94 gol attesi (9° con 20 punti, 28 gol fatti e 28 subiti in 13 gare), AS Monaco 1.70 (5° con 23 punti, 19 fatti e 14 subiti in 13 gare). Somma attesa 3.64 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "4-2"
         },
         {
           "partita": "FC Lorient - LOSC Lille",
@@ -4731,8 +4731,8 @@
           "probabilita_modello": 0.6,
           "confidenza_dati": "MEDIA-ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): FC Lorient 1.17 gol attesi (10° con 19 punti, 12 gol fatti e 11 subiti in 13 gare), LOSC Lille 1.12 (6° con 22 punti, 16 fatti e 11 subiti in 13 gare). Somma attesa 2.29 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-0"
         },
         {
           "partita": "Atalanta - Genoa",
@@ -4746,12 +4746,14 @@
           "probabilita_modello": 0.66,
           "confidenza_dati": "MEDIA-ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Atalanta 1.92 gol attesi (10° con 19 punti, 25 gol fatti e 27 subiti in 14 gare), Genoa 1.47 (11° con 17 punti, 15 fatti e 22 subiti in 14 gare). Somma attesa 3.38 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "3-0"
         }
       ],
       "quota_max": 5,
-      "quota_rispettata": false
+      "quota_rispettata": false,
+      "esito_finale": "vinta",
+      "archiviata_il": "2026-12-14T20:06:04.328751+00:00"
     },
     {
       "id": "L7-14",
@@ -5066,8 +5068,8 @@
           "probabilita_modello": 0.66,
           "confidenza_dati": "MEDIA-ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Atalanta 1.92 gol attesi (10° con 19 punti, 25 gol fatti e 27 subiti in 14 gare), Genoa 1.47 (11° con 17 punti, 15 fatti e 22 subiti in 14 gare). Somma attesa 3.38 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "3-0"
         },
         {
           "partita": "Juventus - Monza",
@@ -5096,8 +5098,8 @@
           "probabilita_modello": 0.65,
           "confidenza_dati": "MEDIA-ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Gaziantep FK 1.24 gol attesi (17° con 8 punti, 10 gol fatti e 24 subiti in 14 gare), Beşiktaş 2.09 (3° con 29 punti, 34 fatti e 17 subiti in 14 gare). Somma attesa 3.33 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-3"
         },
         {
           "partita": "Parma - Fiorentina",

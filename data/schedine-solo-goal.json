@@ -2,7 +2,7 @@
   "id": "solo-goal-2026-11-22",
   "titolo": "Solo Gol/No Gol",
   "generato_il": "2026-11-22",
-  "aggiornato_il": "2026-12-13",
+  "aggiornato_il": "2026-12-14",
   "stato": "pubblicata",
   "nota_dati": "Schedine costruite usando esclusivamente il mercato Gol/No Gol per ogni partita.",
   "schedine": [
@@ -3823,8 +3823,8 @@
           "probabilita_modello": 0.67,
           "confidenza_dati": "MEDIA-ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Atalanta 1.92 gol attesi (10° con 19 punti, 25 gol fatti e 27 subiti in 14 gare), Genoa 1.47 (11° con 17 punti, 15 fatti e 22 subiti in 14 gare). Somma attesa 3.38 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "3-0"
         }
       ],
       "quota_max": 5,
@@ -4207,8 +4207,8 @@
           "probabilita_modello": 0.63,
           "confidenza_dati": "MEDIA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Gaziantep FK 1.24 gol attesi (17° con 8 punti, 10 gol fatti e 24 subiti in 14 gare), Beşiktaş 2.09 (3° con 29 punti, 34 fatti e 17 subiti in 14 gare). Somma attesa 3.33 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-3"
         }
       ],
       "esito_finale": "persa",
@@ -4294,8 +4294,8 @@
           "probabilita_modello": 0.67,
           "confidenza_dati": "MEDIA-ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Atalanta 1.92 gol attesi (10° con 19 punti, 25 gol fatti e 27 subiti in 14 gare), Genoa 1.47 (11° con 17 punti, 15 fatti e 22 subiti in 14 gare). Somma attesa 3.38 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "3-0"
         },
         {
           "partita": "Göztepe - Konyaspor",
@@ -4925,7 +4925,7 @@
       "variante": "quota_max",
       "quota_combinata": 18.6,
       "probabilita_combinata": 0.054,
-      "stato": "pubblicata",
+      "stato": "archiviata",
       "eventi": [
         {
           "partita": "Fenerbahçe - Trabzonspor",
@@ -4939,8 +4939,8 @@
           "probabilita_modello": 0.71,
           "confidenza_dati": "MEDIA-ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Fenerbahçe 2.00 gol attesi (5° con 24 punti, 36 gol fatti e 14 subiti in 14 gare), Trabzonspor 1.68 (2° con 34 punti, 31 fatti e 8 subiti in 14 gare). Somma attesa 3.68 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "3-1"
         },
         {
           "partita": "Inter - Torino",
@@ -4954,8 +4954,8 @@
           "probabilita_modello": 0.7,
           "confidenza_dati": "MEDIA-ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Inter 2.65 gol attesi (3° con 33 punti, 40 gol fatti e 21 subiti in 14 gare), Torino 1.39 (13° con 15 punti, 18 fatti e 22 subiti in 14 gare). Somma attesa 4.04 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "3-3"
         },
         {
           "partita": "Atalanta - Genoa",
@@ -4969,8 +4969,8 @@
           "probabilita_modello": 0.67,
           "confidenza_dati": "MEDIA-ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Atalanta 1.92 gol attesi (10° con 19 punti, 25 gol fatti e 27 subiti in 14 gare), Genoa 1.47 (11° con 17 punti, 15 fatti e 22 subiti in 14 gare). Somma attesa 3.38 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "3-0"
         },
         {
           "partita": "Olympique Lyonnais - Olympique de Marseille",
@@ -4984,8 +4984,8 @@
           "probabilita_modello": 0.65,
           "confidenza_dati": "MEDIA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Olympique Lyonnais 1.62 gol attesi (4° con 23 punti, 19 gol fatti e 13 subiti in 13 gare), Olympique de Marseille 1.59 (2° con 24 punti, 27 fatti e 17 subiti in 13 gare). Somma attesa 3.21 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-2"
         },
         {
           "partita": "Arsenal - AFC Bournemouth",
@@ -4999,12 +4999,14 @@
           "probabilita_modello": 0.56,
           "confidenza_dati": "BASSA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Arsenal 1.59 gol attesi (1° con 31 punti, 21 gol fatti e 11 subiti in 14 gare), AFC Bournemouth 1.16 (8° con 22 punti, 20 fatti e 17 subiti in 14 gare). Somma attesa 2.76 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "4-1"
         }
       ],
       "quota_max": 5,
-      "quota_rispettata": false
+      "quota_rispettata": false,
+      "esito_finale": "persa",
+      "archiviata_il": "2026-12-14T20:06:04.328751+00:00"
     },
     {
       "id": "L7-16",
@@ -5086,8 +5088,8 @@
           "probabilita_modello": 0.67,
           "confidenza_dati": "MEDIA-ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Atalanta 1.92 gol attesi (10° con 19 punti, 25 gol fatti e 27 subiti in 14 gare), Genoa 1.47 (11° con 17 punti, 15 fatti e 22 subiti in 14 gare). Somma attesa 3.38 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "3-0"
         },
         {
           "partita": "Göztepe - Konyaspor",
@@ -5558,8 +5560,8 @@
           "probabilita_modello": 0.63,
           "confidenza_dati": "MEDIA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Gaziantep FK 1.24 gol attesi (17° con 8 punti, 10 gol fatti e 24 subiti in 14 gare), Beşiktaş 2.09 (3° con 29 punti, 34 fatti e 17 subiti in 14 gare). Somma attesa 3.33 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-3"
         }
       ],
       "esito_finale": "persa",
@@ -5571,7 +5573,7 @@
       "variante": "quota_max",
       "quota_combinata": 10.8,
       "probabilita_combinata": 0.093,
-      "stato": "pubblicata",
+      "stato": "archiviata",
       "eventi": [
         {
           "partita": "Atalanta - Genoa",
@@ -5585,8 +5587,8 @@
           "probabilita_modello": 0.67,
           "confidenza_dati": "MEDIA-ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Atalanta 1.92 gol attesi (10° con 19 punti, 25 gol fatti e 27 subiti in 14 gare), Genoa 1.47 (11° con 17 punti, 15 fatti e 22 subiti in 14 gare). Somma attesa 3.38 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "perso",
+          "risultato_reale": "3-0"
         },
         {
           "partita": "Juventus - Monza",
@@ -5615,8 +5617,8 @@
           "probabilita_modello": 0.63,
           "confidenza_dati": "MEDIA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Gaziantep FK 1.24 gol attesi (17° con 8 punti, 10 gol fatti e 24 subiti in 14 gare), Beşiktaş 2.09 (3° con 29 punti, 34 fatti e 17 subiti in 14 gare). Somma attesa 3.33 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-3"
         },
         {
           "partita": "Hull City - Tottenham Hotspur",
@@ -5635,7 +5637,9 @@
         }
       ],
       "quota_max": 4,
-      "quota_rispettata": false
+      "quota_rispettata": false,
+      "esito_finale": "persa",
+      "archiviata_il": "2026-12-14T20:06:04.328751+00:00"
     }
   ]
 }
