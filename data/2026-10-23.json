@@ -2,7 +2,7 @@
   "id": "2026-10-23",
   "titolo": "Turno del 23-26 ottobre 2026",
   "generato_il": "2026-10-20",
-  "aggiornato_il": "2026-12-13",
+  "aggiornato_il": "2026-12-14",
   "stato": "pubblicata",
   "campionati_coperti": [
     "Bundesliga",
@@ -7791,7 +7791,7 @@
       "quota_max": 3,
       "quota_combinata": 1.86,
       "probabilita_combinata": 0.538,
-      "stato": "pubblicata",
+      "stato": "archiviata",
       "eventi": [
         {
           "partita": "Stade Rennais FC - AS Monaco",
@@ -7805,8 +7805,8 @@
           "probabilita_modello": 0.77,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Stade Rennais FC 1.94 gol attesi (9° con 20 punti, 28 gol fatti e 28 subiti in 13 gare), AS Monaco 1.70 (5° con 23 punti, 19 fatti e 14 subiti in 13 gare). Somma attesa 3.64 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "4-2"
         },
         {
           "partita": "TSG Hoffenheim - FC Bayern München",
@@ -7820,8 +7820,8 @@
           "probabilita_modello": 0.78,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): TSG Hoffenheim 1.39 gol attesi (15° con 13 punti, 17 gol fatti e 23 subiti in 12 gare), FC Bayern München 2.23 (2° con 26 punti, 31 fatti e 10 subiti in 12 gare). Somma attesa 3.62 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "3-1"
         },
         {
           "partita": "SV Werder Bremen - Bayer 04 Leverkusen",
@@ -7835,8 +7835,8 @@
           "probabilita_modello": 0.92,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): SV Werder Bremen 2.11 gol attesi (6° con 19 punti, 25 gol fatti e 20 subiti in 12 gare), Bayer 04 Leverkusen 2.04 (3° con 25 punti, 29 fatti e 19 subiti in 12 gare). Somma attesa 4.14 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "0-3"
         },
         {
           "partita": "Hull City - Tottenham Hotspur",
@@ -7850,10 +7850,12 @@
           "probabilita_modello": 0.88,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Hull City 1.40 gol attesi (9° con 21 punti, 19 gol fatti e 14 subiti in 14 gare), Tottenham Hotspur 1.14 (10° con 20 punti, 16 fatti e 13 subiti in 14 gare). Somma attesa 2.54 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-0"
         }
-      ]
+      ],
+      "esito_finale": "vinta",
+      "archiviata_il": "2026-12-14T22:06:24.518602+00:00"
     },
     {
       "id": "L5-29",
@@ -7863,7 +7865,7 @@
       "quota_max": 4,
       "quota_combinata": 2.32,
       "probabilita_combinata": 0.43,
-      "stato": "pubblicata",
+      "stato": "archiviata",
       "eventi": [
         {
           "partita": "Crystal Palace - Manchester United",
@@ -7877,8 +7879,8 @@
           "probabilita_modello": 0.77,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Crystal Palace 1.92 gol attesi (20° con 8 punti, 18 gol fatti e 35 subiti in 14 gare), Manchester United 1.77 (19° con 11 punti, 18 fatti e 30 subiti in 14 gare). Somma attesa 3.69 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-1"
         },
         {
           "partita": "SV Werder Bremen - Bayer 04 Leverkusen",
@@ -7892,8 +7894,8 @@
           "probabilita_modello": 0.92,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): SV Werder Bremen 2.11 gol attesi (6° con 19 punti, 25 gol fatti e 20 subiti in 12 gare), Bayer 04 Leverkusen 2.04 (3° con 25 punti, 29 fatti e 19 subiti in 12 gare). Somma attesa 4.14 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "0-3"
         },
         {
           "partita": "Atalanta - Genoa",
@@ -7907,8 +7909,8 @@
           "probabilita_modello": 0.76,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Atalanta 1.92 gol attesi (10° con 19 punti, 25 gol fatti e 27 subiti in 14 gare), Genoa 1.47 (11° con 17 punti, 15 fatti e 22 subiti in 14 gare). Somma attesa 3.38 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "3-0"
         },
         {
           "partita": "Hull City - Tottenham Hotspur",
@@ -7922,8 +7924,8 @@
           "probabilita_modello": 0.88,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Hull City 1.40 gol attesi (9° con 21 punti, 19 gol fatti e 14 subiti in 14 gare), Tottenham Hotspur 1.14 (10° con 20 punti, 16 fatti e 13 subiti in 14 gare). Somma attesa 2.54 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-0"
         },
         {
           "partita": "Juventus - Monza",
@@ -7937,10 +7939,12 @@
           "probabilita_modello": 0.77,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Juventus 2.05 gol attesi (7° con 24 punti, 23 gol fatti e 15 subiti in 14 gare), Monza 1.33 (14° con 13 punti, 22 fatti e 29 subiti in 14 gare). Somma attesa 3.38 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-2"
         }
-      ]
+      ],
+      "esito_finale": "vinta",
+      "archiviata_il": "2026-12-14T22:06:24.518602+00:00"
     },
     {
       "id": "L6-28",
@@ -8039,8 +8043,8 @@
           "probabilita_modello": 0.88,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Hull City 1.40 gol attesi (9° con 21 punti, 19 gol fatti e 14 subiti in 14 gare), Tottenham Hotspur 1.14 (10° con 20 punti, 16 fatti e 13 subiti in 14 gare). Somma attesa 2.54 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-0"
         }
       ],
       "esito_finale": "persa",

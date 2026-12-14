@@ -502,9 +502,9 @@
       "nota": "Modello a gol attesi (con vantaggio casa): Juventus 2.05 gol attesi (7° con 24 punti, 23 gol fatti e 15 subiti in 14 gare), Monza 1.33 (14° con 13 punti, 22 fatti e 29 subiti in 14 gare). Somma attesa 3.38 gol.",
       "confidenza_dati": "ALTA",
       "risultato": {
-        "stato": "non_iniziata",
-        "punteggio": null,
-        "aggiornato": null
+        "stato": "finale",
+        "punteggio": "1-2",
+        "aggiornato": "2026-12-14T22:06:24Z"
       },
       "pick_corner": {
         "esito": "over",

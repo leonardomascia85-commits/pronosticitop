@@ -3794,8 +3794,8 @@
           "probabilita_modello": 0.66,
           "confidenza_dati": "MEDIA-ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Juventus 2.05 gol attesi (7° con 24 punti, 23 gol fatti e 15 subiti in 14 gare), Monza 1.33 (14° con 13 punti, 22 fatti e 29 subiti in 14 gare). Somma attesa 3.38 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-2"
         },
         {
           "partita": "Parma - Fiorentina",
@@ -3898,8 +3898,8 @@
           "probabilita_modello": 0.53,
           "confidenza_dati": "MEDIA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Hull City 1.40 gol attesi (9° con 21 punti, 19 gol fatti e 14 subiti in 14 gare), Tottenham Hotspur 1.14 (10° con 20 punti, 16 fatti e 13 subiti in 14 gare). Somma attesa 2.54 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-0"
         },
         {
           "partita": "Napoli - Milan",
@@ -4060,7 +4060,7 @@
       "variante": "libera",
       "quota_combinata": 10.73,
       "probabilita_combinata": 0.093,
-      "stato": "pubblicata",
+      "stato": "archiviata",
       "eventi": [
         {
           "partita": "Inter - Torino",
@@ -4074,8 +4074,8 @@
           "probabilita_modello": 0.77,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Inter 2.65 gol attesi (3° con 33 punti, 40 gol fatti e 21 subiti in 14 gare), Torino 1.39 (13° con 15 punti, 18 fatti e 22 subiti in 14 gare). Somma attesa 4.04 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "3-3"
         },
         {
           "partita": "Lazio - Roma",
@@ -4089,8 +4089,8 @@
           "probabilita_modello": 0.76,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Lazio 1.94 gol attesi (1° con 36 punti, 32 gol fatti e 12 subiti in 14 gare), Roma 2.02 (2° con 33 punti, 40 fatti e 12 subiti in 14 gare). Somma attesa 3.96 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-1"
         },
         {
           "partita": "Udinese - Frosinone",
@@ -4104,8 +4104,8 @@
           "probabilita_modello": 0.72,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Udinese 1.59 gol attesi (19° con 9 punti, 14 gol fatti e 30 subiti in 14 gare), Frosinone 2.17 (6° con 24 punti, 32 fatti e 24 subiti in 14 gare). Somma attesa 3.76 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-3"
         },
         {
           "partita": "Juventus - Monza",
@@ -4119,8 +4119,8 @@
           "probabilita_modello": 0.66,
           "confidenza_dati": "MEDIA-ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Juventus 2.05 gol attesi (7° con 24 punti, 23 gol fatti e 15 subiti in 14 gare), Monza 1.33 (14° con 13 punti, 22 fatti e 29 subiti in 14 gare). Somma attesa 3.38 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-2"
         },
         {
           "partita": "Alanyaspor - Samsunspor",
@@ -4134,10 +4134,12 @@
           "probabilita_modello": 0.64,
           "confidenza_dati": "MEDIA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Alanyaspor 1.89 gol attesi (15° con 13 punti, 12 gol fatti e 23 subiti in 14 gare), Samsunspor 1.41 (16° con 10 punti, 17 fatti e 35 subiti in 14 gare). Somma attesa 3.30 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-2"
         }
-      ]
+      ],
+      "esito_finale": "vinta",
+      "archiviata_il": "2026-12-14T22:06:24.518602+00:00"
     },
     {
       "id": "L6-11",
@@ -4644,8 +4646,8 @@
           "probabilita_modello": 0.53,
           "confidenza_dati": "MEDIA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Hull City 1.40 gol attesi (9° con 21 punti, 19 gol fatti e 14 subiti in 14 gare), Tottenham Hotspur 1.14 (10° con 20 punti, 16 fatti e 13 subiti in 14 gare). Somma attesa 2.54 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-0"
         },
         {
           "partita": "Stade Brestois 29 - ESTAC Troyes",
@@ -4880,7 +4882,7 @@
       "variante": "libera",
       "quota_combinata": 9.21,
       "probabilita_combinata": 0.109,
-      "stato": "pubblicata",
+      "stato": "archiviata",
       "eventi": [
         {
           "partita": "SV Werder Bremen - Bayer 04 Leverkusen",
@@ -4894,8 +4896,8 @@
           "probabilita_modello": 0.78,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): SV Werder Bremen 2.11 gol attesi (6° con 19 punti, 25 gol fatti e 20 subiti in 12 gare), Bayer 04 Leverkusen 2.04 (3° con 25 punti, 29 fatti e 19 subiti in 12 gare). Somma attesa 4.14 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "0-3"
         },
         {
           "partita": "Gaziantep FK - Beşiktaş",
@@ -4909,8 +4911,8 @@
           "probabilita_modello": 0.65,
           "confidenza_dati": "MEDIA-ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Gaziantep FK 1.24 gol attesi (17° con 8 punti, 10 gol fatti e 24 subiti in 14 gare), Beşiktaş 2.09 (3° con 29 punti, 34 fatti e 17 subiti in 14 gare). Somma attesa 3.33 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-3"
         },
         {
           "partita": "Hull City - Tottenham Hotspur",
@@ -4924,8 +4926,8 @@
           "probabilita_modello": 0.53,
           "confidenza_dati": "MEDIA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Hull City 1.40 gol attesi (9° con 21 punti, 19 gol fatti e 14 subiti in 14 gare), Tottenham Hotspur 1.14 (10° con 20 punti, 16 fatti e 13 subiti in 14 gare). Somma attesa 2.54 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-0"
         },
         {
           "partita": "Olympique Lyonnais - Olympique de Marseille",
@@ -4939,10 +4941,12 @@
           "probabilita_modello": 0.62,
           "confidenza_dati": "MEDIA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Olympique Lyonnais 1.62 gol attesi (4° con 23 punti, 19 gol fatti e 13 subiti in 13 gare), Olympique de Marseille 1.59 (2° con 24 punti, 27 fatti e 17 subiti in 13 gare). Somma attesa 3.21 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-2"
         }
-      ]
+      ],
+      "esito_finale": "vinta",
+      "archiviata_il": "2026-12-14T22:06:24.518602+00:00"
     },
     {
       "id": "L4-16",
@@ -5083,8 +5087,8 @@
           "probabilita_modello": 0.66,
           "confidenza_dati": "MEDIA-ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Juventus 2.05 gol attesi (7° con 24 punti, 23 gol fatti e 15 subiti in 14 gare), Monza 1.33 (14° con 13 punti, 22 fatti e 29 subiti in 14 gare). Somma attesa 3.38 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-2"
         },
         {
           "partita": "Gaziantep FK - Beşiktaş",

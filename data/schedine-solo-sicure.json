@@ -5436,7 +5436,7 @@
       "variante": "libera",
       "quota_combinata": 1.13,
       "probabilita_combinata": 0.885,
-      "stato": "pubblicata",
+      "stato": "archiviata",
       "eventi": [
         {
           "partita": "Juventus - Monza",
@@ -5450,8 +5450,8 @@
           "probabilita_modello": 0.97,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Juventus 2.05 gol attesi (7° con 24 punti, 23 gol fatti e 15 subiti in 14 gare), Monza 1.33 (14° con 13 punti, 22 fatti e 29 subiti in 14 gare). Somma attesa 3.38 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-2"
         },
         {
           "partita": "Manchester City - Chelsea",
@@ -5465,8 +5465,8 @@
           "probabilita_modello": 0.97,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Manchester City 2.08 gol attesi (2° con 27 punti, 27 gol fatti e 17 subiti in 14 gare), Chelsea 1.59 (7° con 22 punti, 27 fatti e 24 subiti in 14 gare). Somma attesa 3.67 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "3-3"
         },
         {
           "partita": "Crystal Palace - Manchester United",
@@ -5480,8 +5480,8 @@
           "probabilita_modello": 0.97,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Crystal Palace 1.92 gol attesi (20° con 8 punti, 18 gol fatti e 35 subiti in 14 gare), Manchester United 1.77 (19° con 11 punti, 18 fatti e 30 subiti in 14 gare). Somma attesa 3.69 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-1"
         },
         {
           "partita": "Eyüpspor - Galatasaray",
@@ -5495,10 +5495,12 @@
           "probabilita_modello": 0.97,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Eyüpspor 1.11 gol attesi (18° con 4 punti, 4 gol fatti e 36 subiti in 14 gare), Galatasaray 2.38 (1° con 35 punti, 33 fatti e 19 subiti in 14 gare). Somma attesa 3.48 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "0-4"
         }
-      ]
+      ],
+      "esito_finale": "vinta",
+      "archiviata_il": "2026-12-14T22:06:24.518602+00:00"
     },
     {
       "id": "L5-16",
@@ -5593,7 +5595,7 @@
       "variante": "libera",
       "quota_combinata": 1.45,
       "probabilita_combinata": 0.691,
-      "stato": "pubblicata",
+      "stato": "archiviata",
       "eventi": [
         {
           "partita": "Fenerbahçe - Trabzonspor",
@@ -5607,8 +5609,8 @@
           "probabilita_modello": 0.97,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Fenerbahçe 2.00 gol attesi (5° con 24 punti, 36 gol fatti e 14 subiti in 14 gare), Trabzonspor 1.68 (2° con 34 punti, 31 fatti e 8 subiti in 14 gare). Somma attesa 3.68 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "3-1"
         },
         {
           "partita": "Napoli - Milan",
@@ -5622,8 +5624,8 @@
           "probabilita_modello": 0.95,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Napoli 1.43 gol attesi (9° con 19 punti, 19 gol fatti e 15 subiti in 14 gare), Milan 1.66 (4° con 33 punti, 30 fatti e 14 subiti in 14 gare). Somma attesa 3.10 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "1-1"
         },
         {
           "partita": "Liverpool - Leeds United",
@@ -5637,8 +5639,8 @@
           "probabilita_modello": 0.95,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Liverpool 1.43 gol attesi (3° con 25 punti, 21 gol fatti e 15 subiti in 14 gare), Leeds United 1.25 (5° con 23 punti, 19 fatti e 12 subiti in 14 gare). Somma attesa 2.68 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "0-0"
         },
         {
           "partita": "Hull City - Tottenham Hotspur",
@@ -5652,8 +5654,8 @@
           "probabilita_modello": 0.95,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Hull City 1.40 gol attesi (9° con 21 punti, 19 gol fatti e 14 subiti in 14 gare), Tottenham Hotspur 1.14 (10° con 20 punti, 16 fatti e 13 subiti in 14 gare). Somma attesa 2.54 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-0"
         },
         {
           "partita": "Cagliari - Venezia",
@@ -5667,8 +5669,8 @@
           "probabilita_modello": 0.94,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Cagliari 1.56 gol attesi (12° con 16 punti, 11 gol fatti e 21 subiti in 14 gare), Venezia 1.16 (17° con 10 punti, 10 fatti e 26 subiti in 14 gare). Somma attesa 2.73 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "0-0"
         },
         {
           "partita": "Como - Bologna",
@@ -5682,8 +5684,8 @@
           "probabilita_modello": 0.94,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Como 1.59 gol attesi (5° con 29 punti, 23 gol fatti e 12 subiti in 14 gare), Bologna 1.14 (8° con 22 punti, 18 fatti e 15 subiti in 14 gare). Somma attesa 2.73 gol.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "2-1"
         },
         {
           "partita": "Fulham - Brentford",
@@ -5697,10 +5699,12 @@
           "probabilita_modello": 0.94,
           "confidenza_dati": "ALTA",
           "motivazione": "Modello a gol attesi (con vantaggio casa): Fulham 1.27 gol attesi (16° con 13 punti, 15 gol fatti e 18 subiti in 14 gare), Brentford 1.57 (6° con 22 punti, 26 fatti e 13 subiti in 14 gare). Somma attesa 2.84 gol. Correzione per squadra molto offensiva applicata.",
-          "esito": null,
-          "risultato_reale": null
+          "esito": "vinto",
+          "risultato_reale": "0-2"
         }
-      ]
+      ],
+      "esito_finale": "vinta",
+      "archiviata_il": "2026-12-14T22:06:24.518602+00:00"
     },
     {
       "id": "L4-16",
