@@ -456,10 +456,10 @@
         "aggiornato": null
       },
       "pick_corner": {
-        "esito": "under",
-        "etichetta": "Under 9.5 corner",
+        "esito": "over",
+        "etichetta": "Over 9.5 corner",
         "probabilita": 0.5,
-        "corner_attesi_totali": 9.7,
+        "corner_attesi_totali": 9.8,
         "modello": "corner-v2"
       }
     },
