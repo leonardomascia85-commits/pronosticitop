@@ -21,9 +21,9 @@
    "con": 5.47
   },
   "Inter Milan": {
-   "g": 15,
-   "fav": 6.2,
-   "con": 3.73
+   "g": 16,
+   "fav": 5.88,
+   "con": 4.0
   },
   "Cagliari": {
    "g": 15,
@@ -46,9 +46,9 @@
    "con": 7.0
   },
   "Frosinone": {
-   "g": 15,
-   "fav": 7.07,
-   "con": 5.87
+   "g": 16,
+   "fav": 6.94,
+   "con": 5.75
   },
   "Atalanta": {
    "g": 15,
@@ -61,9 +61,9 @@
    "con": 5.4
   },
   "Lecce": {
-   "g": 15,
-   "fav": 4.73,
-   "con": 4.8
+   "g": 16,
+   "fav": 4.94,
+   "con": 4.56
   },
   "Juventus": {
    "g": 15,
@@ -91,9 +91,9 @@
    "con": 3.2
   },
   "Lazio": {
-   "g": 15,
-   "fav": 5.33,
-   "con": 4.67
+   "g": 16,
+   "fav": 5.25,
+   "con": 4.69
   },
   "Fiorentina": {
    "g": 15,
@@ -312,9 +312,9 @@
    "con": 6.0
   },
   "Bayern Munich": {
-   "g": 13,
-   "fav": 7.38,
-   "con": 3.23
+   "g": 14,
+   "fav": 7.43,
+   "con": 3.07
   },
   "RB Leipzig": {
    "g": 13,
@@ -387,9 +387,9 @@
    "con": 5.08
   },
   "Werder Bremen": {
-   "g": 13,
-   "fav": 4.0,
-   "con": 6.15
+   "g": 14,
+   "fav": 3.79,
+   "con": 6.29
   },
   "Schalke": {
    "g": 13,
@@ -489,6 +489,6 @@
    "con": 2.71
   }
  },
- "aggiornato": "2026-12-18T22:05:51+00:00",
+ "aggiornato": "2026-12-19T10:05:59+00:00",
  "fonte": "betaminic.com (corner a favore/contro per gara, tutte le partite)"
 }
