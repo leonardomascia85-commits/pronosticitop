@@ -31,9 +31,9 @@
    "con": 6.4
   },
   "Como": {
-   "g": 15,
-   "fav": 6.6,
-   "con": 3.67
+   "g": 16,
+   "fav": 6.5,
+   "con": 3.88
   },
   "Monza": {
    "g": 15,
@@ -41,9 +41,9 @@
    "con": 4.33
   },
   "Parma": {
-   "g": 15,
-   "fav": 3.2,
-   "con": 7.0
+   "g": 16,
+   "fav": 3.19,
+   "con": 7.19
   },
   "Frosinone": {
    "g": 16,
@@ -66,19 +66,19 @@
    "con": 4.56
   },
   "Juventus": {
-   "g": 15,
-   "fav": 7.67,
-   "con": 3.8
+   "g": 16,
+   "fav": 7.38,
+   "con": 4.06
   },
   "Sassuolo": {
-   "g": 15,
-   "fav": 3.67,
-   "con": 6.13
+   "g": 16,
+   "fav": 4.06,
+   "con": 5.94
   },
   "AC Milan": {
-   "g": 15,
-   "fav": 3.67,
-   "con": 3.87
+   "g": 16,
+   "fav": 3.88,
+   "con": 3.94
   },
   "Bologna": {
    "g": 15,
@@ -86,9 +86,9 @@
    "con": 5.07
   },
   "Roma": {
-   "g": 15,
-   "fav": 6.93,
-   "con": 3.2
+   "g": 16,
+   "fav": 7.0,
+   "con": 3.19
   },
   "Lazio": {
    "g": 16,
@@ -103,9 +103,9 @@
  },
  "Premier League": {
   "Liverpool": {
-   "g": 15,
-   "fav": 6.6,
-   "con": 4.2
+   "g": 16,
+   "fav": 6.63,
+   "con": 4.25
   },
   "Everton": {
    "g": 15,
@@ -123,14 +123,14 @@
    "con": 4.2
   },
   "Coventry": {
-   "g": 15,
-   "fav": 3.67,
-   "con": 5.13
+   "g": 16,
+   "fav": 3.63,
+   "con": 5.69
   },
   "Tottenham": {
-   "g": 15,
-   "fav": 7.2,
-   "con": 3.8
+   "g": 16,
+   "fav": 7.06,
+   "con": 4.0
   },
   "Sunderland": {
    "g": 15,
@@ -138,9 +138,9 @@
    "con": 5.33
   },
   "Leeds": {
-   "g": 15,
-   "fav": 4.33,
-   "con": 4.2
+   "g": 16,
+   "fav": 4.38,
+   "con": 4.0
   },
   "Man Utd": {
    "g": 15,
@@ -153,14 +153,14 @@
    "con": 7.53
   },
   "Brentford": {
-   "g": 15,
-   "fav": 4.13,
-   "con": 5.0
+   "g": 16,
+   "fav": 4.06,
+   "con": 5.19
   },
   "Hull": {
-   "g": 15,
-   "fav": 4.27,
-   "con": 6.47
+   "g": 16,
+   "fav": 4.25,
+   "con": 6.38
   },
   "Nottm Forest": {
    "g": 15,
@@ -173,14 +173,14 @@
    "con": 4.67
   },
   "Man City": {
-   "g": 15,
-   "fav": 6.2,
-   "con": 4.4
+   "g": 16,
+   "fav": 6.13,
+   "con": 4.38
   },
   "Newcastle": {
-   "g": 15,
-   "fav": 5.2,
-   "con": 4.4
+   "g": 16,
+   "fav": 5.38,
+   "con": 4.31
   },
   "Aston Villa": {
    "g": 15,
@@ -188,14 +188,14 @@
    "con": 4.53
   },
   "Bournemouth": {
-   "g": 15,
-   "fav": 5.07,
-   "con": 3.93
+   "g": 16,
+   "fav": 5.63,
+   "con": 3.88
   },
   "Fulham": {
-   "g": 15,
-   "fav": 5.47,
-   "con": 4.8
+   "g": 16,
+   "fav": 5.19,
+   "con": 4.81
   },
   "Chelsea": {
    "g": 15,
@@ -215,9 +215,9 @@
    "con": 5.56
   },
   "Valencia": {
-   "g": 16,
-   "fav": 3.63,
-   "con": 5.13
+   "g": 17,
+   "fav": 3.82,
+   "con": 5.24
   },
   "Athletic Bilbao": {
    "g": 16,
@@ -240,19 +240,19 @@
    "con": 5.29
   },
   "Sevilla": {
-   "g": 16,
-   "fav": 3.5,
-   "con": 3.44
+   "g": 17,
+   "fav": 3.65,
+   "con": 3.35
   },
   "Racing Santander": {
-   "g": 16,
-   "fav": 4.94,
-   "con": 8.19
+   "g": 17,
+   "fav": 4.76,
+   "con": 8.06
   },
   "Espanyol": {
-   "g": 16,
-   "fav": 3.75,
-   "con": 6.06
+   "g": 17,
+   "fav": 3.94,
+   "con": 6.12
   },
   "Rayo Vallecano": {
    "g": 16,
@@ -260,9 +260,9 @@
    "con": 6.25
   },
   "Villarreal": {
-   "g": 16,
-   "fav": 6.75,
-   "con": 4.81
+   "g": 17,
+   "fav": 6.65,
+   "con": 4.71
   },
   "Levante": {
    "g": 16,
@@ -295,9 +295,9 @@
    "con": 3.65
   },
   "Osasuna": {
-   "g": 16,
-   "fav": 3.38,
-   "con": 5.63
+   "g": 17,
+   "fav": 3.35,
+   "con": 5.59
   },
   "Barcelona": {
    "g": 17,
@@ -317,19 +317,19 @@
    "con": 3.07
   },
   "RB Leipzig": {
-   "g": 13,
-   "fav": 5.92,
-   "con": 5.38
+   "g": 14,
+   "fav": 6.0,
+   "con": 5.21
   },
   "Mainz": {
-   "g": 13,
-   "fav": 5.46,
-   "con": 4.77
+   "g": 14,
+   "fav": 5.79,
+   "con": 4.71
   },
   "Cologne": {
-   "g": 13,
-   "fav": 4.62,
-   "con": 6.54
+   "g": 14,
+   "fav": 4.57,
+   "con": 6.79
   },
   "Union Berlin": {
    "g": 13,
@@ -337,14 +337,14 @@
    "con": 6.0
   },
   "Elversberg": {
-   "g": 13,
-   "fav": 5.15,
-   "con": 6.62
+   "g": 14,
+   "fav": 5.21,
+   "con": 6.5
   },
   "Borussia Dortmund": {
-   "g": 13,
-   "fav": 5.62,
-   "con": 4.77
+   "g": 14,
+   "fav": 5.43,
+   "con": 4.93
   },
   "Borussia M'gladbach": {
    "g": 13,
@@ -352,9 +352,9 @@
    "con": 7.0
   },
   "Paderborn": {
-   "g": 13,
-   "fav": 3.92,
-   "con": 5.85
+   "g": 14,
+   "fav": 3.64,
+   "con": 5.86
   },
   "TSG Hoffenheim": {
    "g": 13,
@@ -362,19 +362,19 @@
    "con": 4.92
   },
   "Eintracht Frankfurt": {
-   "g": 13,
-   "fav": 6.69,
-   "con": 4.46
+   "g": 14,
+   "fav": 6.57,
+   "con": 4.57
   },
   "Bayer Leverkusen": {
-   "g": 13,
-   "fav": 7.54,
-   "con": 3.0
+   "g": 14,
+   "fav": 7.43,
+   "con": 3.14
   },
   "Hamburg": {
-   "g": 13,
-   "fav": 4.62,
-   "con": 4.62
+   "g": 14,
+   "fav": 4.64,
+   "con": 4.71
   },
   "SC Freiburg": {
    "g": 13,
@@ -382,9 +382,9 @@
    "con": 3.77
   },
   "Augsburg": {
-   "g": 13,
-   "fav": 5.54,
-   "con": 5.08
+   "g": 14,
+   "fav": 5.57,
+   "con": 4.71
   },
   "Werder Bremen": {
    "g": 14,
@@ -489,6 +489,6 @@
    "con": 2.71
   }
  },
- "aggiornato": "2026-12-19T20:06:01+00:00",
+ "aggiornato": "2026-12-20T10:05:56+00:00",
  "fonte": "betaminic.com (corner a favore/contro per gara, tutte le partite)"
 }
