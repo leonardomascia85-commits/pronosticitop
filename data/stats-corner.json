@@ -103,19 +103,19 @@
  },
  "Premier League": {
   "Liverpool": {
-   "g": 16,
-   "fav": 6.63,
-   "con": 4.25
+   "g": 17,
+   "fav": 6.71,
+   "con": 4.12
   },
   "Everton": {
-   "g": 16,
-   "fav": 4.94,
-   "con": 5.5
+   "g": 17,
+   "fav": 5.29,
+   "con": 5.41
   },
   "Ipswich": {
-   "g": 16,
-   "fav": 3.25,
-   "con": 5.56
+   "g": 17,
+   "fav": 3.18,
+   "con": 5.41
   },
   "Arsenal": {
    "g": 16,
@@ -128,19 +128,19 @@
    "con": 5.69
   },
   "Tottenham": {
-   "g": 16,
-   "fav": 7.06,
+   "g": 17,
+   "fav": 6.94,
    "con": 4.0
   },
   "Sunderland": {
-   "g": 16,
-   "fav": 3.44,
-   "con": 5.13
+   "g": 17,
+   "fav": 3.47,
+   "con": 5.47
   },
   "Leeds": {
-   "g": 16,
-   "fav": 4.38,
-   "con": 4.0
+   "g": 17,
+   "fav": 4.41,
+   "con": 4.06
   },
   "Man Utd": {
    "g": 16,
@@ -153,14 +153,14 @@
    "con": 7.5
   },
   "Brentford": {
-   "g": 16,
-   "fav": 4.06,
-   "con": 5.19
+   "g": 17,
+   "fav": 4.0,
+   "con": 5.0
   },
   "Hull": {
-   "g": 16,
-   "fav": 4.25,
-   "con": 6.38
+   "g": 17,
+   "fav": 4.12,
+   "con": 6.47
   },
   "Nottm Forest": {
    "g": 16,
@@ -168,34 +168,34 @@
    "con": 4.38
   },
   "Brighton": {
-   "g": 16,
-   "fav": 5.13,
-   "con": 4.44
+   "g": 17,
+   "fav": 5.47,
+   "con": 4.41
   },
   "Man City": {
-   "g": 16,
-   "fav": 6.13,
-   "con": 4.38
+   "g": 17,
+   "fav": 6.0,
+   "con": 4.47
   },
   "Newcastle": {
-   "g": 16,
-   "fav": 5.38,
-   "con": 4.31
+   "g": 17,
+   "fav": 5.41,
+   "con": 4.29
   },
   "Aston Villa": {
-   "g": 16,
-   "fav": 4.69,
-   "con": 4.75
+   "g": 17,
+   "fav": 4.71,
+   "con": 4.76
   },
   "Bournemouth": {
-   "g": 16,
-   "fav": 5.63,
-   "con": 3.88
+   "g": 17,
+   "fav": 5.53,
+   "con": 3.94
   },
   "Fulham": {
-   "g": 16,
-   "fav": 5.19,
-   "con": 4.81
+   "g": 17,
+   "fav": 5.12,
+   "con": 5.18
   },
   "Chelsea": {
    "g": 16,
@@ -489,6 +489,6 @@
    "con": 2.71
   }
  },
- "aggiornato": "2026-12-26T20:06:02+00:00",
+ "aggiornato": "2026-12-27T10:05:57+00:00",
  "fonte": "betaminic.com (corner a favore/contro per gara, tutte le partite)"
 }
