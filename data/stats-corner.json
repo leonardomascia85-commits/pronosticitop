@@ -118,14 +118,14 @@
    "con": 5.41
   },
   "Arsenal": {
-   "g": 16,
-   "fav": 5.0,
-   "con": 4.31
+   "g": 17,
+   "fav": 5.24,
+   "con": 4.12
   },
   "Coventry": {
-   "g": 16,
-   "fav": 3.63,
-   "con": 5.69
+   "g": 17,
+   "fav": 3.71,
+   "con": 5.41
   },
   "Tottenham": {
    "g": 17,
@@ -143,14 +143,14 @@
    "con": 4.06
   },
   "Man Utd": {
-   "g": 16,
-   "fav": 6.0,
-   "con": 4.44
+   "g": 17,
+   "fav": 6.06,
+   "con": 4.29
   },
   "Crystal Palace": {
-   "g": 16,
-   "fav": 2.94,
-   "con": 7.5
+   "g": 17,
+   "fav": 2.82,
+   "con": 7.59
   },
   "Brentford": {
    "g": 17,
@@ -163,9 +163,9 @@
    "con": 6.47
   },
   "Nottm Forest": {
-   "g": 16,
-   "fav": 3.94,
-   "con": 4.38
+   "g": 17,
+   "fav": 3.82,
+   "con": 4.53
   },
   "Brighton": {
    "g": 17,
@@ -198,9 +198,9 @@
    "con": 5.18
   },
   "Chelsea": {
-   "g": 16,
-   "fav": 5.75,
-   "con": 4.5
+   "g": 17,
+   "fav": 5.47,
+   "con": 4.53
   }
  },
  "La Liga": {
@@ -489,6 +489,6 @@
    "con": 2.71
   }
  },
- "aggiornato": "2026-12-27T22:06:00+00:00",
+ "aggiornato": "2026-12-28T10:06:02+00:00",
  "fonte": "betaminic.com (corner a favore/contro per gara, tutte le partite)"
 }
